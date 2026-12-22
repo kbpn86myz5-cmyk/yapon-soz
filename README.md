@@ -1,0 +1,9 @@
+# So'z daftar
+
+Yaponcha so'zlarni o'rganish uchun ilova (N3–N1, o'zbekcha va ruscha tarjima). Internetsiz ham ishlaydi.
+
+Manbalar:
+- Lug'at (`dict.txt`): [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html), EDRDG, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). `make_dict.py` bilan qisqartirilgan.
+- Misol gaplarning ko'pi: [Tatoeba](https://tatoeba.org), [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
+
+Test: `node test.js`
