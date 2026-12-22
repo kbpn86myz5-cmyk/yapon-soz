@@ -29,6 +29,10 @@ assert.equal(lookup(D, '経済')[0].w, '経済'); assert.equal(lookup(D, ' ').le
 const find = (q, w, n = 3) => assert(search(WORDS, D, q).slice(0, n).some(x => x.w === w), `${q} -> ${w}: ${search(WORDS, D, q).slice(0, 5).map(x => x.w)}`);
 for (const [q, w] of [['shartnoma', '契約'], ['yig‘ilish', '会議'], ['yig’ilish', '会議'], ['договор', '契約'], ['契約', '契約'], ['けいやく', '契約'], ['食べました', '食べる'], ['行った', '行く'], ['飲んでいる', '飲む'], ['書かなかった', '書く'], ['読めば', '読む'], ['泳いだ', '泳ぐ'], ['高くない', '高い'], ['勉強しました', '勉強'], ['買ってください', '買う'], ['来ません', '来る'], ['ケイヤク', '契約'], ['躊躇', '躊躇'], ['忖度する', '忖度'], ['魑魅魍魎', '魑魅魍魎'], ['齟齬', '齟齬']]) find(q, w);
 assert(WORDS.filter(x => x.lit).length >= 20 && !/undefined/.test(WORDS.map(x => x.lit || '').join()));
+const U = fs.readFileSync('uz.txt', 'utf8').split('\n');
+assert(U.length > 15000 && U.every(l => { const p = l.split('\t'); return p.length === 4 && (p[3] === 'x' || p[3].length === p[2].split(', ').length); }));
+for (const [q, ...w] of [['chaqmoq', '雷', '稲妻'], ['suv', '水'], ['it', '犬'], ['ot', '馬'], ['kitob', '本'], ['yugurmoq', '走る'], ['yugurish', '走る'], ['kitobni', '本'], ['oqituvchi', '先生'], ['oʻqituvchi', '先生'], ['xavo', '空気'], ['qaychi', 'はさみ'], ['ayiq', '熊'], ['kapalak', '蝶'], ['qor', '雪'], ['uy', '家'], ['non', 'パン'], ['yomgʻir', '雨'], ['shartnoma', '契約']])
+  assert(search(WORDS, D, q, U).slice(0, 4).some(x => w.includes(x.w)), `${q}: ${search(WORDS, D, q, U).slice(0, 5).map(x => x.w)}`);
 const readings = new Set(D.map(l => l.split('\t').slice(0, 2).join('\t')));
 console.log("Lug'at bilan mos kelmagan o'qilishlar:", WORDS.filter(x => !readings.has(x.w + '\t' + x.r) && !lookup(D, x.w).some(y => y.r === x.r)).map(x => x.w + ' ' + x.r));
 const cats = {}; WORDS.forEach(x => cats[x.cat] = (cats[x.cat] || 0) + 1); console.log('OK', WORDS.length, cats);

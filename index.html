@@ -163,15 +163,15 @@ function add() {
   } });
 }
 
-let lines; // dict.txt birinchi qidiruvda bir marta yuklanadi
+let uzLines, lines; // uz.txt va dict.txt birinchi qidiruvda bir marta yuklanadi
 function dict() {
   let found = [];
   show(`${back('')}<h1>Lug'at</h1><label for="q">O'zbekcha, ruscha, yaponcha yoki inglizcha so'z</label>
   <form id="f" class="row"><input id="q" type="search" enterkeyhint="search" autocapitalize="off" autocorrect="off"><button class="main" style="flex:none">Qidirish</button></form>
   <p id="msg" role="status" class="dim"></p><div id="res" class="list words" hidden></div>
-  <p class="dim">Lug'at: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a>, EDRDG, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Tarjimalar qisqartirilgan.</p>`,
+  <p class="dim">Lug'at: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a>, EDRDG, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. O'zbekcha qidiruv: <a href="https://kaikki.org">Wiktionary</a>, CC BY-SA 4.0. Tarjimalar qisqartirilgan.</p>`,
   { back: home, add: i => {
-    const x = found[i], uz = prompt(`${x.w}: ${x.tr}\n\nO'zbekcha tarjimasi (bo'sh qoldirsa ham bo'ladi):`);
+    const x = found[i], uz = prompt(`${x.w}: ${x.tr}\n\nO'zbekcha tarjimasi (bo'sh qoldirsa ham bo'ladi):`, x.uz || '');
     if (uz === null) return;
     const t = uz.trim();
     st.u.push(t ? { w: x.w, r: x.r, uz: t, ru: x.tr } : { w: x.w, r: x.r, uz: x.tr, ru: '' });
@@ -187,12 +187,12 @@ function dict() {
     const text = q.value, status = msg;
     if (!lines) {
       status.textContent = "Lug'at yuklanmoqda...";
-      try { const r = await fetch('dict.txt'); if (!r.ok) throw 0; lines = (await r.text()).split('\n'); }
+      try { const get = async f => { const r = await fetch(f); if (!r.ok) throw 0; return (await r.text()).split('\n'); }; uzLines = await get('uz.txt'); lines = await get('dict.txt'); }
       catch { status.textContent = "Lug'at yuklanmadi. Internetni tekshirib, qayta urinib ko'ring."; return; }
     }
     if (!status.isConnected) return;
-    found = search(all(), lines, text); draw();
-    status.textContent = found.length ? `${found.length} ta natija` + (found.length >= 40 ? " ko'rsatildi, aniqroq yozsangiz qisqaradi" : '') : "Topilmadi. Katta lug'atda o'zbekcha tarjima yo'q: kamyob so'zni yaponcha, ruscha yoki inglizcha yozib ko'ring.";
+    found = search(all(), lines, text, uzLines); draw();
+    status.textContent = found.length ? `${found.length} ta natija` + (found.length >= 40 ? " ko'rsatildi, aniqroq yozsangiz qisqaradi" : '') : "Topilmadi. O'zbekcha lug'at to'liq emas: ruscha, inglizcha yoki yaponcha yozib ko'ring.";
   };
 }
 

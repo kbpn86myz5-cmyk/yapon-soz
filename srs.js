@@ -76,8 +76,33 @@ function baseForms(q) {
 }
 const swapKana = q => /[ァ-ヶ]/.test(q) ? q.replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt() - 96)) : q.replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt() + 96));
 
-// Avval kartochkadagi so'zlar (o'zbekcha ham), keyin katta lug'at. words: {w, r, uz, ru}, lines: dict.txt
-function search(words, lines, text) {
+// ’ belgisi tushib qolgan yoki x/h almashgan yozuv ham topilsin: oqituvchi, xavo
+const fold = t => t.replace(/'/g, '').replace(/x/g, 'h');
+// uz.txt dan o'zbekcha so'z bo'yicha: {w TAB r: tartib}, kichigi yaxshi
+function uzHits(uz, q) {
+  const best = q => {
+    const f = fold(q), found = new Map();
+    for (const l of uz) {
+      if (!fold(l).includes(f)) continue;
+      const [w, r, t, m] = l.split('\t');
+      let n = 99;
+      norm(t).replace(/\(.*?\)/g, '').split(',').forEach((k, i) => {
+        k = k.trim();
+        const how = k === q ? 0 : fold(k) === f ? 10 : f.length > 2 && fold(k).startsWith(f) ? 20 : f.length > 2 && fold(k).split(' ').includes(f) ? 30 : 99;
+        n = Math.min(n, how + (m === 'x' ? Math.min(i, 1) / 2 : 1 + +m[i] + (/^[ァ-ヶー]+$/.test(w) ? .5 : 0)));
+      });
+      if (n < 99) found.set(w + '\t' + r, n);
+    }
+    return found;
+  };
+  const a = best(q), stem = q.replace(/(larni|lar|ning|ni|ga|da|dan)$/, ''), verb = q.replace(/(i?sh|yapman|yapti|di|adi|ydi|gan|ib)$/, '');
+  if (!a.size && stem !== q && stem.length > 1) return best(stem);
+  if (verb !== q && verb.length > 1) for (const [k, n] of best(verb + 'moq')) if (n < 11) a.set(k, Math.min(n + .5, a.get(k) ?? 99)); // yugurish -> yugurmoq
+  return a;
+}
+
+// Avval kartochkadagi so'zlar (o'zbekcha ham), keyin katta lug'at. words: {w, r, uz, ru}, lines: dict.txt, uz: uz.txt qatorlari
+function search(words, lines, text, uz = []) {
   const q = norm(text);
   if (!q) return [];
   const jp = /[ぁ-ヶ一-龯々]/.test(q), bases = new Set(jp ? [swapKana(q), ...baseForms(q)] : []);
@@ -92,7 +117,17 @@ function search(words, lines, text) {
     return bases.has(w) || bases.has(r) || alt.split(' ').some(a => bases.has(a)) ? [{ w, r, lang, tr }] : [];
   }).sort((a, b) => bases.has(b.w) - bases.has(a.w)).slice(0, 20);
   const res = lookup(lines, q), top = res.length && res.some(x => x.w === q || x.r === q);
+  const hits = jp ? new Map() : uzHits(uz, q), near = [];
+  if (hits.size) for (const l of lines) {
+    const [w, r, , lang, tr] = l.split('\t'), n = hits.get(w + '\t' + r);
+    if (n !== undefined) { near.push([n, { w, r, lang, tr }]); hits.delete(w + '\t' + r); }
+  }
+  const viaUz = near.sort((a, b) => a[0] - b[0]).slice(0, 40).map(x => x[1]);
+  const shown = new Map(uz.filter(l => l.endsWith('\tx')).map(l => { const [w, r, t] = l.split('\t'); return [w + '\t' + r, t]; }));
   const out = [];
-  for (const x of top ? [...res, ...exact] : [...exact, ...res]) { const k = x.w + '\t' + x.r; if (!have.has(k)) { have.add(k); out.push(x); } }
-  return [...own, ...out];
+  for (const x of [...viaUz, ...(top ? [...res, ...exact] : [...exact, ...res])]) { const k = x.w + '\t' + x.r; if (!have.has(k)) { have.add(k); out.push(x); } }
+  for (const x of out) { const t = shown.get(x.w + '\t' + x.r); if (t) Object.assign(x, { uz: t, ru: x.tr }); }
+  // to'liq mos oddiy so'z (it, suv) qisman mos kartochkalardan oldin
+  const sure = own.filter(x => rank(x) < 2), first = out.filter(x => (near.find(n => n[1] === x) || [99])[0] < 10);
+  return [...sure, ...first, ...own.filter(x => !sure.includes(x)), ...out.filter(x => !first.includes(x))];
 }
