@@ -21,11 +21,19 @@ const parts = t => t.toLowerCase().replace(/\(.*?\)/g, '').split(/[,;]/).map(x =
 const similar = (a, b) => ['uz', 'ru'].some(k => parts(a[k]).some(p => parts(b[k]).includes(p)));
 
 const isDue = (c, today) => !!c && c.d <= today;
+// Har turkumdan navbat bilan bittadan: bir turkumdagi so'zlar ketma-ket kelib, bir-biriga chalkashmasin
+function spread(words) {
+  const by = new Map();
+  for (const x of shuffle(words)) by.set(x.cat, [...(by.get(x.cat) || []), x]);
+  const cats = [...by.values()], out = [];
+  for (let i = 0; out.length < words.length; i++) for (const c of cats) if (c[i]) out.push(c[i]);
+  return out;
+}
 // Bugungi navbat: muddati kelganlar, keyin kunlik me'yorgacha yangi so'zlar
 function queue(words, s, today, limit) {
   const due = words.filter(x => isDue(s[x.w], today));
   const fresh = words.filter(x => !s[x.w]);
-  return [...shuffle(due), ...shuffle(fresh).slice(0, Math.max(0, limit))];
+  return [...spread(due), ...spread(fresh).slice(0, Math.max(0, limit))];
 }
 
 function parseLines(text) {

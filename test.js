@@ -1,6 +1,6 @@
 // node test.js
 const fs = require('fs'), assert = require('assert');
-const { WORDS, grade, queue, parseLines, lookup, similar, search } = new Function(fs.readFileSync('words.js') + fs.readFileSync('srs.js') + ';return{WORDS,grade,queue,parseLines,lookup,similar,search}')();
+const { WORDS, grade, queue, parseLines, lookup, similar, search, spread } = new Function(fs.readFileSync('words.js') + fs.readFileSync('srs.js') + ';return{WORDS,grade,queue,parseLines,lookup,similar,search,spread}')();
 for (const x of WORDS) {
   for (const k of ['w', 'r', 'uz', 'ru', 'ex', 'exUz', 'exRu', 'cat']) assert(x[k], `${x.w}: ${k} yo'q`);
   assert.equal((x.ex.match(/\[.+?\]/g) || []).length, 1, x.w);
@@ -19,6 +19,8 @@ assert.deepEqual(grade(c, 'again', 104), { d: 104, i: 0, a: 100 });
 const s = { [WORDS[0].w]: { d: 5, i: 1, a: 4 }, [WORDS[1].w]: { d: 9, i: 1, a: 4 } };
 const q = queue(WORDS, s, 6, 10); assert.equal(q.length, 11); assert.equal(q[0], WORDS[0]); assert(!q.includes(WORDS[1]));
 assert.equal(queue(WORDS, s, 6, -3).length, 1);
+assert.equal(new Set(queue(WORDS, {}, 1, 20).map(x => x.cat)).size, 20); // kunlik 20 ta so'z 20 xil turkumdan
+assert.equal(new Set(spread(WORDS)).size, WORDS.length); assert.deepEqual(spread([]), []);
 assert.deepEqual(parseLines('経済, けいざい, iqtisod, экономика\n猫\tmushuk\nxato').ok.map(x => x.uz), ['iqtisod', 'mushuk']);
 assert.equal(parseLines('xato').bad.length, 1);
 const D = fs.readFileSync('dict.txt', 'utf8').split('\n');
