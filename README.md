@@ -8,3 +8,5 @@ Manbalar:
 - Misol gaplarning ko'pi: [Tatoeba](https://tatoeba.org), [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
 
 Test: `node test.js`
+
+Eslatmalar: `eslatma.ics` ni `node make_ics.js` yasaydi (90 kun, 2026-12-23 dan). iPhone Taqvimi unga obuna bo'ladi.

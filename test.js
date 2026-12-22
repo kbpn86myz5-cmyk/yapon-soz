@@ -37,4 +37,14 @@ for (const [q, ...w] of [['chaqmoq', '雷', '稲妻'], ['suv', '水'], ['it', '�
   assert(search(WORDS, D, q, U).slice(0, 4).some(x => w.includes(x.w)), `${q}: ${search(WORDS, D, q, U).slice(0, 5).map(x => x.w)}`);
 const readings = new Set(D.map(l => l.split('\t').slice(0, 2).join('\t')));
 console.log("Lug'at bilan mos kelmagan o'qilishlar:", WORDS.filter(x => !readings.has(x.w + '\t' + x.r) && !lookup(D, x.w).some(y => y.r === x.r)).map(x => x.w + ' ' + x.r));
+// eslatma.ics: har kuni 28 ta, 30 daqiqadan, 9 yangi so'z 3 martadan, signal bilan
+const raw = fs.readFileSync('eslatma.ics', 'utf8'); assert(raw.split('\r\n').every(l => Buffer.byteLength(l) <= 75) && !/undefined|[^\r]\n/.test(raw));
+const ev = raw.replace(/\r\n /g, '').split('BEGIN:VEVENT').slice(1).map(e => ({ day: e.match(/DTSTART:(\d+)T/)[1], min: +e.match(/T(\d\d)\d{4}\r/)[1] * 60 + +e.match(/DTSTART:\d+T\d\d(\d\d)/)[1], w: e.match(/\r\nDESCRIPTION:(.*?) \(/)[1], alarm: /TRIGGER:PT0S/.test(e) }));
+const days = Map.groupBy(ev, e => e.day), seen = new Set(); assert.equal(days.size, 90); assert(ev.every(e => e.alarm));
+for (const [d, es] of days) {
+  assert.deepEqual(es.map(e => e.min), Array.from({ length: 28 }, (_, i) => 480 + i * 30), d);
+  const n = Map.groupBy(es.slice(0, 27), e => e.w); assert(n.size === 9 && [...n.values()].every(a => a.length === 3), d);
+  for (const [w, a] of n) { assert(!seen.has(w), w); seen.add(w); assert(a[1].min - a[0].min >= 90 && a[2].min - a[1].min >= 90, w); }
+  assert(seen.has(es[27].w), d);
+}
 const cats = {}; WORDS.forEach(x => cats[x.cat] = (cats[x.cat] || 0) + 1); console.log('OK', WORDS.length, cats);
