@@ -4,7 +4,7 @@
 @yainaya|1|〜や否や|...ishi bilanoq|как только|lug'at shakli + や否や (yoki や)|zudlik|T|や + 否 («yo'q») + や: «bo'ldimi-yo'qmi», ya'ni aniqlashga ham ulgurmay ikkinchisi boshlanadi|が早いか harakatlar poygasi, や否や istalgan voqeaga, yozma
 >2261629|見るや否や|U politsiyachini ko'rishi bilanoq qochib qoldi.
 @nari_soku|1|〜なり|...iboq (g'alati ish qildi)|сразу же, едва (сделав)|lug'at shakli + なり (ega bitta, uchinchi shaxs)|zudlik|T|Birinchi ish holat bo'lib turgan zahoti ustiga kutilmagan ikkinchisi tushadi. Gapiruvchi chetdan kuzatadi, shuning uchun odatda o'zi haqida aytilmaydi|とたん har qanday voqea, なり ko'pincha bir odamning ketma-ket ikki ishi
->628696|入るなり|Xonaga kirishimiz bilan chirigan go'sht hidi dimog'imizga urildi.
+>209363|見るなり|Qizcha onasini ko'riboq yig'lab yubordi.|Девочка, едва увидев маму, расплакалась.
 @sobakara|1|〜そばから|...ib ulgurmay, yana|только …, как уже (раз за разом)|lug'at / た-shakl + そばから|zudlik (takror)|T|側 («yon»): bir ishning yonidayoq ikkinchisi uni yo'qqa chiqaradi. Takrorlanadigan va jonga tegadigan holat|とたん bir marta, そばから qayta-qayta
 >9191453|入るそばから|Pul qo'limga tegishi bilan sarflab qo'yaveraman.
 @karatoiumono|1|〜てからというもの|...gandan beri (butunlay o'zgardi)|с тех самых пор как|て-shakl + からというもの|davr|T|というもの davr uzunligini bo'rttiradi: «shundan buyongi butun vaqt». Hayotdagi katta burilish haqida|て以来 betaraf, てからというもの his bilan, keyingi holat keskin boshqacha
@@ -50,7 +50,7 @@
 @shimatsu|1|〜始末だ|oxiri ...gacha borib yetdi (yomon)|дошло до того, что|lug'at shakli + 始末だ|yomon yakun|T|始 («bosh») + 末 («oxir»): ishning boshidan oxirigacha kechgani, yomon yakuni bilan|結果 betaraf, 始末だ norozilik
 >-|弟は学校を休んでばかりいて、ついには[家出までする始末だ]。|Ukam nuqul dars qoldirardi, oxiri uydan qochishgacha borib yetdi.|Младший брат всё время прогуливал школу и в конце концов дошёл до побега из дома.
 # shart|Shart
-@nakushiteha|1|〜なくして(は)|...siz (bo'lmaydi)|без (невозможно)|ot + なくして(は) + inkor|zarur shart|T|なくす («yo'qotmoq»): shu narsa yo'qotilsa, natija ham yo'q|なしに oddiy «...siz», なくしては «...siz iloji yo'q»
+@nakushiteha|1|〜なくして(は)|...siz (bo'lmaydi)|без (невозможно)|ot + なくして(は) + inkor|zarur shart|T|無く («yo'q» ning ravish shakli) + して: shu narsa yo'q holatda natija ham bo'lmaydi|なしに oddiy «...siz», なくしては «...siz iloji yo'q»
 >5013|努力なくしては|Mehnatsiz hech narsaga erishib bo'lmaydi.|Без усилий ничего не добиться.
 @toareba|1|〜とあれば|agar ... uchun bo'lsa, tayyorman|если (ради этого), то|ot / oddiy shakl + とあれば|shart (alohida)|T|と + あれば («deyilsa»): sabab yetarli darajada muhim, shuning uchun hamma narsaga rozi|なら oddiy shart, とあれば istisno uchun tayyorlik
 >1585474|必要とあれば|Maslahatim kerak bo'lsa, bajonidil.|Если нужен мой совет — с радостью.
@@ -83,7 +83,7 @@
 >175972|吹雪をものともせず|Alpinistlar kuchli bo'ronni nazarga ilmay yo'lga chiqdi.
 @woyosoni|1|〜をよそに|...ga parvo qilmay|не обращая внимания на|ot (心配, 期待, 反対) + をよそに|zidlash (befarqlik)|T|余所 («begona joy»): birovning tashvishini begona narsadek chetga surish|をものともせず jasorat va maqtov, をよそに befarqlik
 >-|[親の心配をよそに]、息子は一人で山へ出かけた。|Ota-onasining xavotiriga parvo qilmay, o'g'il yolg'iz o'zi toqqa ketdi.|Не обращая внимания на тревогу родителей, сын один отправился в горы.
-@izashirazu|1|〜ならいざ知らず|... bo'lsa boshqa gap, lekin|ладно ещё …, но|ot + なら / は + いざ知らず|ajratish|T|いざ («qani, kim bilsin») + 知らず («bilmayman»): u tomonini bilmayman, gap bu tomonda|はともかく chetga surish, ならいざ知らず keskin qarshi qo'yish
+@izashirazu|1|〜ならいざ知らず|... bo'lsa boshqa gap, lekin|ладно ещё …, но|ot + なら / は + いざ知らず|ajratish|T|Aslida いさ知らず bo'lgan: いさ («bilmadim-u») keyinchalik いざ («qani») bilan adashib ketgan. Ma'nosi «u tomonini bilmadim, gap bu tomonda»|はともかく chetga surish, ならいざ知らず keskin qarshi qo'yish
 >75800|彼ならいざ知らず|Unisini bilmadim-u, men bu imtihondan o'tolmayman.
 @nihikikae|1|〜にひきかえ|...dan farqli o'laroq (keskin)|в отличие от, не то что|ot / oddiy shakl + の + にひきかえ|taqqoslash|T|引き換える («almashtirmoq»): biri o'rniga ikkinchisini qo'yib qarasang, teskarisi|に対して xolis, にひきかえ baho aralash: biri yaxshi, biri yomon
 >-|まじめな[兄にひきかえ]、弟は遊んでばかりいる。|Tirishqoq akasidan farqli o'laroq, ukasi nuqul o'ynab yuradi.|В отличие от серьёзного старшего брата, младший только и делает, что развлекается.
@@ -103,7 +103,7 @@
 >141953|絶好の機会とばかりに|U «ayni fursat» degandek yopishib oldi.|Он ухватился за это, словно говоря: «Вот он, шанс!»
 @nbakari|1|〜んばかり|...ay deb, sal qolsa|чуть ли не, едва не|あ-bosqich + んばかり (する → せんばかり)|o'xshatish (chegarada)|T|ん eski む (hali bo'lmagan ish), ばかり «xuddi shu darajada»: bo'lishiga bir baxya qolgan|そうだ oddiy ko'rinish, んばかり haddan oshgan daraja
 >100776|狂わんばかり|U qayg'udan aqldan ozay derdi.
-@gotoku|1|〜ごとく・〜ごとき|...dek, singari (yozma)|подобно, словно|ot + の + ごとく / ごとき|o'xshatish (yozma)|T|如し («o'xshash») ning shakllari: ごとく fe'lga, ごとき otga ulanadi. Shoirona va maqol tili|のように kundalik shakli
+@gotoku|1|〜ごとく・〜ごとき|...dek, singari (yozma)|подобно, словно|ot + の + ごとく / ごとき; oddiy shakl + (が / かの) + ごとく|o'xshatish (yozma)|T|如し («o'xshash») ning shakllari: ごとく fe'lga, ごとき otga ulanadi. Shoirona va maqol tili|のように kundalik shakli
 >10497148|彗星のごとく|Futbol olamida yangi yulduz xuddi kometadek paydo bo'ldi.|В мире футбола, словно комета, появилась новая звезда.
 @niiwasereba|1|〜に言わせれば|...ning fikricha, undan so'rasang|если спросить (меня), по мнению|ot (odam) + に言わせれば|fikr egasi|T|言わせる (orttirma: «ayttirmoq») + ば: unga ayttirsang, shunday deydi|によると manba va fakt, に言わせれば shaxsiy qat'iy fikr
 >164403|私に言わせれば|Mendan so'rasangiz, u biroz g'alati.|Если спросить меня, она немного странная.
@@ -143,7 +143,7 @@
 >-|こんな豪華な部屋に泊まれるとは、[贅沢の極みだ]。|Shunday hashamatli xonada yotish dabdabaning cho'qqisi.|Ночевать в таком роскошном номере — верх роскоши.
 @noitari|1|〜の至り|g'oyat ... (rasmiy)|чрезвычайно (офиц.)|ot (光栄, 恐縮, 若気) + の至り|eng yuqori daraja (rasmiy)|T|至る («yetib bormoq»): hisning yetgan oxirgi nuqtasi. Rasmiy nutqda turg'un|の極み kuchli his, の至り kamtarona rasmiy
 >-|このような賞をいただき、[光栄の至りです]。|Bunday mukofot olish men uchun g'oyat sharafdir.|Для меня величайшая честь получить такую награду.
-@kagirida|1|〜限りだ|g'oyat ...man|крайне, безмерно (чувство)|い-sifat / な-sifat + な + 限りだ|kuchli his|T|限り («chegara»): hisning chegarasigacha. Faqat gapiruvchining o'z hissi|てたまらない chidamsizlik, 限りだ yozma va o'ychan
+@kagirida|1|〜限りだ|g'oyat ...man|крайне, безмерно (чувство)|い-sifat; な-sifat + な; ot + の + 限りだ|kuchli his|T|限り («chegara»): hisning chegarasigacha. Faqat gapiruvchining o'z hissi|てたまらない chidamsizlik, 限りだ yozma va o'ychan
 >3576084|お恥ずかしい限りです|Anchadan beri kitob o'qimayapman. G'oyat uyatliman.|Уже давно совсем не читаю книг. Мне ужасно стыдно.
 @kinjienai|1|〜を禁じ得ない|...ni tiyib bo'lmaydi (his)|нельзя сдержать (чувство)|ot (his) + を禁じ得ない|kuchli his|T|禁じる («taqiqlamoq») + 得ない («qila olmaslik»): o'ziga taqiqlasa ham his chiqib ketadi|ずにはいられない harakat, を禁じ得ない faqat his, yozma
 >7562273|感嘆を禁じえない|Yulduzli osmon go'zalligidan hayratni tiyib bo'lmaydi.|Невозможно не восхищаться красотой звёздного неба.
@@ -215,7 +215,7 @@
 >-|[味といい値段といい]、この店は申し分ない。|Ta'mi ham, narxi ham — bu yerning kamchiligi yo'q.|Что вкус, что цены — это заведение безупречно.
 @narinari|1|〜なり〜なり|yo ..., yo ... (tanla)|хоть …, хоть …|lug'at shakli / ot + なり + なり|tanlov|T|なり eski «bo'lmoq» fe'lidan: «buni qilsang ham, uni qilsang ham bo'laver»|とか misol, なり〜なり tanlab, biror ish qil
 >10535720|煮るなり焼くなり|Qaynatasanmi, qovurasanmi — bilganingni qil.|Хоть вари, хоть жарь — делай что хочешь.
-@dano|1|〜だの〜だの|... deb, ... deb (norozi)|и то, и сё (с досадой)|oddiy shakl / ot + だの|sanash (norozilik)|T|だ + の: har bir gapni alohida keltirib, zerikish bilan sanaydi|とか betaraf, だの norozilik
+@dano|1|〜だの〜だの|... deb, ... deb (norozi)|и то, и сё (с досадой)|oddiy shakl / ot + だの (ikki marta)|sanash (norozilik)|T|だ + の: har bir gapni alohida keltirib, zerikish bilan sanaydi|とか betaraf, だの norozilik
 >89250|馬鹿だの何だの|U meni ahmoq deb, yana nimalardir deb so'kdi.|Она ругала меня и дураком, и как только не.
 @naritomo|1|〜なりとも|loaqal, ... bo'lsa ham|хоть сколько-нибудь|ot / miqdor + なりとも|eng kam miqdor|T|なり («bo'lmoq») + とも («bo'lsa ham»): shuginasi bo'lsa ham mayli|でも kundalik, なりとも yozma va kamtarona
 >8949949|多少なりとも|Xattotlik haqida ozmi-ko'pmi bilaman.|О каллиграфии я хоть немного, но знаю.

@@ -1,0 +1,88 @@
+# asos|Asosiy shakllar
+@desu|5|〜です・〜だ|...dir (bog'lama)|есть, является (связка)|ot, な-sifat + です / だ; o'tgan: でした / だった; inkor: ではない / じゃない|bog'lama|T|O'zbekchada «Tom talaba» deyish yetarli, yaponchada esa ot kesim bo'lsa bog'lama qo'yiladi: だ do'stona, です xushmuomala|い-sifat o'zi kesim bo'la oladi, unga だ qo'shilmaydi: 高いだ xato, 高いです to'g'ri
+>2196122|学生です|Tom talaba.
+@i_adj|5|い-sifat turlanishi|sifatning zamon va inkor shakllari|спряжение い-прилагательных|い → くない (inkor), かった (o'tgan), くなかった, くて (ulash)|sifat|T|い-sifat fe'lga o'xshab o'zi turlanadi, chunki uning ichida qadimdan kesimlik bor. Shuning uchun zamon です da emas, sifatning o'zida: 高かったです|いい ning asosi よ: よくない, よかった. 高いでした deyish xato
+>107485|忙しくない|U ertalab har doim ham band bo'lavermaydi.
+@na_adj|5|な-sifat turlanishi|otga o'xshash sifatlar|спряжение な-прилагательных|+ な (otdan oldin), だった, ではない, で (ulash), に (ravish)|sifat|T|な-sifat ma'noda sifat, lekin grammatikada otga yaqin: bog'lama bilan yuradi. な shu bog'lamaning otdan oldingi shakli|きれい va 嫌い い bilan tugasa ham な-sifat: きれいな人. きれくない xato, to'g'risi きれいじゃない
+>84164|静かだった|Xona ichi nihoyatda sokin edi.
+>117748|有名な|Uning akasi mashhur futbolchi.
+@mashouka|5|〜ましょうか|...ib beraymi?; ...aylikmi?|давайте я…?; может, …?|fe'l い-bosqichi + ましょうか|taklif|T|Iroda shakli + savol: qarorim tayyor, faqat sizning roziligingiz kerak|ませんか taklif (rozilik noma'lum), ましょうか ko'pincha yordam taklifi
+>2121414|持って来ましょうか|Yeyishga biror narsa olib kelaymi?
+# yuk|Yuklamalar
+@no_gen|5|の (qaratqich)|...ning|родительный падеж (чей, какой)|ot + の + ot|qaratqich|T|Ikki otni bog'laydi: birinchisi ikkinchisini aniqlaydi. Faqat egalik emas, tur, joy va material ham: 日本語の本|な faqat な-sifat bilan, の ot bilan: 病気の人, 元気な人
+>218297|私の|Bu mening kitobim.
+@ya|5|や|va (boshqalar ham)|и (в числе прочего)|ot + や + ot (+ など)|ro'yxat|T|Ro'yxat to'liq emas: bir nechtasi misol sifatida aytiladi, oxiriga ko'pincha など qo'shiladi|と to'liq ro'yxat, や namunalar, とか og'zaki
+>192322|レモンやライム|Limon va laym — nordon mevalar.
+@ka|5|か|...mi? (savol); yoki|вопросительная частица; или|gap oxiri + か; ot + か + ot|savol|T|Noaniqlik belgisi: gap oxirida savol, otlar orasida «yoki». So'z tartibi savolda ham o'zgarmaydi|Do'stona nutqda か o'rniga ohang ko'tariladi: 行く? 行くか erkakcha va qo'pol eshitilishi mumkin
+>1626298|猫ですか、それとも犬ですか|U mushukmi yoki itmi?
+@ne_yo|5|ね・よ|...a? (kelishamiz); ... -da, bil (yangi xabar)|ведь, правда?; же, ведь (сообщаю)|gap oxiri + ね / よ|ohang|T|ね: ma'lumot ikkalamizda bor, tasdiq so'rayman. よ: sizda yo'q ma'lumotni beryapman|Kattaga よ ni ko'p ishlatish o'rgatayotgandek eshitiladi, ね yumshatadi
+>4892690|あったかいですね|Bugun odatdagidan sal iliqroq-a.
+>191294|ほうがいいよ|Qorong'i tushgandan keyin ko'chaga chiqmagan ma'qul.
+@amari_nai|5|あまり〜ない|unchalik ... emas|не очень|あまり + inkor|daraja (inkor)|T|余り («ortiqcha»): ortiqcha darajada emas, ya'ni ozgina bor. Doim inkor bilan|全然〜ない mutlaqo yo'q, あまり〜ない unchalik emas. Inkorsiz あまり «haddan ortiq» degani
+>10990358|あまり好きではありません|Yozuv yozishni unchalik yoqtirmayman.
+# vaqt|Vaqt
+@to_doji|3|〜と同時に|...ishi bilan bir vaqtda; ham ..., ham|одновременно с; и в то же время|lug'at shakli / ot (+ である) + と同時に|bir vaqtlik|T|同 («bir xil») + 時 («vaqt»): ikki voqea bitta nuqtada|ながら bir ega, davomli ish; と同時に ikki ega va bir lahza ham bo'ladi
+>13492169|鳴ると同時に|Qo'ng'iroq chalinishi bilan dars boshlandi.|Урок начался одновременно со звонком.
+>109218|科学者であると同時に|U ham olim, ham musiqachi.|Он учёный и в то же время музыкант.
+@tsuideni|3|〜ついでに|...gan bahona, yo'l-yo'lakay|заодно, раз уж|lug'at / た-shakl; ot + の + ついでに|bir vaqtlik|T|序で («navbat, fursat»): asosiy ishga qo'shib ikkinchisini ham qilish|がてら bitta harakatda ikki maqsad, ついでに asosiy ish + qo'shimchasi
+>900042|行ったついでに|Nagoyaga borgan bahona bir oz nariga yurib, Gifuga ham o'tib keldik.
+@tatokoro|3|〜たところ|...sam, ... ekan|(сделал) и оказалось, что|た-shakl + ところ|kashfiyot|T|ところ («nuqta»): ish tugagan nuqtada natija ma'lum bo'ladi|たら kundalik, たところ rasmiy xabar. たところだ esa «hozirgina ...di»
+>141484|立ち寄ったところ|Yaqinda maktabdan qaytishda eski kitoblar do'koniga kirsam, anchadan beri izlagan kitobimni topib oldim.
+@kato_omou|2|〜(か)と思ったら|... desam, ... ekan; ...iboq|только …, как; думал, а оказалось|た-shakl / oddiy shakl + (か)と思ったら|kutilmaganlik|T|«Shunday deb o'ylagan edim» fikri tugamasidan haqiqat boshqa chiqadi. O'z ishiga aytilmaydi|たとたん aniq lahza, と思ったら kuzatuvchi hayrati
+>11013769|事故かと思ったら|Avariya desam, aslida kino suratga olinayotgan ekan.|Думал, авария, а оказалось — съёмки фильма.
+@niwatatte|2|〜にわたって|... davomida, bo'ylab (butun)|на протяжении, в масштабе|ot (davr, joy, soha) + にわたって / にわたる|qamrov|T|渡る («kesib o'tmoq»): bir chetdan ikkinchisigacha to'liq qamraydi|間 oddiy davr, にわたって uzunligi yoki kengligiga urg'u
+>208113|５０年にわたって|O'sha odam mamlakatni ellik yil davomida boshqargan.|Этот человек правил страной на протяжении пятидесяти лет.
+@ueda|2|〜上で|...gandan keyin, shu asosda; ...ishda|после того как, на основании; для|た-shakl / ot + の + 上で (keyin); lug'at shakli + 上で (maqsad, soha)|ketma-ketlik|T|上 («ust»): birinchi ish poydevor, ikkinchisi uning ustiga qo'yiladi|てから oddiy tartib, た上で birinchisi shart bo'lgan rasmiy qaror
+>138306|考えた上で|Ko'p xaridlar yaxshilab o'ylab ko'rilgach qilinadi.|Многие покупки совершаются после тщательного обдумывания.
+>190984|生活する上で|Kiyim va ovqat yashash uchun zarur.|Одежда и еда необходимы для жизни.
+# sabab|Sabab va natija
+@sueni|2|〜末(に)|uzoq ...dan keyin, oxiri|в результате долгого|た-shakl / ot + の + 末(に)|yakun|T|末 («oxir»): uzoq jarayonning so'nggi nuqtasi|結果 betaraf, 末に uzoq va mashaqqatli yo'ldan keyin
+>3046851|闘病生活の末|Uzoq davom etgan kasallikdan keyin erim vafot etdi.
+@ageku|2|〜あげく|shuncha ...ib, oxiri (yomon)|в конце концов (после мучений)|た-shakl / ot + の + あげく(に)|yakun (yomon)|T|揚げ句: zanjirli she'rning (連歌) eng oxirgi bandi. Undan umumiy «oxir-oqibat» ma'nosi chiqqan|末に betaraf ham bo'ladi, あげく doim yomon yoki afsusli
+>10548178|重ねた挙句|Mashaqqat ustiga mashaqqat chekib, oxiri u eri bilan ajrashdi.|Натерпевшись бед, она в конце концов развелась с ним.
+# zid|Qarama-qarshilik
+@warini|3|〜わりに(は)|...ga qaraganda (kutilmagan)|для (своего), относительно|oddiy shakl; な-sifat + な; ot + の + わりに(は)|kutilmaganlik|T|割 («ulush, nisbat»): nisbati kutilganidek emas|にしては aniq fakt (十歳にしては), わりに daraja bildiruvchi so'z (年のわりに)
+>104573|若いわりには|U yoshligiga qaramay juda yaxshi ish qildi.|Для своих молодых лет он поработал очень хорошо.
+@tsutsumo|2|〜つつ(も)|...a turib; ...sa-da|хотя и, одновременно|fe'l い-bosqichi + つつ(も)|zidlash / bir vaqtlik|T|つつ (takror va davom) + も: bir holat davom etib turgan holda ikkinchisi|ながら(も) ning yozma shakli
+>13178878|傾けつつも|Boshqalar fikriga quloq tutgan holda, o'z fikriga ega bo'lish muhim.|Важно, прислушиваясь к чужому мнению, иметь и своё.
+@nukini|2|〜抜きで・〜抜きにして|...siz, chetga qo'yib|без, оставив в стороне|ot + 抜きで / 抜きにして / 抜きの|istisno|T|抜く («sug'urib olmoq»): odatda bor narsani olib tashlash|なしで umuman yo'q, 抜きで ataylab olib tashlangan
+>11588722|挨拶は抜きにして|Rasmiy gaplarni qo'yib, qani, ovqatlanaylik.|Оставим церемонии, давайте есть.
+# taxmin|Taxmin va xabar
+@karasuruto|2|〜からすると・〜からして|...ga qaraganda|судя по|ot + からすると / からすれば / から見て|asosli taxmin|T|から (boshlanish nuqtasi) + する: xulosa shu dalildan boshlanadi|によると eshitilgan manba, からすると o'z kuzatuvidan xulosa
+>222272|空模様からすると|Osmon avzoyiga qaraganda yomg'ir yog'adigan.|Судя по небу, будет дождь.
+@furi|3|〜ふりをする|o'zini ...ganga solmoq|притворяться|oddiy shakl; な-sifat + な; ot + の + ふりをする|soxta ko'rinish|T|振り («harakat, tutim»): faqat tashqi harakat, ichi boshqa|ようにする harakat qilish, ふりをする aldash
+>105842|聞こえないふりをした|U gapimni eshitmaganga soldi.
+@souninai|3|〜そうにない・〜そうもない|...ishi amri mahol, ...digan emas|вряд ли, не похоже чтобы|fe'l い-bosqichi + そうにない / そうもない|inkor taxmin|T|そう («ko'rinish») + に + ない: bo'ladigan alomat ko'rinmaydi|ないだろう fikr, そうにない ko'rinib turgan alomat asosida
+>1528147|受かりそうにない|Haydovchilik imtihonidan o'tadigan emasman.
+# daraja|Daraja va ta'kid
+@kiru|3|〜きる・〜きれない|oxirigacha ...moq; ...ib tugatib bo'lmaydi|(сделать) полностью; не осилить|fe'l い-bosqichi + きる / きれる / きれない|to'liqlik|T|切る («kesmoq»): ishni oxirgi nuqtasida kesib qo'yish, orqada hech narsa qolmaydi|終わる oddiy tugash, きる to'liqlik va kuch
+>891764|食べきれない|Shuncha ovqatni bir o'zim yeb tugatolmayman.
+@kotoka|3|なんと〜ことか|naqadar ...!|как же, до чего|どんなに / なんと / どれほど + oddiy shakl (な-sifat + な) + ことか|undov|T|So'roq shakli javob kutmaydi: «qanchaligini aytib bo'lmaydi»|とても betaraf, ことか chuqur his
+>111370|年をとったことか|U naqadar qarib qolibdi!
+@nikuwaete|3|〜に加えて|...ga qo'shimcha ravishda|вдобавок к|ot + に加えて|qo'shish|T|加える («qo'shmoq»): borining ustiga yana bittasi|だけでなく kundalik, に加えて yozma
+>197728|ことに加え|U pianinochi bo'lishiga qo'shimcha, rassom hamdir.
+@mi|3|〜み|-lik (his)|-ость (ощущение)|ayrim い-, な-sifat o'zagi + み|otga aylantirish|T|さ o'lcham, み esa his va sifat: 重さ (necha kilo), 重み (salmoq). Faqat cheklangan sifatlarda: 甘み, 痛み, 楽しみ|さ deyarli hamma sifatga qo'shiladi, み faqat ayrimlariga
+>1991997|楽しみ|Yozgi ta'tilni intiqlik bilan kutyapman.
+# holat|Harakat bosqichi
+@kakeru|3|〜かけ・〜かける|chala ...gan, ...a boshlab qo'ygan|недо-, начать и не закончить|fe'l い-bosqichi + かける / かけの + ot|tugallanmaganlik|T|掛ける («ilmoq»): ish ilinib qolgan, tugamagan|始める boshlanish, かける o'rtada qolish
+>13066029|読みかけの本|Stolda chala o'qilgan kitobni qoldirib chiqib ketdim.|Я ушёл, оставив на столе недочитанную книгу.
+@tate|3|〜たて|yangi ...gan|свеже-, только что|fe'l い-bosqichi + たて (の + ot)|yangilik|T|立て («endi tikka turgan»): ish hozirgina tugagan. Asosan non, guruch, bo'yoq, xodim kabi yangiligi muhim narsalarga|たばかり har qanday ish, たて faqat yangiligi qadrlanadigan narsa
+>3052946|焼きたて|Yangi yopilgan nonning hidini yoqtiraman.
+@tokoro_naosu|3|〜直す|qaytadan ...moq|пере- (сделать заново)|fe'l い-bosqichi + 直す|takror (tuzatib)|T|直す («tuzatmoq»): birinchisi yaramagan, tuzatib yana qilinadi|また oddiy takror, 直す yaxshilash uchun
+>10699147|書き直した|Bu gapni qaytadan yozib chiqdim.
+@sokonau|2|〜損なう|...olmay qolmoq|упустить, не суметь|fe'l い-bosqichi + 損なう|muvaffaqiyatsizlik|T|損なう («shikast yetkazmoq»): imkoniyat boy berilgan|忘れる unutish, 損なう ulgurmaslik yoki xato qilish
+>190413|乗りそこなった|Jon-jahdim bilan yugurdim-u, poyezdga ulgurmadim.|Я бежал изо всех сил, но на поезд не успел.
+@kotonaku|2|〜ことなく|...masdan (yozma)|не (делая), без того чтобы|lug'at shakli + ことなく|bog'lash (inkor)|T|こと (ish) + なく («yo'q holda»): shu ish umuman yuz bermay|ないで kundalik, ことなく yozma; ことなしに esa «usiz bo'lmaydi»
+>11007846|変えることなく|Kanalni almashtirmay televizor ko'rib o'tirdim.
+# munosabat|Munosabat va asos
+@wokomete|3|〜を込めて|... bilan (his qo'shib)|вкладывая (чувство)|ot (心, 愛, 力, 怒り) + を込めて|holat (his)|T|込める («ichiga solmoq»): his yoki kuch ish ichiga joylanadi|で vosita, を込めて his va mehr
+>88588|心をこめて|U chin dildan go'zal qo'shiq kuyladi.|Она с душой спела прекрасную песню.
+@nikotaete|2|〜に応えて|...ga javoban|в ответ на (просьбу, ожидания)|ot (期待, 要望, アンコール) + に応えて|javob|T|応える («javob qaytarmoq»): kutilgan yoki so'ralgan narsani bajarish|に応じて holatga moslash, に応えて umidni oqlash
+>212708|アンコールに応えて|Pianinochi tomoshabinlar iltimosiga javoban ikkita kuy chaldi.|В ответ на вызовы на бис пианист сыграл две пьесы.
+@muki|3|〜向き|...ga mos (tabiatan)|подходящий для|ot + 向き (の / だ)|moslik|T|向く («qaramoq»): tabiatan shu tomonga qaragan, ya'ni mos. Yo'nalishda ham: 南向き|向け ataylab mo'ljallangan, 向き o'zi mos keladi
+>103153|青少年向きの|Uning o'smirlarga mos kitoblari ko'p.|У него много книг, подходящих для подростков.
+# majbur|Majburiyat, ruxsat, maslahat
+@zutomo|1|〜ずとも|...masa ham (yozma)|даже не (делая)|あ-bosqich + ずとも|yon berish (inkor)|T|ず (inkor) + とも («bo'lsa ham»)|なくても kundalik shakli
+>178322|当たらずとも遠からず|Fikring aniq bo'lmasa ham, haqiqatdan uzoq emas.|Твоя мысль если и не точна, то недалека от истины.
+@zunihaokanai2|1|〜ずにはおかない|albatta ...tiradi|непременно (заставит)|あ-bosqich + ずにはおかない (する → せず)|muqarrarlik|T|おく («o'z holiga qo'ymoq») inkori: qilmasdan tinch qo'ymaydi|ずにはすまない vaziyat talabi, ずにはおかない kuch yoki qat'iyat
+>137508|粉砕せずにはおかぬ|Omma boladek: ichida nima borligini ko'rish uchun hamma narsani albatta sindirib ko'radi.|Толпа как ребёнок: чтобы увидеть, что внутри, непременно всё разломает.

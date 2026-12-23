@@ -38,7 +38,7 @@
 # vaqt|Vaqt
 @tochu|4|〜途中(で)|...yo'lida, yarmida|по пути, на полпути|lug'at shakli / ot + の + 途中(で)|payt|T|途 («yo'l») + 中 («o'rta»): yo'lning o'rtasi. Keyin umuman «tugamagan ish» ma'nosiga kengaygan|最中 ayni qizg'in payt, 途中 oxiriga yetmagan
 >889707|帰る途中で|Uyga qaytishda tofu olib kel.
-@okini|3|〜おきに・〜ごとに|har ... oralab; har ...da|через каждые; каждый|son + sanoq so'z + おきに / ごとに|takror|T|置く («qoldirmoq»): orada shuncha qoldirib. 一日おき: bir kun tashlab, ya'ni ikki kunda bir|一日おき kun ora, 一日ごと har kuni
+@okini|3|〜おきに・〜ごとに|har ... oralab; har ...da|через каждые; каждый|son + sanoq so'z + おきに / ごとに|takror|T|置く («qoldirmoq»): orada shuncha qoldirib. 一日おき: bir kun tashlab, ya'ni ikki kunda bir|一日おき kun ora, 一日ごと har kuni. Daqiqa va soatda ikkalasi deyarli bir xil: 15分おきに, 15分ごとに
 >197373|１日おきに|Bill kun ora baliq oviga boradi.
 >235035|６時間ごとに|Har olti soatda dori ichish kerak.
 # sabab|Sabab va natija
@@ -48,12 +48,12 @@
 >4478287|手伝ってくれてありがとう|Yordam berganing uchun rahmat.
 @teyokatta|4|〜てよかった|...gani yaxshi bo'ldi|хорошо, что|て-shakl + よかった|baho|T|Ish bo'lib o'tgan, baho keyin beriladi: shuning uchun よい o'tgan zamonda|ばよかった aksincha: qilinmagan ishdan afsus
 >224568|会えてよかった|Sen bilan shu yerda uchrashganim yaxshi bo'ldi.
-@koto_ni|2|〜ことに|...ki (his)|к (удивлению, счастью)|た-shakl / い-, な-sifat + ことに|baho|T|Avval his aytiladi, keyin voqea: bosh gapga oldindan ohang beradi|て bilan ham bo'ladi, ことに yozma va ta'sirchan
+@koto_ni|2|〜ことに|...ki (his)|к (удивлению, счастью)|た-shakl, い-sifat; な-sifat + な + ことに|baho|T|Avval his aytiladi, keyin voqea: bosh gapga oldindan ohang beradi|て bilan ham bo'ladi, ことに yozma va ta'sirchan
 >11038972|ありがたいことに|Baxtimga, qo'shnim do'stim ekan.|К счастью, моим соседом оказался друг.
-@dakeni|2|〜だけに・〜だけあって|...gani uchun ham (munosib)|именно потому что; не зря же|oddiy shakl / ot + だけに, だけあって|sabab (munosib)|T|だけ («o'lcham»): o'z darajasiga munosib natija|から oddiy sabab, だけあって maqtov, だけに har ikkala natijaga
+@dakeni|2|〜だけに・〜だけあって|...gani uchun ham (munosib)|именно потому что; не зря же|oddiy shakl; な-sifat + な; ot + だけに, だけあって|sabab (munosib)|T|だけ («o'lcham»): o'z darajasiga munosib natija|から oddiy sabab, だけあって maqtov, だけに har ikkala natijaga
 >141414|専門家だけあって|Mutaxassis-da, bu sohani yaxshi biladi.|Недаром он специалист: хорошо разбирается в этой области.
 # shart|Shart
-@baai|4|〜場合(は)|... holda|в случае|oddiy shakl / ot + の + 場合|holat sharti|T|場 («joy») + 合 («to'g'ri kelmoq»): shunday vaziyat to'g'ri kelsa. Qoida va yo'riqnoma tili|とき chindan bo'ladigan payt, 場合 ehtimoldagi vaziyat
+@baai|4|〜場合(は)|... holda|в случае|oddiy shakl; な-sifat + な; ot + の + 場合|holat sharti|T|場 («joy») + 合 («to'g'ri kelmoq»): shunday vaziyat to'g'ri kelsa. Qoida va yo'riqnoma tili|とき chindan bo'ladigan payt, 場合 ehtimoldagi vaziyat
 >9011212|雨天の場合|Yomg'ir yog'sa, o'yin bekor qilinadi.
 @bayokatta|4|〜ばよかった|...sam bo'lar ekan (afsus)|надо было|ば-shakl + よかった|afsus|T|«Shunday qilganda yaxshi bo'lardi»: shart bajarilmagan, demak afsus|てよかった bajarilgan va xursand
 >4092131|持ってくればよかった|Soyabon olib kelsam bo'lar ekan.
@@ -61,7 +61,7 @@
 >204544|調べたらどうですか|Telefon kitobidan qarab ko'rsangiz-chi?
 @ba_ii|4|〜ばいい・〜たらいい|...sa bo'ladi; qanday ...sam ekan?|достаточно; как мне|ば / たら-shakl + いい|maslahat|T|Shart bajarilsa, natija «yaxshi»: demak shuning o'zi yetarli|べき majbur, ばいい shu yetarli
 >1063463|どう行けばいいですか|Stansiyaga qanday borsam bo'ladi?
-@karatoitte|2|〜からといって|... degani uchungina (emas)|только потому, что … (не значит)|oddiy shakl + からといって + inkor|yon berish|T|から («chunki») + といって («deb»): «shu sabab deb» xulosa chiqarma. Shuning uchun gap oxirida inkor yoki taqiq turadi|から sababni tan oladi, からといって rad etadi
+@karatoitte|2|〜からといって|... degani uchungina (emas)|только потому, что … (не значит)|oddiy shakl (ot, な-sifat + だ) + からといって|yon berish|T|から («chunki») + といって («deb»): «shu sabab deb» xulosa chiqarma. Shuning uchun gap oxirida inkor yoki taqiq turadi|から sababni tan oladi, からといって rad etadi
 >85209|貧しいからといって|Kambag'al deb odamni mensimay qarama.|Нельзя презирать людей только за то, что они бедны.
 # zid|Qarama-qarshilik
 @ga_but|5|〜が (lekin)|lekin, ammo|но, а|oddiy yoki ます shakl + が|zidlash|T|Ikki gapni yonma-yon qo'yadi, zidlik yumshoq. すみませんが kabi muqaddimada zidlik umuman yo'q|けど og'zaki, が yozma va rasmiy
@@ -70,23 +70,23 @@
 >2694252|嫌いだけど|Yomg'irni yoqtirmayman-u, hidi yoqadi.
 @noni|4|〜のに|...ga qaramay (hafsala pir)|хотя, несмотря на (досада)|oddiy shakl + のに (ot, な-sifat + な)|zidlash (norozilik)|W|の + に: «shu holat ustida» kutilganning aksi bo'ladi. Ajablanish yoki norozilik doim bor|けど betaraf, のに his bilan. Keyin iltimos yoki buyruq kelmaydi
 >229664|名誉があるのに|Shuncha puli va obro'si bor, baribir baxtli emas.
-@nagaramo|2|〜ながら(も)|...sa-da|хотя и|fe'l い-bosqichi, sifat, ot + ながら(も)|zidlash|T|«Shu holatda turib»: ikki holat birga, lekin bir-biriga zid|のに norozilik, ながらも yozma va xolis
+@nagaramo|2|〜ながら(も)|...sa-da|хотя и|fe'l い-bosqichi, ない-shakl, い-sifat; な-sifat, ot (+ であり) + ながら(も)|zidlash|T|«Shu holatda turib»: ikki holat birga, lekin bir-biriga zid|のに norozilik, ながらも yozma va xolis
 >212305|残念ながら|Afsuski, o'sha mish-mish rost.
 @kuseni|2|〜くせに|...bo'la turib (ta'na)|а ещё (упрёк)|oddiy shakl, ot + の, な-sifat + な + くせに|zidlash (ta'na)|T|癖 («yomon odat»): birovning kamchiligini yuziga aytish. Shuning uchun faqat boshqa odamni ayblab aytiladi|のに betarafroq, くせに haqoratomuz
 >108160|金持ちのくせに|U boy bo'la turib gadodek yashaydi.
-@nimokakawarazu|2|〜にもかかわらず|...ga qaramasdan|несмотря на|oddiy shakl / ot + にもかかわらず|zidlash (rasmiy)|T|関わる («aloqador bo'lmoq») inkori: natija bunga aloqasiz ravishda yuz berdi|のに hissiy va og'zaki, にもかかわらず xolis va yozma
+@nimokakawarazu|2|〜にもかかわらず|...ga qaramasdan|несмотря на|oddiy shakl; ot, な-sifat (+ である) + にもかかわらず|zidlash (rasmiy)|T|関わる («aloqador bo'lmoq») inkori: natija bunga aloqasiz ravishda yuz berdi|のに hissiy va og'zaki, にもかかわらず xolis va yozma
 >102382|大雪にもかかわらず|Qalin qorga qaramasdan u keldi.
-@monono|2|〜ものの|...gan bo'lsa-da|хотя (и сделал), но|oddiy shakl + ものの|zidlash|T|もの («fakt») + の: fakt tan olinadi, lekin kutilgan natija chiqmagan|けど og'zaki, ものの yozma: birinchi qismni tan olish kuchliroq
+@monono|2|〜ものの|...gan bo'lsa-da|хотя (и сделал), но|oddiy shakl; な-sifat + な / である; ot + である + ものの|zidlash|T|もの («fakt») + の: fakt tan olinadi, lekin kutilgan natija chiqmagan|けど og'zaki, ものの yozma: birinchi qismni tan olish kuchliroq
 >11992680|入ったものの|Yotoqqa kirdim-u, uxlay olmadim.|Лечь-то лёг, но уснуть не смог.
 @towaie|1|〜とはいえ|... desa ham, bo'lsa-da|хотя и, пусть даже|oddiy shakl / ot + とはいえ|zidlash (yozma)|T|と + は + 言え («de»): «shunday deyilsa ham», baribir|といっても og'zaki shakli
 >76485|若かったとはいえ|Yosh bo'lsam ham, bema'ni xato qilibman.|Хоть я и был молод, это глупейшая ошибка.
-@hanmen|2|〜反面・〜一方で|bir tomondan..., ikkinchi tomondan|с другой стороны|oddiy shakl + 反面 / 一方で|taqqoslash|T|反 («teskari») + 面 («yuz»): bitta narsaning ikki yuzi|一方で ikki xil narsaga ham bo'ladi, 反面 bitta narsaning ikki tomoni
+@hanmen|2|〜反面・〜一方で|bir tomondan..., ikkinchi tomondan|с другой стороны|oddiy shakl; な-sifat + な / である; ot + である + 反面 / 一方で|taqqoslash|T|反 («teskari») + 面 («yuz»): bitta narsaning ikki yuzi|一方で ikki xil narsaga ham bo'ladi, 反面 bitta narsaning ikki tomoni
 >11014022|強化した反面|Xavfsizlik kuchaydi, lekin ishlatish noqulay bo'lib qoldi.|Безопасность усилили, но пользоваться стало неудобно.
 @tatokorode|1|〜たところで|...gan bilan (foydasi yo'q)|даже если … (бесполезно)|た-shakl + ところで|yon berish|T|ところ («nuqta»): shu nuqtagacha borilsa ham, natija yo'q. Keyin doim inkor yoki befoydalik|ても betaraf, たところで oldindan umidsiz
 >10888782|やったところで|Uni qilgan bilan hech qanday foyda yo'q.|Даже если это сделать, никакой пользы не будет.
 @dokoroka|2|〜どころか|... u yoqda tursin, aksincha|не то что, наоборот|ot / oddiy shakl + どころか|zidlash (kuchli)|T|所 («daraja») + か: «shu darajami? yo'q, bundan ham narida»|ばかりか bir yo'nalishda qo'shadi, どころか ko'pincha teskarisiga buradi
 >182622|休養するどころか|U dam olish u yoqda tursin, odatdagidan ham ko'p ishladi.
-@nitaishite|3|〜に対して|...ga nisbatan; ...dan farqli|по отношению к; в отличие от|ot + に対して|yo'nalish, taqqoslash|T|対 («juft, qarama-qarshi»): yuzma-yuz turgan narsa. Shundan «...ga qarata» va «...dan farqli»|にとって baho beruvchi, に対して harakat yo'naltirilgan tomon
+@nitaishite|3|〜に対して|...ga nisbatan; ...dan farqli|по отношению к; в отличие от|ot + に対して; gap + の + に対して|yo'nalish, taqqoslash|T|対 («juft, qarama-qarshi»): yuzma-yuz turgan narsa. Shundan «...ga qarata» va «...dan farqli»|にとって baho beruvchi, に対して harakat yo'naltirilgan tomon
 >5213967|姉に対して|Opasidan farqli, singlisi kamgap.
 @nikurabete|3|〜に比べて|...ga qaraganda|по сравнению с|ot + に比べて|qiyos|T|比べる («taqqoslamoq») ning て shakli: ochiq qiyos|より qisqa va kundalik
 >665085|東京に比べて|London Tokioga qaraganda kichik.
@@ -97,18 +97,20 @@
 # maqsad|Maqsad, niyat, istak
 @tamem|4|〜ために (maqsad)|...ish uchun|чтобы, ради|lug'at shakli / ot + の + ために|maqsad|T|為 («foyda»): shu foyda yo'lida ongli harakat. Ega bitta va fe'l ixtiyoriy bo'lishi shart|ように ixtiyorsiz holat uchun: 忘れないように
 >110060|医者になるために|U shifokor bo'lish uchun qattiq o'qidi.
-@youni|4|〜ように|...sin deb, ...adigan qilib|чтобы (стало так)|imkoniyat / ない / ixtiyorsiz fe'l + ように|maqsad|T|様 («holat, ko'rinish»): shunday holat bo'lsin deb. Natija bevosita qo'limizda emas, shuning uchun imkoniyat va inkor shakllari|ために ongli maqsad
+@youni|4|〜ように|...sin deb, ...adigan qilib|чтобы (стало так)|imkoniyat / ない / ixtiyorsiz fe'l + ように|maqsad|T|様 («holat, ko'rinish»): shunday holat bo'lsin deb. Natija bevosita qo'limizda emas, shuning uchun imkoniyat va inkor shakllari|ために ongli maqsad. ます-shakl + ように gap oxirida tilak bildiradi: 〜ますように
 >11777933|分かるように|Tushunarli bo'lishi uchun sekinroq gapir.
+>233024|叶いますように|Barcha orzularing ushalsin.
 @you_iu|4|〜ように言う|...gin deb aytmoq|сказать, чтобы|lug'at / ない-shakl + ように + 言う, 頼む, 命じる|bilvosita buyruq|T|Buyruq so'zma-so'z emas, mazmuni («shunday holat bo'lsin») yetkaziladi|「〜しろ」と言う aynan so'zi, ように mazmuni
 >154200|運転しないように|Men unga mashina haydamaslikni maslahat berdim.
-@tsumori|4|〜つもり|...moqchi (niyat)|намереваться|lug'at / ない-shakl + つもりだ|niyat|T|積もり («to'planmoq, hisob»): ichda to'planib pishgan reja. Shuning uchun birovga savolda (つもりですか) qo'pol eshitilishi mumkin|ようと思う hozir tug'ilgan fikr, つもり pishgan niyat, 予定 tashqi reja
+@tsumori|4|〜つもり|...moqchi (niyat)|намереваться|lug'at / ない-shakl; ot + の + つもりだ|niyat|T|積もり («to'planmoq, hisob»): ichda to'planib pishgan reja. Shuning uchun birovga savolda (つもりですか) qo'pol eshitilishi mumkin|ようと思う hozir tug'ilgan fikr, つもり pishgan niyat, 予定 tashqi reja
 >151243|いくつもりです|Biz kelasi oy sayohatga bormoqchimiz.
 @youtoomou|4|〜(よ)うと思う|...sammi deyman|думаю (сделать)|irodali shakl (お-bosqich + う; ichidan + よう) + と思う|niyat|W|よう eski む (taxmin va iroda) dan. «Qilay» degan ichki gap と bilan iqtibos qilinadi|つもり dan yumshoqroq va yangiroq qaror
 >3313203|寝ようと思う|Bugun kechqurun ertaroq yotsam deyman.
 @youtosuru|3|〜(よ)うとする|...moqchi bo'lmoq, urinmoq|пытаться; вот-вот|irodali shakl + とする|urinish|T|«Qilay» deb harakat boshlangan, lekin hali bajarilmagan. Ko'pincha natija chiqmagan bo'ladi|てみる qilib ko'radi (bajariladi), ようとする boshlaydi, xolos
 >2045712|拾おうとした|Tom oyoq uchi bilan kalitni olmoqchi bo'ldi.
-@kotonisuru|4|〜ことにする|...ishga qaror qilmoq|решить (сделать)|lug'at / ない-shakl + ことにする|qaror (o'zim)|T|«Shu ishni tanlayman»: する ongli tanlov. ことにしている esa shaxsiy odat|ことになる boshqalar yoki vaziyat hal qilgan
+@kotonisuru|4|〜ことにする|...ishga qaror qilmoq|решить (сделать)|lug'at / ない-shakl + ことにする|qaror (o'zim)|T|«Shu ishni tanlayman»: する ongli tanlov. ことにしている esa shaxsiy odat|ことになる boshqalar yoki vaziyat hal qilgan. た-shakl + ことにする «...gandek tutmoq, deb hisoblamoq»
 >8545612|離れることにしました|Bostondan ketishga qaror qildim.
+>2229275|なかったことにしよう|Bu ish bo'lmagan deb hisoblaylik.
 @kotoninaru|4|〜ことになる|...adigan bo'ldi|(так) решено, получилось|lug'at / ない-shakl + ことになる|qaror (tashqi)|T|なる «o'zi bo'lmoq»: qarorning egasi ko'rsatilmaydi. O'zi hal qilgan ishni ham kamtarlik uchun shunday aytishadi|ことにする men qaror qildim. ことになっている qoida yoki kelishuv
 >78617|行くことになっています|Kelasi hafta Tokioga borishim kelishilgan.
 @niiku|5|〜に行く・〜に来る|...gani bormoq / kelmoq|идти/прийти, чтобы|fe'l い-bosqichi / ish oti + に + 行く, 来る|maqsad (yurish)|T|に borish nuqtasini bildiradi: bu yerda nuqta joy emas, ish|ために har qanday maqsad, に行く faqat yurish fe'llari bilan
@@ -122,18 +124,18 @@
 >1171029|来ないだろう|Bunday yomg'irda u kelmasa kerak.
 @kamo|4|〜かもしれない|balki, ehtimol|может быть|oddiy shakl (だ siz) + かもしれない|taxmin (zaif)|T|か + も + 知れない («bilib bo'lmaydi»): «shundaymi, bilib bo'lmaydi»|だろう dan ishonchi past
 >4066554|忙しいかもしれない|Tom band bo'lishi mumkin.
-@souda_v|4|〜そうだ (ko'rinish)|...ga o'xshaydi (ko'rinishidan)|похоже, выглядит; вот-вот|fe'l い-bosqichi; sifat い / な siz + そうだ (いい → よさそう)|ko'rinish|T|様 yoki 相 («ko'rinish») so'zidan deb qaraladi: ko'z bilan ko'rilgan belgi. Shuning uchun fe'lning tugallanmagan bosqichiga ulanadi|食べたそう (yegisi bor ko'rinadi), 食べたそうだ (yegan emish): ulanishi ma'noni belgilaydi
+@souda_v|4|〜そうだ (ko'rinish)|...ga o'xshaydi (ko'rinishidan)|похоже, выглядит; вот-вот|fe'l い-bosqichi; sifat い / な siz + そうだ (いい → よさそう, ない → なさそう)|ko'rinish|T|様 yoki 相 («ko'rinish») so'zidan deb qaraladi: ko'z bilan ko'rilgan belgi. Shuning uchun fe'lning tugallanmagan bosqichiga ulanadi|食べたそう (yegisi bor ko'rinadi), 食べたそうだ (yegan emish): ulanishi ma'noni belgilaydi. Inkori: 〜なさそう, fe'lda 〜そうもない. Ko'zga ochiq ko'rinib turgan sifatga (赤い, きれい) qo'shilmaydi, otga ham (faqat ot + ではなさそう)
 >2446699|泣き出しそう|Tom hozir yig'lab yuboradigandek edi.
 @souda_h|4|〜そうだ (eshitish)|...emish, ekan|говорят, что|oddiy shakl (ot + だ) + そうだ|xabar|T|To'liq gapga ulanadi: birovning tugallangan gapi o'zgarishsiz yetkaziladi|らしい o'z xulosasi ham aralash, そうだ sof xabar
 >2188160|上手だそうだ|U ovqatni yaxshi pishirar ekan.
 @youda|4|〜ようだ|...ga o'xshaydi, chamasi|похоже, кажется|oddiy shakl, ot + の, な-sifat + な + ようだ|taxmin (sezgi)|T|様 («ko'rinish, holat») dan: gapiruvchi o'z sezgisi bilan umumiy holatdan xulosa qiladi|みたいだ og'zaki shakli. らしい eshitilgan dalil
 >158173|食べたようだ|Nimadir yomon narsa yeb qo'ygan ko'rinaman.
-@mitai|4|〜みたいだ|...ga o'xshaydi, xuddi|как будто, похоже|oddiy shakl / ot + みたいだ|taxmin, o'xshatish|W|見たよう («ko'rgandek») dan qisqargan. Shuning uchun otga の siz, bevosita ulanadi|ようだ bilan ma'nosi bir xil, faqat og'zaki
+@mitai|4|〜みたいだ|...ga o'xshaydi, xuddi|как будто, похоже|oddiy shakl / ot + みたいだ|taxmin, o'xshatish|W|見たよう («ko'rgandek») dan qisqargan. Shuning uchun otga の siz, bevosita ulanadi|ようだ bilan ma'nosi bir xil, faqat og'zaki. ようだ dan farqli, な-sifatga ham な siz ulanadi
 >1107237|やって来たみたいだ|Nihoyat yoz kelganga o'xshaydi.
 @rashii|4|〜らしい|chamasi, eshitishimcha; ...ga xos|видимо, говорят; типичный|oddiy shakl / ot + らしい|taxmin (dalil)|T|Tashqi dalil (eshitilgan, o'qilgan) asosida. Ot bilan «haqiqiy shunday»: 男らしい|ようだ o'z sezgim, らしい tashqi manba
 >112434|知っているらしい|Chamasi u sirni biladi.
 >127179|男らしく|Erkakcha ish tut.
-@hazu|4|〜はずだ|...ishi kerak (asosli kutish)|должен (по логике)|oddiy shakl, ot + の, な-sifat + な + はずだ|kutish|W|Kelib chiqishi bahsli. Bir qarashga ko'ra 筈 — kamon o'qining ip kiradigan tirqishi: ip unga aniq mos tushadi, ya'ni «mos kelishi kerak». Asos bor, faqat hali ko'rilmagan|べき burch, はず mantiqiy xulosa
+@hazu|4|〜はずだ|...ishi kerak (asosli kutish)|должен (по логике)|oddiy shakl, ot + の, な-sifat + な + はずだ|kutish|W|Kelib chiqishi bahsli. Bir qarashga ko'ra 筈 — kamon o'qining ip kiradigan tirqishi: ip unga aniq mos tushadi, ya'ni «mos kelishi kerak». Asos bor, faqat hali ko'rilmagan|べき burch, はず mantiqiy xulosa. O'zining niyati haqida aytilmaydi, unda つもり
 >219677|売れるはずだ|Bu kitob yaxshi sotilishi kerak.
 @nichigainai|3|〜に違いない|shubhasiz, aniq|несомненно, наверняка|oddiy shakl / ot (だ siz) + に違いない|qat'iy taxmin|T|違い («farq») + ない: «bundan farqi yo'q», boshqacha bo'lishi mumkin emas|はず hisob-kitob, に違いない ichki ishonch
 >87018|病気に違いない|U aniq kasal.
@@ -149,7 +151,7 @@
 >78366|わかりかねます|Sababini tushunishim qiyin.
 @uru|2|〜得る・〜得ない|bo'lishi mumkin / mumkin emas|возможно / невозможно|fe'l い-bosqichi + 得る (うる, える) / 得ない (えない)|ehtimol|T|得る («qo'lga kiritmoq»): shu holat hosil bo'la oladi. Odamning mahorati haqida aytilmaydi|できる mahorat, 得る ehtimol
 >5804552|ありえない|Ishonchsiz do'stlik bo'lishi mumkin emas.
-@mai|2|〜まい|...masa kerak; ...masman|вряд ли; не стану|lug'at shakli + まい|inkor taxmin / iroda|W|Eski まじ («...masa kerak») dan. ないだろう va «qilmayman» ikkalasi ham shundan|ないだろう zamonaviy, まい yozma
+@mai|2|〜まい|...masa kerak; ...masman|вряд ли; не стану|lug'at shakli + まい; ichidan: 食べまい ham; する → すまい ham|inkor taxmin / iroda|W|Eski まじ («...masa kerak») dan. ないだろう va «qilmayman» ikkalasi ham shundan|ないだろう zamonaviy, まい yozma
 >186651|遠くはあるまい|Marsga sayohat qiladigan kun uzoq emasdir.
 @nikimatteiru|2|〜に決まっている|turgan gap, aniq|ясное дело, наверняка|oddiy shakl / ot + に決まっている|qat'iy taxmin|T|決まる («hal bo'lmoq»): allaqachon hal bo'lgan, muhokama shart emas|に違いない yozma ham bo'ladi, に決まっている og'zaki va hissiy
 >81018|負けるに決まっている|Demokratlar hali nomzod tanlamagan, lekin baribir yutqazishi aniq.
@@ -159,7 +161,7 @@
 @nakereba|4|〜なければならない|...ishi shart|должен, необходимо|ない-shakl (い siz) + ければならない / くてはいけない / なきゃ|majburiyat|T|«Qilmasa, bo'lmaydi»: ikkita inkor bitta «shart» ni beradi|べき ma'naviy maslahat, なければならない boshqa yo'l yo'q
 >158048|いなければならない|Uyda bo'lishim shart.
 >4772279|宿題しなきゃ|Uyga borib dars qilishim kerak.
-@bekida|3|〜べきだ|...ish kerak (to'g'risi shu)|следует, надлежит|lug'at shakli + べきだ (する → すべき ham)|burch|W|Eski べし (712-yil matnlarida bor) dan: «shunday bo'lgani tabiiy va to'g'ri»|なければならない qonun-qoida, べき gapiruvchining axloqiy fikri
+@bekida|3|〜べきだ|...ish kerak (to'g'risi shu)|следует, надлежит|lug'at shakli + べきだ (する → すべき ham)|burch|W|Eski べし (712-yil matnlarida bor) dan: «shunday bo'lgani tabiiy va to'g'ri»|なければならない qonun-qoida, べき gapiruvchining axloqiy fikri. Inkori: べきではない. O'zi bajarishi kerak bo'lgan qonuniy majburiyat uchun なければならない
 >103044|謝るべきだ|Menimcha, u o'qituvchidan uzr so'rashi kerak.
 @temoii|4|〜てもいい|...sa bo'ladi (ruxsat)|можно|て-shakl + も + いい|ruxsat|T|«Shunday qilinsa ham yaxshi»: qarshilik yo'q|てはいけない taqiq, てもかまわない «menga farqi yo'q»
 >10136743|言ってもいいですか|Fransuzcha aytsam bo'ladimi?
@@ -167,17 +169,18 @@
 >143872|話をしてはいけない|Kutubxonada gaplashish mumkin emas.
 @nakutemoii|4|〜なくてもいい|...masa ham bo'ladi|можно не (делать)|ない-shakl (い siz) + くてもいい|majburiyat yo'qligi|T|«Qilmasa ham yaxshi»: なければならない ning aniq inkori|ないほうがいい qilmagan yaxshi, なくてもいい farqi yo'q
 >3023061|来なくてもいい|Ertaga kelmasangiz ham bo'ladi.
-@hougaii|4|〜ほうがいい|...gan ma'qul|лучше (сделать)|た-shakl / ない-shakl + ほうがいい|maslahat|T|方 («tomon»): ikki yo'ldan shu tomoni yaxshi. た-shakl tanlangan yo'lni tugagandek tasavvur qiladi|たらどう yumshoq taklif, ほうがいい qilmasa zarar
+@hougaii|4|〜ほうがいい|...gan ma'qul|лучше (сделать)|た-shakl / ない-shakl + ほうがいい|maslahat|T|方 («tomon»): ikki yo'ldan shu tomoni yaxshi. た-shakl tanlangan yo'lni tugagandek tasavvur qiladi|たらどう yumshoq taklif, ほうがいい qilmasa zarar. Ijobiyda odatda た-shakl, inkorda ない-shakl: 行かなかったほうがいい emas
 >3616199|相談したほうがいい|Kimdir bilan maslahatlashgan ma'qul.
 @hitsuyou|4|〜必要がある|...ish zarur|необходимо|lug'at shakli + 必要がある|zarurat|T|必 («albatta») + 要 («kerak»): xolis zarurat|なければならない shaxsiy majburiyat ham, 必要がある faqat xolis
 >221384|洗う必要がある|Bu mashinani yuvish kerak.
 @zaruwoenai|2|〜ざるを得ない|...maslikning iloji yo'q|вынужден, не могу не|あ-bosqich + ざるを得ない (する → せざる)|majburlik|W|ざる — eski inkor ず ning otga ulanadigan shakli. «Qilmaslikni qo'lga kirita olmaydi», demak qilishga majbur|しかない tanlov qolmagan, ざるを得ない istamagan holda
 >86155|驚かざるを得なかった|Bu xabardan hayratlanmay ilojlari yo'q edi.
-@wakeniwaikanai|2|〜わけにはいかない|...a olmayman (vijdon, vaziyat)|нельзя (по совести, обстоятельствам)|lug'at / ない-shakl + わけにはいかない|majburlik|T|訳 («asos, mantiq») + 行かない: «mantiq shu tomonga yurmaydi». Kuch yetadi, lekin axloq yoki vaziyat yo'l qo'ymaydi|できない imkon yo'q, わけにはいかない axloqan mumkin emas
+@wakeniwaikanai|2|〜わけにはいかない|...a olmayman (vijdon, vaziyat)|нельзя (по совести, обстоятельствам)|lug'at / ない-shakl + わけにはいかない|majburlik|T|訳 («asos, mantiq») + 行かない: «mantiq shu tomonga yurmaydi». Kuch yetadi, lekin axloq yoki vaziyat yo'l qo'ymaydi|できない imkon yo'q, わけにはいかない axloqan mumkin emas. ない bilan ma'no aksiga aylanadi: 〜ないわけにはいかない «...maslikka bo'lmaydi», ya'ni majburman
 >84279|なるわけにはいかない|Yutqazgan odam bo'lib qololmayman.|Я не могу оказаться неудачником.
+>78014|叱らないわけにはいかなかった|Ota-ona bolani koyimaslikka iloj topolmadi.
 @shikanai|3|〜しかない|...ishdan boshqa iloj yo'q|остаётся только|lug'at shakli + しかない / ほかない|majburlik|T|しか〜ない («...dan boshqa yo'q») fe'l bilan: yagona yo'l qolgan|ざるを得ない istamaslik kuchli, しかない qaror ham bo'ladi
 >5748466|認めるしかなかった|Tomning mag'lubiyatni tan olishdan boshqa iloji qolmadi.
-@zuniwairarenai|2|〜ずにはいられない|...may tura olmayman|не могу удержаться|あ-bosqich + ずにはいられない|ixtiyorsizlik|T|ずに («qilmasdan») + いられない («tura olmaslik»): his ichkaridan majburlaydi|ざるを得ない tashqi sabab, ずにはいられない ichki his
+@zuniwairarenai|2|〜ずにはいられない|...may tura olmayman|не могу удержаться|あ-bosqich + ずにはいられない (する → せずに)|ixtiyorsizlik|T|ずに («qilmasdan») + いられない («tura olmaslik»): his ichkaridan majburlaydi|ざるを得ない tashqi sabab, ずにはいられない ichki his
 >147071|考えずにはいられない|Kelajakni o'ylamay turolmayman.
 @monoda|2|〜ものだ|odatda shunday; ...ar edi|как правило; бывало|lug'at shakli + ものだ; た-shakl + ものだ (xotira)|umumiy haqiqat|T|もの («narsa»): bu narsaning tabiati shu. O'tgan zamonda esa «shunday narsa edi», ya'ni xotira|ことだ shaxsiy maslahat, ものだ umumiy haqiqat
 >120177|早起きしたものだ|U yoshligida ko'pincha erta turar edi.
@@ -185,8 +188,9 @@
 >11317163|泊まるものか|Bunday mehmonxonada ikkinchi marta tunab bo'pman!|Ни за что больше не остановлюсь в таком отеле!
 @kotohanai|3|〜ことはない|...ishning hojati yo'q; hech qachon ...mas|незачем; не бывает|lug'at shakli + ことはない|zaruratsizlik|T|こと («ish») + は + ない: «bunday ish yo'q»: yo hojati yo'q, yo ro'y bermaydi|なくてもいい ruxsat, ことはない tasalli yoki inkor
 >8631882|会うことはない|Biz boshqa hech qachon uchrashmasak kerak.
+>191959|心配することはない|Men keldimmi, endi xavotirlanishning hojati yo'q.
 # daraja|Daraja va ta'kid
-@sugiru|4|〜すぎる|haddan ortiq|слишком|fe'l い-bosqichi; sifat い / な siz + すぎる|ortiqcha|T|過ぎる («o'tib ketmoq»): me'yor chizig'idan o'tgan. Doim salbiy|とても shunchaki ko'p, すぎる ortiqcha
+@sugiru|4|〜すぎる|haddan ortiq|слишком|fe'l い-bosqichi; sifat い / な siz + すぎる|ortiqcha|T|過ぎる («o'tib ketmoq»): me'yor chizig'idan o'tgan|とても shunchaki ko'p, すぎる ortiqcha. Odatda salbiy. ない → なさすぎる, いい → よすぎる
 >223081|難しすぎる|Bunday kitob unga haddan tashqari qiyin.
 @hodo|3|〜ほど|...adigan darajada|до такой степени, что|oddiy shakl / ot + ほど|daraja|T|程 («chegara, daraja»): holat qaysi chegaragacha yetgani|くらい yengil misol ham bo'ladi, ほど yuqori daraja
 >223876|痺れるほど|Bu xantal til uvishadigan darajada achchiq.
@@ -194,11 +198,11 @@
 >219382|見かけほど難しくない|Bu masala ko'ringanchalik qiyin emas.
 @bahodo|3|〜ば〜ほど|...gan sari|чем … тем|ば-shakl + lug'at shakli + ほど|mutanosiblik|T|Shart (ば) va daraja (ほど): biri oshsa, ikkinchisining chegarasi ham suriladi|につれて tabiiy o'zgarish, ば〜ほど har safar qilinganda
 >206690|読めば読むほど|Bu kitobni o'qigan sari tushunmay boraman.
-@dakedenaku|3|〜だけでなく|nafaqat..., ... ham|не только … но и|ot / oddiy shakl + だけでなく + も|qo'shish|T|だけ («faqat») inkori: chegara buziladi, yana qo'shiladi|ばかりか kutilmaganroq, のみならず yozma
+@dakedenaku|3|〜だけでなく|nafaqat..., ... ham|не только … но и|oddiy shakl; な-sifat + な; ot + だけでなく + も|qo'shish|T|だけ («faqat») inkori: chegara buziladi, yana qo'shiladi|ばかりか kutilmaganroq, のみならず yozma
 >115589|英語だけでなく|U nafaqat inglizcha, taycha ham gapira oladi.
 @bakarika|2|〜ばかりか|nafaqat, hatto|не только, но даже|ot / oddiy shakl + ばかりか|qo'shish|T|ばかり («faqat shu») + か (shubha): «faqat shumi? yo'q, bundan ortig'i ham bor»|だけでなく betaraf
 >177878|君ばかりか|Nafaqat sen, men ham baloga qoldim.|Не только ты, но и я попал под раздачу.
-@ueni|2|〜上に|ustiga-ustak|вдобавок, к тому же|oddiy shakl, ot + である / の + 上に|qo'shish|T|上 («ust»): bir narsa ustiga xuddi shu yo'nalishdagi boshqasi qo'yiladi|し og'zaki, 上に ikkinchisi og'irroq
+@ueni|2|〜上に|ustiga-ustak|вдобавок, к тому же|oddiy shakl; な-sifat + な / である; ot + である + 上に|qo'shish|T|上 («ust»): bir narsa ustiga xuddi shu yo'nalishdagi boshqasi qo'yiladi|し og'zaki, 上に ikkinchisi og'irroq
 >123606|迷った上に|Adashganim ustiga-ustak yomg'irda ham qoldim.|Мало того что заблудился, так ещё и под дождь попал.
 @kiri|2|〜きり|...gancha (qaytmadi)|с тех пор как … (и всё)|た-shakl + きり|chegara|T|切り («kesim»): o'sha nuqtada ish uzilgan, davomi yo'q|まま holat saqlangan, きり kutilgan davomi kelmagan
 >115118|出たきり|U uch yil oldin uydan chiqib ketgancha dom-daraksiz.|Он ушёл из дома три года назад, и с тех пор о нём ни слуху.
@@ -241,7 +245,7 @@
 >792549|読めるようになりたい|Yaponcha o'qiy oladigan bo'lmoqchiman.
 @younisuru|4|〜ようにする|...ishga harakat qilmoq|стараться (делать)|lug'at / ない-shakl + ようにする|odatga aylantirish|T|する — ongli kuch: shu holat bo'lishiga harakat qilaman, lekin har doim ham chiqmasligi mumkin|ことにする qaror, ようにする harakat
 >1175826|早起きをするようにしている|Ken erta turishga harakat qiladi.
-@mama|4|〜まま|...gancha, o'sha holatda|в том же состоянии, так и|た / ない-shakl, ot + の + まま|o'zgarmaslik|T|儘 («o'z holicha»): o'zgarishi kerak bo'lgan holat o'zgarmagan|ながら ish bilan ish, まま holat saqlangan
+@mama|4|〜まま|...gancha, o'sha holatda|в том же состоянии, так и|た / ない-shakl, い-sifat; な-sifat + な; ot + の + まま|o'zgarmaslik|T|儘 («o'z holicha»): o'zgarishi kerak bo'lgan holat o'zgarmagan|ながら ish bilan ish, まま holat saqlangan
 >9058115|開けたまま|Derazani ochiq qoldirib uxlash yaramaydi.
 @ppanashi|3|〜っぱなし|...gancha tashlab qo'yish|оставить (и не убрать)|fe'l い-bosqichi + っぱなし|beparvolik|T|放し («qo'yib yuborish»): qilib, tashlab ketish. Beparvolik tanqidi|まま betaraf, っぱなし tanqid
 >1070897|つけっぱなし|Televizorni yoqiq qoldirma!
@@ -274,7 +278,7 @@
 >156324|修理してもらった|Velosipedimni tuzattirdim.
 @teitadakemasu|4|〜ていただけますか|...ib bera olasizmi? (muloyim)|не могли бы вы|て-shakl + いただけますか / いただけませんか|muloyim iltimos|T|いただく («boshga ko'tarib olmoq», もらう ning kamtarona shakli) + imkoniyat: «sizdan shu yaxshilikni ola olamanmi?»|てください < てもらえますか < ていただけますか: shu tartibda muloyimroq
 >8652764|閉めていただけますか|Derazani yopib yubora olasizmi?
-@oninaru|4|お〜になる|(hurmatli kishi) ...moq|уважительная форма|お + fe'l い-bosqichi + になる|hurmat (尊敬語)|T|なる («o'zi bo'lmoq»): katta odamning ishi bevosita «qildi» deyilmaydi, «sodir bo'ldi» deyiladi. Bilvosita gap hurmat|お〜する men qilaman (kamtarona)
+@oninaru|4|お〜になる|(hurmatli kishi) ...moq|уважительная форма|お + fe'l い-bosqichi + になる|hurmat (尊敬語)|T|なる («o'zi bo'lmoq»): katta odamning ishi bevosita «qildi» deyilmaydi, «sodir bo'ldi» deyiladi. Bilvosita gap hurmat|お〜する men qilaman (kamtarona). Bir bo'g'inli va maxsus fe'llarda ishlatilmaydi: 見る → ご覧になる, いる → いらっしゃる, 食べる → 召し上がる
 >1167623|お飲みになりますか|Sut ichasizmi?
 @osuru|4|お〜する|(men siz uchun) ...moq|скромная форма|お + い-bosqich + する; ご + 漢語 + する|kamtarlik (謙譲語)|T|Ish suhbatdoshga tegishli bo'lgani uchun oldiga hurmat お si qo'yiladi, する esa oddiy: men qilaman|お〜になる katta odam qiladi. Ikkalasini almashtirish jiddiy xato
 >1229024|お返しします|U kitobni ertaga qaytarib beraman.
@@ -303,7 +307,7 @@
 >152861|母に代わって|Onam nomidan sizga xat yozyapman.
 @niyoruto|4|〜によると・〜によれば|...ga ko'ra|по словам, согласно|ot + によると + そうだ, らしい|manba|T|よる («tayanmoq») + shart: «shunga tayansak». Shuning uchun gap oxirida xabar shakli keladi|によって bilan adashtirmang: u sabab yoki usul
 >145164|新聞によれば|Gazetaga ko'ra, kecha kechqurun zilzila bo'lgan ekan.
-@nikakawarazu|2|〜にかかわらず・〜を問わず|...dan qat'i nazar|независимо от|ot / lug'at + ない + にかかわらず|bog'liqsizlik|T|関わる («aloqador bo'lmoq») inkori: natija bunga bog'liq emas|にもかかわらず «...ga qaramasdan»: bitta も ma'noni o'zgartiradi
+@nikakawarazu|2|〜にかかわらず・〜を問わず|...dan qat'i nazar|независимо от|ot / lug'at + ない + にかかわらず|bog'liqsizlik|T|関わる («aloqador bo'lmoq») inkori: natija bunga bog'liq emas|にもかかわらず «...ga qaramasdan»: bitta も ma'noni o'zgartiradi. を問わず faqat otga (年齢, 経験) qo'shiladi
 >74784|天候にかかわらず|To'y ob-havodan qat'i nazar o'tkaziladi.|Свадьба состоится независимо от погоды.
 @niojite|2|〜に応じて|...ga qarab, moslab|в соответствии с|ot + に応じて|moslashish|T|応じる («javob bermoq»): o'zgarishga mos javob|によって shunchaki farq, に応じて moslash
 >10136262|仕事量に応じて|Haq ish hajmiga qarab to'lanadi.|Вознаграждение платят в зависимости от объёма работы.
@@ -322,11 +326,11 @@
 @hamochiron|3|〜はもちろん|... u yoqda tursin, ... ham|не говоря уже о|ot + はもちろん|qo'shish|T|勿論 («bahs yo'q»): birinchisi muhokamasiz, ikkinchisi yangi xabar|だけでなく teng qo'shadi, はもちろん birinchisi o'z-o'zidan ayon
 >232358|あなたはもちろん|Sen-ku turgan gap, u ham adashyapti.|Не только ты, разумеется, но и он ошибается.
 # xulosa|Xulosa va inkor
-@wakeda|3|〜わけだ|demak, shuning uchun ekan-da|значит, вот почему|oddiy shakl, な-sifat + な + わけだ|xulosa|W|分け («ajratish») dan 訳 («sabab, mazmun»): faktlar ajratilib, mantiq chiqariladi|はずだ hali ko'rilmagan kutish, わけだ ma'lum faktning izohi
+@wakeda|3|〜わけだ|demak, shuning uchun ekan-da|значит, вот почему|oddiy shakl; な-sifat + な; ot + という / である + わけだ|xulosa|W|分け («ajratish») dan 訳 («sabab, mazmun»): faktlar ajratilib, mantiq chiqariladi|はずだ hali ko'rilmagan kutish, わけだ ma'lum faktning izohi
 >123541|断ったわけだ|Shuning uchun ular taklifini rad etishgan ekan-da.|Вот почему они отказались от её предложения.
-@wakedewanai|3|〜わけではない|... degani emas|это не значит, что|oddiy shakl + わけではない|qisman inkor|T|わけ («mantiq») inkori: «bundan shu xulosa chiqmaydi»|ない to'liq inkor, わけではない noto'g'ri xulosani tuzatadi
+@wakedewanai|3|〜わけではない|... degani emas|это не значит, что|oddiy shakl; な-sifat + な; ot + という + わけではない|qisman inkor|T|わけ («mantiq») inkori: «bundan shu xulosa chiqmaydi»|ない to'liq inkor, わけではない noto'g'ri xulosani tuzatadi
 >82454|寒いわけではない|Hokkaydo doim sovuq degani emas.
-@hazuganai|3|〜はずがない・〜わけがない|bo'lishi mumkin emas|не может быть|oddiy shakl + はずがない|qat'iy inkor|T|筈 / 訳 («asos») + ない: bunga hech qanday asos yo'q|ないはずだ «yo'q bo'lsa kerak» yumshoqroq
+@hazuganai|3|〜はずがない・〜わけがない|bo'lishi mumkin emas|не может быть|oddiy shakl; な-sifat + な; ot + の + はずがない|qat'iy inkor|T|筈 / 訳 («asos») + ない: bunga hech qanday asos yo'q|ないはずだ «yo'q bo'lsa kerak» yumshoqroq
 >120848|したはずがない|U bunday qilgan bo'lishi mumkin emas.
 @nisuginai|2|〜にすぎない|shunchaki, xolos|всего лишь|ot / oddiy shakl + にすぎない|kamaytirish|T|過ぎる («o'tmoq») inkori: bundan ortiq hech narsa emas|だけだ kundalik, にすぎない yozma va kamsituvchi
 >12191536|アマチュアにすぎない|Tom shunchaki havaskor, xolos.
@@ -344,7 +348,7 @@
 >11025687|しましょう|Ertaga havo ochiq bo'lsa, tennis o'ynaylik.
 @masenka|5|〜ませんか|...maymizmi? (taklif)|не … ли? (приглашение)|fe'l い-bosqichi + ませんか|taklif|T|Inkor savol rad etishga joy qoldiradi, shuning uchun ましょう dan muloyimroq|ましょうか «men qilib beraymi?» ma'nosida ham keladi
 >228961|散歩しませんか|Birga sayr qilmaymizmi?
-@jita|4|自動詞 va 他動詞|o'timsiz va o'timli fe'l|непереходный и переходный глагол|narsa + が + 自動詞; odam + が + narsa + を + 他動詞|fe'l juftligi|T|自 («o'zi») — holat o'z-o'zidan bo'ladi, 他 («boshqa») — kimdir qiladi: 開く va 開ける, 消える va 消す, つく va つける. Yaponchada «kim qildi» muhim bo'lmasa, o'timsizi tanlanadi|自動詞 + ている holat, 他動詞 + てある ataylab qilingan natija
+@jita|4|自動詞 va 他動詞|o'timsiz va o'timli fe'l|непереходный и переходный глагол|narsa + が + 自動詞; odam + が + narsa + を + 他動詞|fe'l juftligi|T|自 («o'zi») — holat o'z-o'zidan bo'ladi, 他 («boshqa») — kimdir qiladi: 開く va 開ける, 消える va 消す, つく va つける. Yaponchada «kim qildi» muhim bo'lmasa, o'timsizi tanlanadi|自動詞 + ている holat, 他動詞 + てある ataylab qilingan natija. O'timli juftda を, o'timsizda が
 >2263776|窓が開いた|Yuqori qavatda deraza ochildi.
 >8755676|電気を消さなかった|Tom chiroqni o'chirmadi.
 @mada_mou|4|まだ〜ていない・もう〜た|hali ...gani yo'q / allaqachon ...di|ещё не … / уже …|まだ + て-shakl + いない; もう + た-shakl|bosqich|T|Hali bo'lmagan ish holat bo'lib davom etyapti, shuning uchun た emas, ていない. Tugagan ish esa oddiy た|まだ食べなかった deyish xato: hozirgi holat haqida ていない kerak

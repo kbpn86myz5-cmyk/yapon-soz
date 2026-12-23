@@ -99,7 +99,7 @@ function learn() {
 
 // Test variantlari: javobga ma'nosi yaqin yoki "Farqi" da tilga olingan qoliplar chiqmaydi
 const near = (a, b) => a.cat === b.cat || similar(a, b) || related(a).includes(b) || related(b).includes(a) || cores(a).some(c => cores(b).includes(c));
-const PLAIN = ['masu', 'ta', 'te', 'nai', 'nda', 'wa', 'ga', 'mo']; // deyarli har gapga tushadi: noto'g'ri variant bo'lolmaydi
+const PLAIN = ['desu', 'i_adj', 'na_adj', 'no_gen', 'ka', 'ne_yo', 'ya', 'jita', 'wo', 'ni', 'masu', 'ta', 'te', 'nai', 'nda', 'wa', 'ga', 'mo']; // deyarli har gapga tushadi: noto'g'ri variant bo'lolmaydi
 function question(x, kind, pool = QOLIP) {
   const wrong = [];
   for (const o of [...shuffle(pool), ...shuffle(QOLIP)]) if (wrong.length < 3 && !PLAIN.includes(o.w) && !near(x, o) && !wrong.some(w => w === o || near(w, o))) wrong.push(o);
