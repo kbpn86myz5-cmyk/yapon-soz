@@ -1,6 +1,6 @@
 // Avval internet (yangilanish uchun), bo'lmasa saqlangan nusxa
-const C = 'yapon-soz-5', DICT = 'yapon-soz-dict-1'; // dict.txt o'zgarsa, DICT raqamini shu yerda va index.html da oshiring
-const FILES = ['./', 'words.js', 'srs.js', 'uz.txt', 'icon.png', 'manifest.webmanifest'];
+const C = 'yapon-soz-6', DICT = 'yapon-soz-dict-1'; // dict.txt o'zgarsa, DICT raqamini shu yerda va index.html da oshiring
+const FILES = ['./', 'words.js', 'srs.js', 'tahlil.js', 'izoh.js', 'uz.txt', 'icon.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(FILES))));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('yapon-soz') && k !== C && k !== DICT).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

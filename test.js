@@ -48,3 +48,32 @@ for (const [d, es] of days) {
   assert(seen.has(es[27].w), d);
 }
 const cats = {}; WORDS.forEach(x => cats[x.cat] = (cats[x.cat] || 0) + 1); console.log('OK', WORDS.length, cats);
+
+// so'z tahlili
+{
+  const A = new Function(['words.js', 'tahlil.js', 'izoh.js'].map(f => fs.readFileSync(f)).join('\n') + ';return{WORDS,KANJI,TAHLIL,segs,manba,turi,yozilish,oqilish,shakl,oila,kata,isHan}')();
+  const H = s => s.replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt() - 96)), by = w => A.WORDS.find(x => x.w === w);
+  let ist = 0;
+  for (const x of A.WORDS) {
+    const t = A.TAHLIL.get(x.w); assert(t && t.pos.length, x.w + ": tahlil yo'q");
+    assert(A.turi(x).every(r => r[1]), x.w + ': turi'); assert(A.oqilish(x).every(r => r[0] && r[1]), x.w);
+    for (const c of x.w) if (A.isHan(c) && c !== '々') assert(A.KANJI.get(c)?.uz, x.w + ' ' + c);
+    if (t.seg === '?') { ist++; continue; }
+    if (!t.seg) continue;
+    const S = A.segs(t);
+    assert.equal(H(S.map(s => s.k ? s.r : s.c).join('')), H(x.r), x.w + ": bo'laklar o'qilishga teng emas");
+    S.forEach((s, i) => {
+      if (s.k.includes('p')) assert(/[っん]$/.test(S[i - 1].r || S[i - 1].c), x.w + ': p');
+      if (s.k.slice(1).includes('s')) assert(/^[かきくけこさしすせそたちつてとぱぴぷぺぽ]/.test(S[i + 1].r || S[i + 1].c), x.w + ': っ');
+    });
+    for (const y of A.yozilish(x)) assert(!/undefined|\(\)/.test(y.t), x.w + y.t);
+    for (const s of A.shakl(x)) assert(s.every(Boolean), x.w);
+  }
+  assert(ist < 30, 'istisno ' + ist);
+  assert(!by('ある') && !by('いい') && !by('行く') && !by('問う')); // shakli qoidadan chiqadigan so'zlar yo'q
+  const f = (w, i) => A.shakl(by(w))[i][1];
+  assert.equal(f('増やす', 0), '増やします'); assert.equal(f('減る', 1), '減って'); assert.equal(f('去る', 2), '去らない'); assert.equal(f('栄える', 1), '栄えて'); assert.equal(f('接する', 0), '接します'); assert.equal(f('詳しい', 0), '詳しかった');
+  assert.equal(A.manba(by('会議'))[0], '漢語'); assert.equal(A.manba(by('締め切り'))[0], '和語'); assert.equal(A.manba(by('梅雨'))[0], '熟字訓'); assert.equal(A.manba(by('マンション'))[0], '外来語');
+  assert(A.oqilish(by('発表')).length === 3 && A.oqilish(by('虫歯'))[1][1].includes('連濁'));
+  console.log(`Tahlil: ${A.TAHLIL.size} so'z, ${A.KANJI.size} ieroglif, ${ist} istisno`);
+}

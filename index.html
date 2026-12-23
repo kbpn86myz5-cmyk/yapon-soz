@@ -34,14 +34,14 @@ button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 .card{flex:1;text-wrap:balance;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 20px;display:flex;flex-direction:column;justify-content:center;gap:12px;text-align:center;overflow-wrap:anywhere}
 .big{font-size:52px;line-height:1.2}.read{font-size:22px;color:var(--dim)}
 .tr{font-size:20px}.ex{border-top:1px solid var(--line);padding-top:16px;margin-top:4px;display:grid;gap:6px}
-textarea{min-height:88px}
+textarea{min-height:88px}.link.word{flex:1;color:inherit;padding:0}.list>.why{display:block}.why p{margin-top:4px}.why .dim{white-space:normal}.why strong{text-align:right}.why>strong{font-size:20px}.why .top{gap:12px}
 .ja{text-wrap:balance;font-size:22px;line-height:1.6}.ja b{color:var(--ai)}
 .ok{border-color:var(--ok);color:var(--ok);font-weight:600}.no{border-color:var(--bad);color:var(--bad)}
 textarea,input{width:100%;min-height:48px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 </style>
 </head>
 <body><main id="app"></main>
-<script src="words.js"></script><script src="srs.js"></script>
+<script src="words.js"></script><script src="srs.js"></script><script src="tahlil.js"></script><script src="izoh.js"></script>
 <script>
 const KEY = 'yapon-soz', MINE = "Mening so'zlarim", app = document.getElementById('app');
 const empty = () => ({ s: {}, u: [], m: {}, rev: false, lv: 0, n: 10 }); // s: takrorlash, u: o'z so'zlari, m: o'z gaplari, lv: daraja (0: hammasi), n: kunlik yangi so'z
@@ -111,10 +111,31 @@ function cat(c) {
   const w = inCat(c), here = () => inCat(c).length ? cat(c) : home();
   show(`${back(`${w.length} ta so'z`)}<h1>${esc(c)}</h1>
   <div class="row"><button class="main" data-a="cards">Kartochkalar</button>${w.some(x => x.ex) ? '<button data-a="use">Gapda ishlatish</button>' : ''}</div>
-  <div class="list words">${w.map(x => `<div><div><span lang="ja" class="tr">${esc(x.w)}</span> <span class="dim" lang="ja">${x.r === x.w ? '' : esc(x.r)}</span>${both(x.uz, x.ru)}</div>${c === MINE ? `<button data-a="del" data-v="${esc(x.w)}">O'chirish</button>` : `<button data-a="say" data-v="${esc(x.w)}" aria-label="Tinglash: ${esc(x.w)}">Tinglash</button>`}</div>`).join('')}</div>`,
-  { back: home, say, use: () => use(c, here),
+  <p class="dim">So'zni bossangiz, uning turi va nega shunday yozilishi, o'qilishi ochiladi.</p>
+  <div class="list words">${w.map(x => `<div><button class="link word" data-a="izoh" data-v="${esc(x.w)}"><span lang="ja" class="tr">${esc(x.w)}</span> <span class="dim" lang="ja">${x.r === x.w ? '' : esc(x.r)}</span>${both(x.uz, x.ru)}</button>${c === MINE ? `<button data-a="del" data-v="${esc(x.w)}">O'chirish</button>` : `<button data-a="say" data-v="${esc(x.w)}" aria-label="Tinglash: ${esc(x.w)}">Tinglash</button>`}</div>`).join('')}</div>`,
+  { back: home, say, use: () => use(c, here), izoh: v => { const y = scrollY; izoh(v, () => { cat(c); scrollTo(0, y); }); },
     cards: () => { const q = queue(w, st.s, dayOf(), st.n); cards(q.length ? q : shuffle(w).slice(0, 20), here); },
     del: v => { if (!confirm(`"${v}" o'chirilsinmi?`)) return; st.u = st.u.filter(x => x.w !== v); delete st.s[v]; delete st.m[v]; save(); here(); } });
+}
+
+// So'z tahlili: turi, nega shunday yoziladi va o'qiladi, shakllari, oilasi
+function izoh(w, exit) {
+  const x = all().find(o => o.w === w), t = TAHLIL.get(w), rows = l => `<div class="list">${l.join('')}</div>`;
+  const row = (a, b, n = '') => `<div class="why"><div class="top"><span class="dim">${a}</span><strong>${b}</strong></div>${n ? `<p class="dim">${n}</p>` : ''}</div>`;
+  const J = s => `<span lang="ja">${esc(s)}</span>`, yz = yozilish(x), sh = shakl(x), ol = oila(x, WORDS);
+  const link = o => `<button data-a="go" data-v="${esc(o.w)}"><span><span lang="ja" class="tr">${esc(o.w)}</span> <span class="dim" lang="ja">${o.r === o.w ? '' : esc(o.r)}</span><br><span class="dim">${esc(o.uz)}</span></span><span aria-hidden="true">›</span></button>`;
+  const ant = (t?.ant || []).map(a => WORDS.find(o => o.w === a) || a);
+  show(`${back(esc(x.cat))}<div>${ja(esc(x.w), 'big')}${x.r === x.w ? '' : ja(esc(x.r), 'read')}<div class="tr">${both(x.uz, x.ru)}</div></div>
+  <button data-a="say">Tinglash</button>
+  ${x.ex ? `<div class="ex">${ja(mark(x.ex), 'ja')}${exTr(x)}</div>` : ''}
+  ${t ? `<h2>Turlari</h2>${rows(turi(x).map(([a, b]) => row(a, esc(b))))}` : ''}
+  ${yz.length ? `<h2>Nega shunday yoziladi?</h2>${rows(yz.map(k => `<div class="why"><div class="top"><span lang="ja" class="big">${k.c}</span><strong>${esc(k.uz)}</strong></div>${k.t ? `<p>${esc(k.t)}.</p>` : ''}<p class="dim">${k.on ? 'On: ' + J(k.on.replace(/ /g, '、')) + '. ' : ''}${k.kun ? 'Kun: ' + J(k.kun.replace(/ /g, '、')) + '. ' : ''}${k.st} chiziq.</p></div>`))}` : ''}
+  ${t ? `<h2>Nega shunday o'qiladi?</h2>${rows(oqilish(x).map(([a, b]) => `<div class="why"><strong lang="ja">${esc(a)}</strong><p>${esc(b[0].toUpperCase() + b.slice(1))}.</p></div>`))}` : ''}
+  ${sh.length ? `<h2>Shakllari</h2>${rows(sh.map(([a, b, q]) => row(esc(a), J(b), esc(q))))}` : ''}
+  ${ant.length ? `<h2>Zid ma'nosi</h2>${rows(ant.map(o => o.w ? link(o) : `<div>${J(o)}</div>`))}` : ''}
+  ${ol.length ? `<h2>Shu ieroglifli so'zlar</h2>${ol.map(([c, l]) => `<p>${J(c)} ${esc(KANJI.get(c).uz)}</p>${rows(l.map(link))}`).join('')}` : ''}
+  <p class="dim">Manba: turkumi va zid ma'nosi <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a>, o'qilish va chiziqlar <a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project">KANJIDIC2</a> (CC BY-SA 4.0), tuzilishi <a href="https://github.com/skishore/makemeahanzi">Make Me a Hanzi</a> (LGPL). Ieroglif ma'nosining o'zbekchasi bizniki, shakllar qoida bo'yicha hisoblangan.</p>`,
+  { back: exit, say: () => say(x.r), go: v => izoh(v, () => izoh(w, exit)) });
 }
 
 function done(text, exit) {
@@ -125,14 +146,14 @@ function cards(q, exit) {
   let n = 0;
   (function next() {
     if (!q.length) return done(`${n} ta so'z ko'rib chiqildi.`, exit);
-    const x = q[0], acts = { back: exit, say: () => say(x.r), sayEx: () => say(x.ex) };
+    const x = q[0], acts = { back: exit, say: () => say(x.r), sayEx: () => say(x.ex), izoh: () => izoh(x.w, flip) };
     const front = st.rev ? `<div class="tr">${both(x.uz, x.ru)}</div>` : ja(esc(x.w), 'big');
     show(`${back(`${q.length} ta qoldi`)}<div class="card" data-a="flip">${front}<p class="dim">Avval o'zingiz eslang</p></div><button class="main" data-a="flip">Javobni ko'rish</button>`, { ...acts, flip });
     function flip() {
       show(`${back(`${q.length} ta qoldi`)}<div class="card">${ja(esc(x.w), 'big')}${x.r === x.w ? '' : ja(esc(x.r), 'read')}<div class="tr">${both(x.uz, x.ru)}</div>
       ${x.ex ? `<div class="ex">${ja(mark(x.ex), 'ja')}${exTr(x)}</div>` : ''}
       ${st.m[x.w] ? `<div class="ex"><span class="dim">Sizning gapingiz</span>${ja(esc(st.m[x.w]), 'ja')}</div>` : ''}
-      <div class="row"><button data-a="say">So'zni tinglash</button>${x.ex ? '<button data-a="sayEx">Gapni tinglash</button>' : ''}</div></div>
+      <div class="row"><button data-a="say">So'zni tinglash</button>${x.ex ? '<button data-a="sayEx">Gapni tinglash</button>' : ''}</div><button data-a="izoh">Nega shunday?</button></div>
       <div class="row"><button class="no" data-a="g" data-v="again">Unutdim</button><button data-a="g" data-v="hard">Qiyin</button><button class="ok" data-a="g" data-v="good">Bilaman</button></div>`,
       { ...acts, g: g => { st.s[x.w] = grade(st.s[x.w], g, dayOf()); save(); q.shift(); g === 'again' ? q.splice(3, 0, x) : n++; next(); } });
     }
