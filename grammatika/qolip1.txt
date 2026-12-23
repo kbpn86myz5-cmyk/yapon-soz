@@ -1,0 +1,163 @@
+# asos|Asosiy shakllar
+@masu|5|〜ます|fe'l (xushmuomala)|вежливая форма|fe'l い-bosqichi + ます|xushmuomalalik (丁寧語)|W|Eski 参らす (yuqori kishiga kamtarona xizmat qilmoq) so'zidan qisqargan. Shuning uchun gap mazmunini emas, tinglovchiga hurmatni bildiradi|Lug'at shakli (食べる) bilan ma'nosi bir xil, farqi faqat kimga gapirilayotganida
+>11013937|食べます|Nonushtada doim non yeyman.
+@ta|5|〜た|o'tgan zamon, tugagan ish|прошедшее время|fe'l て-shakli asosi + た / だ|zamon va tugallik|W|Eski たり dan qolgan: て + あり, ya'ni «qilib bo'lingan holda bor». Shuning uchun た faqat o'tmishni emas, tugaganlikni ham bildiradi|ている davom etayotgan holat, た tugagan ish
+>101114|受け取った|U qizdan sovg'a oldi.
+@nai|5|〜ない|-mayman, inkor|отрицание|fe'l あ-bosqichi + ない (う bilan tugasa わ + ない)|inkor|T|ない い-sifat kabi turlanadi: なかった, なくて, なければ. Shuning uchun inkor fe'l ham sifat qoidasi bilan o'zgaradi|ません xushmuomala, ず yozma va eski inkor
+>120792|知らない|U qayerda yashashini bilmayman.
+@te|5|〜て|-ib, va|деепричастие, связка|fe'l て-shakli|bog'lash|W|Tugallikni bildirgan eski つ ning ulash shakli. Birinchi ish tugab, ikkinchisiga ulanadi: tartib yoki usul shundan chiqadi|と otlarni, て esa fe'l va sifatlarni ulaydi
+>110037|行って|U quduqqa borib, suv olib keldi.
+@nda|4|〜んです・〜のだ|gap shundaki, axir|дело в том, что|oddiy shakl + の + です (ot, な-sifat + な)|izohlash|T|の oldingi gapni «ish, holat» degan otga aylantiradi, です uni bayon qiladi: «holat shunday». Shu sababli oddiy xabar emas, tushuntirish ohangi chiqadi|から to'g'ridan-to'g'ri sabab, んです esa vaziyatni izohlaydi
+>1050486|続いているんです|Gap shundaki, kechadan beri ichim ketyapti.
+>1008408|作ったんですか|Buni o'zingiz yasaganmisiz?
+@nasai|4|〜なさい|qil (buyruq)|делай|fe'l い-bosqichi + なさい|buyruq|W|Hurmatli なさる (qilmoq) fe'lining buyruq shaklidan. Ota-ona va o'qituvchi ishlatadi: buyruq, lekin qo'pol emas|てください iltimos, なさい yuqoridan pastga buyruq
+>127080|調べなさい|Notanish so'zlarni lug'atdan qara.
+@tekudasai|5|〜てください|iltimos, ...ing|пожалуйста, сделайте|て-shakl + ください|iltimos|T|くださる («yuqoridan menga bermoq») ning buyruq shakli: «qilib bering». Harakat sovg'a sifatida so'raladi|てもらえますか yanada yumshoq, chunki savol
+>1035012|教えてください|Sohilga boradigan yo'lni aytib bering.
+@tai|5|〜たい|...gim keladi|хочу (сделать)|fe'l い-bosqichi + たい|istak|W|Eski いたし (og'riqli, 痛い) dan, degan qarash keng tarqalgan: istak «og'riq darajasida». い-sifat kabi turlanadi|Faqat o'z istagi. Boshqa odam haqida たがっている deyiladi
+>121009|知りたい|U bu yerga keladimi-yo'qmi, bilgim keladi.
+@hoshii|4|〜てほしい|(birov) qilishini xohlayman|хочу, чтобы кто-то сделал|て-shakl + ほしい (kimga: に)|istak|W|Eski 欲る (istamoq) fe'liga borib taqaladi. て bilan birovning harakatini «istayman» ma'nosi chiqadi|たい o'zim qilaman, てほしい boshqasi qiladi
+>2409473|愛してほしい|Meni borligimcha sevishingni istayman.
+@naide|3|〜ないで・〜ずに|...may|не делая|ない-shakl + で; あ-bosqich + ずに (する → せずに)|bog'lash (inkor)|T|ず eski inkor yordamchi, に holatni bildiradi: «qilmagan holatda». ないで shu ma'noning og'zaki shakli|なくて ko'pincha sabab, ないで esa usul yoki «o'rniga»
+>97557|挨拶もしないで|Ular salom ham bermay o'tib ketishdi.
+>1485554|守らずに|U qutini qo'riqlamay tashlab ketdi.
+@kanou|4|〜られる・〜える|qila olmoq|мочь, уметь|godan: え-bosqich + る; ichidan: + られる; する → できる, 来る → 来られる|imkoniyat|T|られる ning asl ma'nosi «o'z-o'zidan sodir bo'lmoq». Ish qarshiliksiz yuz bersa, u «mumkin» bo'ladi|ことができる rasmiyroq, ma'nosi bir xil
+>2795023|寝られる|Mening alohida qobiliyatim — istalgan joyda uxlay olishim.
+# yuk|Yuklamalar
+@wa|5|は|gap mavzusi: ...ga kelsak|тема предложения|ot + は (wa deb o'qiladi)|mavzu|T|は suhbatdoshga ma'lum narsani ajratib qo'yadi, yangi xabar undan keyin keladi. は bilan yoziladi, chunki eski imlo saqlangan|が yangi yoki aynan shu egani ko'rsatadi: «kim?» degan savolning javobi が oladi
+>153153|私は|Men fojiadan ko'ra komediyani yoqtiraman.
+@ga|5|が|ega: aynan u|подлежащее|ot + が|kelishik|T|Eski tilda が qaratqichni bildirgan (我が国: bizning mamlakat). Qaratqich gapning egasi keyinchalik asosiy egaga aylangan|好き, 上手, できる, 欲しい oldida ham が: chunki bu so'zlar holatni bildiradi, harakatni emas
+>78554|雷が|Momaqaldiroq guldirab, yomg'ir yog'a boshladi.
+>10100264|ポテトサラダが嫌い|Tom kartoshkali salatni yoqtirmaydi.
+@wo|5|を|...ni; ...dan o'tib|винительный падеж|ot + を (o deb o'qiladi)|kelishik|T|Harakat to'liq tushadigan narsani bildiradi. 道を歩く, 家を出る da esa harakat o'tadigan yoki tashlab ketiladigan joy|に yetib boriladigan nuqta, を harakat qamrab oladigan narsa
+>100415|商売を|U otasidan o'sha savdo ishini meros qilib oldi.
+>184354|学校を出た|Maktabni bitirgandan keyin nima qilmoqchisan?
+@ni|5|に|...da, ...ga (aniq nuqta)|в, к (точка)|ot + に|kelishik|T|に nuqtani belgilaydi: vaqt nuqtasi, borish nuqtasi, turgan joy, qabul qiluvchi. Hamma ma'nosi shu bitta tasavvurdan|で ish bo'layotgan maydon, に mavjud bo'lish nuqtasi. 今日, 明日 nisbiy vaqt bo'lgani uchun に olmaydi
+>139663|三月二十日に|Bitirish marosimi yigirmanchi martda o'tkaziladi.
+@de|5|で|...da (ish joyi), ... bilan (vosita)|в (место действия), с помощью|ot + で|kelishik|W|Eski にて («...da turib») qisqargan: ish nima ichida yoki nima yordamida bo'lishini bildiradi|公園にいる (bor), lekin 公園で遊ぶ (ish qiladi)
+>2853012|図書館で|Tom hozir kutubxonada shug'ullanyapti.
+>232422|バスで|Siz maktabga avtobusda borasizmi?
+@e|5|へ|...ga tomon|в направлении|ot + へ (e deb o'qiladi)|kelishik|W|Eski 辺 («atrof, tomon») otidan: yo'nalish ustun, yetib borish shart emas|に yetib boriladigan nuqta, へ yo'nalish. Ko'p holda ikkalasi ham to'g'ri
+>156655|山へ|Toqqa borsammikan deb turibman.
+@to|5|と|... bilan, va|с, и|ot + と|kelishik|T|Ikki tomon teng qatnashadi: uchrashish, urishish, turmush qurish bir o'zi bo'lmaydi. Iqtibosda ham と: aytilgan gap bilan fikr «teng»|に会う men borib uchrashaman, と会う o'zaro uchrashamiz. や to'liq bo'lmagan ro'yxat
+>9207340|私と一緒に|Tom men bilan birga Bostonga bordi.
+@mo|5|も|ham|тоже, также|ot + も (は, が, を o'rniga)|yuklama|T|Oldingi narsaga yana bittasini qo'shadi. Shuning uchun は, が, を ning o'rnini egallaydi, に, で, と dan esa keyin turadi (にも, でも)|も〜も: «ham..., ham...»
+>1518087|私も|Men ham u bilan aynan bir fikrdaman.
+@karamade|5|〜から〜まで|...dan ...gacha|от … до|ot + から, ot + まで|chegara|W|から eski 柄 («kelib chiqish, manba») so'zidan: boshlanish nuqtasi. まで yetib boriladigan oxirgi chegara|までに muddat: «...gacha ulgurib»
+>192201|朝から晩まで|Rojer ertalabdan kechgacha ishlaydi.
+@madeni|4|〜までに|...gacha (ulgurib)|к (сроку), не позже|vaqt oti yoki lug'at shakli + までに|muddat|T|まで davomiylik chegarasi, に esa nuqta: chegara ichidagi bitta nuqtada ish tugaydi|五時まで待つ (beshgacha kutaman, davomli), 五時までに来る (beshgacha yetib kelaman, bir marta)
+>142944|正午までに|U tushgacha u yerga yetib borsa kerak.
+@yori|5|〜より|...dan ko'ra|чем, нежели|ot yoki lug'at shakli + より|qiyos|W|Eski 因る, 依る («tayanmoq») bilan bog'liq: qiyosning tayanch nuqtasi. Shu nuqtadan qarab «ko'proq»|ほど〜ない teskari tomondan: «...chalik emas»
+>2976115|ロンドンよりも|Tokio aholisi Londonnikidan ko'p.
+@dake|4|〜だけ|faqat|только|ot yoki oddiy shakl + だけ|chegara|W|丈 (たけ, «bo'y, o'lcham») so'zidan: «shu o'lchamgacha, ortig'i yo'q». できるだけ («imkon boricha») ham shu ma'nodan|だけ betaraf fakt. しか〜ない «atigi», kamligiga e'tibor
+>167699|本だけ|Menda bor narsa faqat kitob.
+@shika|4|〜しか〜ない|...dan boshqa yo'q, atigi|только (и всего)|ot + しか + inkor fe'l|chegara|T|しか «...dan tashqari», inkor esa «yo'q» deydi: «bundan boshqasi yo'q». Shuning uchun fe'l doim inkorda, ma'no esa tasdiq|だけ dan farqi: yetishmaslik, oz degan his
+>2435147|一度しか来ない|Rojdestvo yiliga atigi bir marta keladi.
+@bakari|4|〜ばかり・〜てばかりいる|nuqul, faqat shu|только и (делает)|ot + ばかり; て-shakl + ばかりいる|chegara|W|計り, 量り («o'lcham, bor miqdor») otidan: «hammasi shu bilan to'lgan» ma'nosi keyin «nuqul» bo'lgan|だけ aniq chegara, ばかり esa ko'pligidan norozilik
+>2734229|遊んでばかりいる|Tom kun bo'yi nuqul o'ynab yuradi.
+@sae|3|〜さえ・〜すら|hatto|даже|ot + さえ (yoki でさえ); fe'l い-bosqichi + さえ|ta'kid|W|添へ («qo'shib qo'ymoq») fe'lidan: chekka misol qo'shiladi, qolgani o'z-o'zidan tushunarli|も ham «hatto» bo'la oladi, さえ kuchliroq. すら yozma
+>104837|名前さえ|U hatto o'z ismini ham yoza olmasdi.
+@koso|3|〜こそ|aynan, xuddi|именно|ot + こそ; からこそ|ta'kid|T|Ko'p narsa ichidan bittasini ajratib ko'taradi. こちらこそ («aksincha, men sizga») javobi ham shundan: minnatdor bo'ladigan aynan men|は oddiy mavzu, こそ «boshqasi emas, aynan shu»
+>218810|これこそ|Men izlagan disk aynan shu.
+@demo|4|〜でも|...bo'lsa ham; har qanday; masalan|даже; любой; хотя бы|ot + でも; so'roq so'z + でも|yon berish|T|で + も: «shu bo'lgan holda ham». So'roq so'z bilan «qaysi biri bo'lsa ham», ya'ni «hammasi»: いつでも, 誰でも|お茶でも飲む: «choy-poy», bitta variantni yumshoq taklif qilish
+>2117600|いつでも|Bizga istalgan vaqtda qo'ng'iroq qiling.
+@nado|3|〜など・〜なんか|kabi; ...ga o'xshagan narsa|и тому подобное|ot + など / なんか|misol, kamsitish|W|など 何と dan, なんか esa 何か dan: «nimadir». Narsani aniq atamay, «shunaqa narsa» deyish keyin mensimaslik ohangini bergan|など yozma va betaraf ham bo'ladi, なんか og'zaki
+>194216|言い訳なんか|Bahonalaringni endi eshitgim yo'q.
+@kurai|4|〜くらい・〜ぐらい|taxminan; ...chalik|примерно; до такой степени|son yoki oddiy shakl + くらい|daraja|W|位 («o'rin, daraja») otidan: narsaning qaysi pog'onada ekani. Shuning uchun ham «taxminan», ham «shu darajada»|ごろ faqat vaqt nuqtasi (三時ごろ), くらい miqdor (三時間くらい)
+>2459210|20分くらい|Kechirasan, 20 daqiqacha kechiksam kerak.
+@toka|3|〜とか〜とか|masalan..., ...|вроде … или|ot yoki oddiy shakl + とか|ro'yxat|W|と (ulash) + か (noaniqlik): «bilan yoki»: misollar tugamagan|や yozma va betaraf, とか og'zaki
+>1017958|本とか雑誌とか|Keyingi paytda kitob-jurnal umuman o'qimayapman.
+@yara|2|〜やら〜やら|ham..., ham... (aralash-quralash)|то ли … то ли, и … и|ot yoki lug'at shakli + やら|ro'yxat|T|やら noaniqlikni bildiradi: qaysi biri ko'pligini ajratib bo'lmaydi. Shuning uchun his va tartibsizlik haqida ko'p aytiladi|とか betaraf misol, やら «boshim qotdi» ohangi
+>180019|驚きやら悲しみやら|Hayrat aralash qayg'udan u bir so'z ham deya olmadi.
+@nomi|2|〜のみ|faqat (yozma)|лишь (книжн.)|ot yoki oddiy shakl + のみ|chegara|W|の + 身 («o'zi») dan bo'lishi mumkin: «faqat o'zi». Hozir asosan yozma uslub|だけ ning rasmiy shakli. のみならず: «nafaqat»
+>4894|真実のみ|Faqat haqiqat go'zaldir.
+# vaqt|Vaqt
+@toki|5|〜とき|...ganda, payti|когда|oddiy shakl / ot + の + とき|payt|T|時 («vaqt») oti. Oldidagi fe'l zamoni とき dagi ish tugagan-tugamaganini ko'rsatadi: 行くとき (borishdan oldin), 行ったとき (yetib borgach)|と «...sa darhol», とき faqat payt
+>172072|今度来る時には|Keyingi safar kelganda singlimni olib kelaman.
+>148822|若い時|U yoshligida juda umidli edi.
+@maeni|5|〜前に|...dan oldin|перед тем как|lug'at shakli + 前に; ot + の前に|ketma-ketlik|T|Ish hali bo'lmagan, shuning uchun bosh gap o'tgan zamonda bo'lsa ham oldida doim lug'at shakli turadi|ないうちに ham «oldin», lekin «kech bo'lmasdan» xavotiri bilan
+>1160683|寝る前に|Men doim uxlashdan oldin vannaga tushaman.
+@atode|5|〜後(で)|...gandan keyin|после того как|た-shakl + 後で; ot + の後で|ketma-ketlik|T|Ish tugagan bo'lishi shart, shuning uchun oldida doim た-shakl. 前に ning aynan aksi|てから uzluksiz ketma-ketlik, 後で oraliq bo'lishi mumkin
+>84124|出た後|Xonadan chiqqandan keyin eshikni yoping.
+@tekara|5|〜てから|...ib bo'lgach|после того как, сначала|て-shakl + から|ketma-ketlik|W|から ning asl ma'nosi «boshlanish nuqtasi»: birinchi ish tugagan nuqtadan ikkinchisi boshlanadi|たから sabab, てから vaqt: bitta tovush ma'noni o'zgartiradi
+>11994169|入ってから|Vannaga tushib, keyin yot.
+@nagara|4|〜ながら|...a turib, bir vaqtda|одновременно, пока|fe'l い-bosqichi + ながら (ega bitta)|bir vaqtlik|W|Eski な (ning) + 柄 («tabiat, xususiyat») deb tahlil qilinadi: holat saqlanib turadi: 昔ながら («eskicha»), 生まれながら («tug'ma»). Bitta odam ikki holatni birga ushlaydi, shuning uchun ega bitta|間に da ikki ish egasi har xil bo'lishi mumkin
+>224862|飲みながら|Kofe ichib gaplashaylik.
+@aida|4|〜間・〜間に|...guncha, ... mobaynida|пока, в течение|ている / ot + の + 間(に)|davr|T|間 («oraliq») oti. に qo'shilsa, oraliq ichidagi bir nuqta: 間に bir martalik ish, 間 butun davr davom etadigan ish|うちに «fursat o'tib ketmasdan» ohangini qo'shadi
+>80991|眠っている間に|Uxlab yotganimda hamyonimni o'g'irlab ketishdi.
+@uchini|3|〜うちに|...masdan turib; ...guncha|пока (не поздно)|lug'at / ない-shakl, ot + の + うちに|davr|T|内 («ichkari»): qulay holatning ichida turib. Undan chiqib qolsang, kech bo'ladi|前に betaraf tartib. うちに: holat o'zgaradi, shoshil
+>1071235|冷めないうちに|Sho'rva sovimasidan ichib ol.
+@tabini|3|〜たびに|har safar ...ganda|каждый раз, когда|lug'at shakli / ot + の + たびに|takror|T|度 («marta») oti: har marta istisnosiz|といつも kundalik, たびに takrorni bo'rttiradi
+>682673|聴くたびに|Bu qo'shiqni har eshitganimda yig'layman.
+@totan|2|〜たとたん(に)|...gan zahoti|как только, в тот же миг|た-shakl + とたん(に)|zudlik|T|途端: bir ishning uchi ikkinchisining boshiga tegib turadi. Ikkinchi ish kutilmagan bo'ladi, shuning uchun o'z niyating bilan qilgan ishga aytilmaydi|次第 dan farqi: とたん bo'lib o'tgan kutilmagan ish, 次第 kelajakdagi reja
+>172968|下ろしたとたんに|Endi o'tirgan edim, telefon jiringlab qoldi.
+@shidai|2|〜次第|...ishi bilan (darhol)|как только|fe'l い-bosqichi + 次第|zudlik|T|次第 «tartib, navbat»: birinchisi tugashi bilan navbat ikkinchisiga keladi. Rasmiy va'dalarda ishlatiladi|たらすぐ ning rasmiy shakli. Bo'lib o'tgan ishga aytilmaydi
+>188919|着き次第|Stansiyaga yetishim bilan telefon qilaman.
+@teirai|2|〜て以来|...gandan beri|с тех пор как|て-shakl + 以来; ot + 以来|davr|T|以 («...dan boshlab») + 来 («kelmoq»): o'sha nuqtadan hozirgacha kelgan vaqt|てから bir martalik davomga ham bo'ladi, 以来 da holat hozirgacha davom etadi
+>4955|来て以来|Uch yil oldin Tokioga kelganimdan beri shu yerda yashayman.
+@sai|2|〜際(に)|... paytida (rasmiy)|при, в случае (офиц.)|lug'at / た-shakl, ot + の + 際(に)|payt|T|際 («chegara, qirra»): muhim bir vaziyat chegarasi. Shuning uchun e'lon va yo'riqnomalarda uchraydi|とき kundalik, 際に rasmiy
+>186687|火事の際は|Yong'in chiqqanda 119 ga qo'ng'iroq qiling.
+@niatatte|2|〜にあたって|...ga kirishar ekan|приступая к|lug'at shakli / ot + にあたって|payt|T|当たる («to'g'ri kelmoq»): muhim ish bilan yuzma-yuz kelgan payt. Tayyorgarlik va jiddiylik ohangi shundan|際に istalgan rasmiy payt, にあたって faqat muhim boshlanish
+>79339|選ぶにあたって|Do'st tanlayotganda qancha ehtiyot bo'lsang ham ortiqcha emas.|Выбирая друзей, никакая осторожность не будет лишней.
+@saichu|2|〜最中に|ayni ... payti|в самый разгар|ている / ot + の + 最中(に)|payt|T|最 («eng») + 中 («o'rta»): ishning qoq o'rtasi. Shu payt xalaqit beradigan narsa yuz beradi|間に betaraf davr, 最中に «ayni qizg'in paytda»
+>96009|話をしている最中に|Ular gaplashib turganda telefon aloqasi uzilib qoldi.|Их разговор прервался на самой середине.
+@tokoroda|3|〜ところだ|endi ...moqchi / ...yapti / hozirgina ...di|вот-вот; как раз; только что|lug'at / ている / た-shakl + ところだ|bosqich|T|所 («joy»): ish chizig'ining qaysi nuqtasida turganing. Oldidagi shakl nuqtani belgilaydi: boshida, o'rtasida yoki oxirida|たばかり tugaganiga oz vaqt bo'lganini his qilish, ところ esa aniq shu lahza
+>8956800|寝るところだった|Endi uxlamoqchi bo'lib turgandim.
+>159811|考えているところだ|O'sha masala ustida o'ylab turibman.
+>3419652|帰ってきたところです|Ayni hozir qaytib keldim.
+@tabakari|4|〜たばかり|endigina ...gan|только что|た-shakl + ばかり|bosqich|W|ばかり («nuqul shu»): tugash holatidan boshqa hali hech narsa bo'lmagan. Gapiruvchi «yaqinda» deb his qilsa, bir oy ham bo'laveradi|たところ da vaqt chindan ham bir necha daqiqa
+>1233409|買ったばかり|Endigina olgan mashinamni senga ko'rsataman.
+@nitsurete|2|〜につれて・〜にしたがって|...gan sari|по мере того как|lug'at shakli / ot + につれて|birga o'zgarish|T|連れる («yetaklamoq») va 従う («ergashmoq»): bir o'zgarish ikkinchisini orqasidan yetaklaydi|とともに ikkalasi teng, birga o'zgaradi
+>121479|増えるにつれて|Savdo ko'paygan sari foyda ham oshadi.
+@totomoni|2|〜とともに|... bilan birga; ...gan sari|вместе с|ot / lug'at shakli + とともに|birga o'zgarish|T|共に («birga»): ikki narsa yonma-yon boradi|と一緒に og'zaki, とともに yozma
+>4275511|年齢と共に|Uning xotirasi yosh o'tgan sari pasayib boryapti.
+# sabab|Sabab va natija
+@kara|5|〜から|chunki, shuning uchun|потому что, поэтому|oddiy yoki ます shakl + から (ot + だから)|sabab|W|Asl ma'nosi «kelib chiqish nuqtasi»: fikr shu nuqtadan chiqadi. Gapiruvchining o'z asosi, shuning uchun buyruq va iltimosga ham mos|ので yumshoqroq va xolisroq. から o'zini oqlashdek eshitilishi mumkin
+>12037802|お金がないから|Pulim yo'q, shuning uchun hech narsa ololmayman.
+@node|4|〜ので|...gani uchun|так как|oddiy shakl + ので (ot, な-sifat + なので)|sabab|T|の (holatni otga aylantiradi) + で («shu holda»): sabab xolis fakt sifatida beriladi. Kechirim va iltimosda shuning uchun xushmuomalaroq|から shaxsiy asos, ので holat
+>10986138|歯が痛いので|Tishim og'riyotgani uchun hech narsa yeya olmayman.
+@tamec|4|〜ため(に) (sabab)|... sababli|из-за|oddiy shakl (た, い), ot + の + ため(に)|sabab|T|為 «foyda, uchun»: sabab va maqsad bitta so'zda. Oldida tugagan ish yoki holat tursa sabab, ixtiyoriy kelajak ish tursa maqsad bo'ladi|ので og'zaki, ため rasmiy (yangiliklar, e'lonlar)
+>137430|大雪のために|Qalin qor sababli ular jo'nashni kechiktirishdi.
+@okagede|3|〜おかげで|sharofati bilan|благодаря|oddiy shakl / ot + の + おかげで|sabab (yaxshi)|T|お陰: 陰 («soya, panoh»). Ulug'ning panohida bo'lish, ya'ni uning yordami. Kinoya bilan yomon natijaga ham aytiladi|せいで yomon natija va ayb
+>118393|彼のおかげで|Uning yordami bilan ishga joylashdim.
+@seide|3|〜せいで|...ning kasriga, aybi bilan|из-за (плохого)|oddiy shakl / ot + の + せいで|sabab (yomon)|W|所為 («qilmish») so'zining o'zgargan o'qilishi: birovning qilmishi natijasi, demak ayb unda|おかげで yaxshi natija. ために betaraf
+>1163742|その音のせいで|O'sha tovush dastidan uxlay olmadim.
+@niyotte|3|〜によって|... tomonidan; ...ga qarab; orqali|посредством, в зависимости от|ot + によって|sabab, vosita|T|よる (因る, 拠る, «tayanmoq»): natija nimaga tayanishini ko'rsatadi. «Tomonidan», «...ga qarab», «orqali» hammasi shu bitta fikrdan|に ham majhul gapda ishni bajaruvchi, によって esa ixtiro va asarlarda
+>206663|誰によって|O'sha kitob kim tomonidan yozilgan?
+>74911|場合によっては|Vaziyatga qarab, kuch ishlatish ham mumkin.
+@amari|2|〜のあまり|haddan ortiq ...idan|от избытка|ot + の + あまり; oddiy shakl + あまり|sabab (ortiqcha his)|T|余り («ortiqcha, qoldiq»): his idishdan toshib, odatdagidan boshqacha ish qildiradi|すぎて betaraf, あまり faqat kuchli his
+>180022|驚きのあまり|Hayratdan tilim lol bo'lib qoldi.
+@bakarini|2|〜ばかりに|faqat shu tufayli (afsus)|только из-за того, что|た / い-shakl + ばかりに|sabab (afsus)|W|ばかり («faqat shu»): bitta arzimas sabab butun yomon natijaga yetgan|せいで aybni ko'rsatadi, ばかりに «shugina narsa-ya!» afsusi
+>170562|怠ったばかりに|Oxirgi ish chala qoldirilgani uchun hammasi nuqsonli bo'lib qoldi.|Из-за того что пренебрёг завершающим штрихом, всё дело осталось незаконченным.
+@ijou|2|〜以上(は)|modomiki ... ekan|раз уж|oddiy shakl + 以上(は)|asos|T|以上 («shundan yuqori»): shu chegaradan o'tilgan, endi orqaga yo'l yo'q. Shu sababli keyin burch yoki qaror keladi|からには ma'nosi yaqin, 以上 rasmiyroq
+>228867|始めた以上|Modomiki ish boshlagan ekansan, yarim yo'lda tashlab ketma.|Раз уж начал дело, нельзя бросать его на полпути.
+@karaniwa|2|〜からには|...gan ekan, albatta|раз уж, коль скоро|oddiy shakl + からには|asos|T|から (asos) + に + は (ta'kid): «shu asosda turib, endi albatta»|から oddiy sabab, からには qat'iy qaror yoki burch
+>191959|来たからには|Men keldimmi, endi xavotir olmasang ham bo'ladi.
+@monodakara|2|〜ものだから|axir ... edi-da|да ведь, потому что (оправдание)|oddiy shakl + ものだから (ot + な)|sabab (bahona)|T|もの («narsa, tabiiy hol») + だから: «bu tabiiy hol edi-da». Shuning uchun uzr va bahonada ishlatiladi|から to'g'ri sabab, ものだから «men aybdor emasman» ohangi
+>168844|いるものですから|Axir olti nafar bolam bor-da.|Ведь у меня шестеро детей.
+@kekka|2|〜結果|... natijasida|в результате|た-shakl / ot + の + 結果|natija|T|結果 («meva tugmoq»): ishning mevasi. Yozma xulosa va hisobotlarga mos|たら ham natija, lekin og'zaki va kutilmagan
+>116283|飲みすぎた結果|Uning kasalligi ichkilikni haddan oshirgani natijasidir.
+# shart|Shart
+@to_if|4|〜と|...sa (har doim shunday)|если/когда (всегда)|lug'at / ない-shakl + と|shart (qonuniyat)|T|と ikki narsani «birga» qo'yadi: biri bo'lsa, ikkinchisi ham o'z-o'zidan bo'ladi. Shuning uchun tabiat, texnika va yo'l ko'rsatishga mos, iltimos va niyatga mos emas|たら bir martalik voqea, iltimosga ham bo'ladi
+>6391927|春が来ると|Bahor kelsa, daraxtlar gullaydi.
+@ba|4|〜ば|agar ...sa|если|fe'l え-bosqichi + ば; い → ければ|shart (faraz)|W|Eski は yuklamasidan: «shu holatga kelsak». Shartning o'zi diqqatda: «aynan shunday bo'lsa»|たら shartdan keyingi ishga, ば shartning o'ziga urg'u beradi
+>8672712|天気が良ければ|Havo yaxshi bo'lsa, ertaga yo'lga chiqaman.
+@tara|4|〜たら|...sa, ...gach|если, когда|た-shakl + ら|shart (bir marta)|T|Eski たり (tugallik) ning shart shakli: «tugagan bo'lsa». Shuning uchun birinchi ish albatta oldin bo'ladi va iltimos, taklifga ham mos keladi|Eng erkin shart shakli: shubha bo'lsa たら ishlating
+>11025687|晴れたら|Ertaga havo ochiq bo'lsa, tennis o'ynaylik.
+@nara|4|〜なら|...digan bo'lsang (unda)|если (речь о том, что)|oddiy shakl / ot + なら|shart (mavzu)|W|だ ning shart shakli ならば dan: «gap shu haqda bo'lsa». Suhbatdoshning gapini asos qilib maslahat beradi|日本に行くなら買う (borishdan oldin ham olish mumkin), 行ったら買う (borgach)
+>1199774|鉛筆がいるなら|Qalam kerak bo'lsa, berib turaman.
+@temo|4|〜ても|...sa ham|даже если|て-shakl + も; ot + でも|yon berish sharti|W|て + も («ham»): shart bajarilganda ham natija o'zgarmaydi|のに bo'lib o'tgan ish va hafsala pir bo'lishi, ても faraz
+>199517|どんなに速く走っても|Qancha tez yugursang ham, yuta olmaysan.
+@saeba|3|〜さえ〜ば|...sagina bo'ldi|если только, лишь бы|ot + さえ + ば-shakl; い-bosqich + さえすれば|yetarli shart|W|さえ («hatto shuning o'zi») + ば: bitta shart yetadi, qolgani shart emas|だけで ham «o'zi bilan», さえ〜ば esa shartli gap
+>6718552|電卓さえあれば|Kalkulyator bo'lsa bas, hisoblayveraman.
+@kagiri|2|〜限り|modomiki; ...guncha|пока, насколько|lug'at / ない-shakl + 限り|chegarali shart|T|限り («chegara»): gap faqat shu chegara ichida to'g'ri. 知る限り: «bilganimcha»|うちに vaqt haqida, 限り shart chegarasi
+>2075882|言わない限り|Men aytmagunimcha qimirlama.
+>163050|知る限りでは|Bilishimcha, unga ishonsa bo'ladi.
+@toshitara|2|〜としたら・〜とすれば|deylik, ...sa|если предположить|oddiy shakl + としたら|faraz|T|とする («deb olmoq») + たら: avval faraz qilinadi, keyin xulosa chiqariladi|たら real voqea ham bo'ladi, としたら faqat faraz
+>188182|当たったとしたら|Aytaylik, lotereyada yutdingiz: pulga nima olasiz?
+@toshitemo|2|〜としても|...deb faraz qilsak ham|даже если допустить|oddiy shakl + としても|faraz, yon berish|T|とする («deb olmoq») + ても: farazga rozi bo'laman, lekin xulosa o'zgarmaydi|ても oddiyroq, としても haqiqatdan uzoqroq faraz
+>939176|あるとしても|Hatto pulim yetarli bo'lganda ham, Ferrari olmasdim.
+@tohakagiranai|3|〜とは限らない|har doim ham ... emas|не всегда, не обязательно|oddiy shakl + とは限らない|qisman inkor|W|限る («cheklamoq») inkori: «faqat shu bilan cheklanmaydi», istisno bor|わけではない izohlaydi, とは限らない umumiy qoidaga istisno
+>138006|強いとは限らない|Gavdasi katta odam har doim ham kuchli bo'lavermaydi.
+@kawari|3|〜代わりに|...ning o'rniga; evaziga|вместо, взамен|ot + の / oddiy shakl + 代わりに|almashtirish|T|代わる («o'rnini bosmoq») otidan. Oldida gap bo'lsa, «evaziga» ma'nosi ham chiqadi|に代わって rasmiy, odam vakil bo'lib ish qiladi
+>6315355|私の代わりに|Mening o'rnimga unga siz ayting.
