@@ -8,7 +8,7 @@ for (const x of Q) {
   for (const k of ['q', 'uz', 'ru', 'ul', 'tur', 'nega', 'farq']) assert(x[k] && !/[^.]\.$|undefined| {2}/.test(x[k]), `${x.w}: ${k}`);
   assert(BOLIM[x.cat] && [1, 2, 3, 4, 5].includes(x.lv) && 'WT'.includes(x.m) && x.ex.length, x.w);
   assert(!cyr.test(x.uz + x.ul + x.tur + x.nega + x.farq) && cyr.test(x.ru), `${x.w}: til aralashgan`);
-  for (const [id, j, uz, ru] of x.ex) assert(/^\d+$/.test(id) && (j.match(/\[.+?\]/g) || []).length === 1 && uz && !cyr.test(uz) && cyr.test(ru), `${x.w} ${id}`);
+  for (const [id, j, uz, ru] of x.ex) assert((/^\d+$/.test(id) || x.lv === 1 && id === '') && (j.match(/\[.+?\]/g) || []).length === 1 && uz && !cyr.test(uz) && cyr.test(ru), `${x.w} ${id}`);
   G.page(x.w, () => {}); assert(!/undefined|null|NaN/.test(G.A.innerHTML), x.w);
   for (const kind of ['gap', 'mano']) for (let i = 0; i < 5; i++) {
     const { opt } = G.question(x, kind); assert.equal(opt.length, 4); assert(opt.includes(x));

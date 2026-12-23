@@ -14,4 +14,4 @@ Eslatmalar: `eslatma.ics` ni `node make_ics.js` yasaydi (90 kun, 2026-12-23 dan)
 
 ## Grammatika
 
-`grammatika/`: 247 ta qolip (N5–N1). Matnlar `qolip1.txt` va `qolip2.txt` da: `@id|daraja|qolip|uz|ru|qo'shilishi|turi|W yoki T|nega|farqi`, misol `>Tatoeba raqami|belgilanadigan qism|uz|ru (Tatoeba'da bo'lmasa)`. W: kelib chiqishi Wiktionary bilan solishtirilgan, T: so'z tarkibidan chiqarilgan izoh. `make_qolip.py` ulardan `qoliplar.js` yasaydi. Sinov: `node grammatika/test.js`. O'zgarishdan keyin `grammatika/sw.js` dagi raqamni oshiring.
+`grammatika/`: `qolip1.txt`–`qolip3.txt` matnlari: `@id|daraja|qolip|uz|ru|qo'shilishi|turi|W yoki T|nega|farqi`, misol `>Tatoeba raqami|belgilanadigan qism|uz|ru (Tatoeba'da bo'lmasa)`, o'zimiz tuzgan gap `>-|gap [belgi] bilan|uz|ru`. W: kelib chiqishi Wiktionary bilan solishtirilgan, T: so'z tarkibidan chiqarilgan izoh. `make_qolip.py` ulardan `qoliplar.js` yasaydi. Sinov: `node grammatika/test.js`. O'zgarishdan keyin `grammatika/sw.js` dagi raqamni oshiring.

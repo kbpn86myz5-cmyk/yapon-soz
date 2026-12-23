@@ -76,7 +76,7 @@ function page(id, exit) {
   <h2>Nega shunday?</h2><div class="list"><div class="b">${mix(x.nega)}.<p class="dim">${x.m === 'W' ? "Kelib chiqishi Wiktionary bilan solishtirilgan" : "So'zlarning lug'aviy ma'nosidan chiqarilgan izoh"}</p></div></div>
   <h2>Farqi</h2><div class="list"><div class="b">${mix(x.farq)}.</div>${rel.map(item).join('')}</div>
   <h2>Misollar</h2><div class="list">${exs(x)}</div>
-  <p class="dim">Yaponcha gaplar: Tatoeba ${x.ex.map(e => `<a href="https://tatoeba.org/sentences/show/${e[0]}">${e[0]}</a>${e[4] ? " (ruschasi bizniki)" : ''}`).join(', ')}</p>`,
+  <p class="dim">${x.ex.map(e => e[0] ? `Gap manbasi: Tatoeba <a href="https://tatoeba.org/sentences/show/${e[0]}">${e[0]}</a>${e[4] ? " (ruschasi bizniki)" : ''}` : "Gapni o'zimiz tuzganmiz: Tatoeba'da topilmadi").join('<br>')}</p>`,
   { back: exit, open: v => page(v, () => page(id, exit)), say: i => say(x.ex[i][1]) });
 }
 
@@ -140,7 +140,7 @@ function forms() {
 }
 function about() {
   show(back('') + `<h1>Manbalar</h1><div class="list">
-  <div class="b"><b>Yaponcha gaplar</b><br>Tatoeba loyihasidan, <a href="https://tatoeba.org">tatoeba.org</a> (CC BY 2.0 FR). Har gapning raqami sahifasida turibdi. O'zbekcha tarjimalar bizniki, ruschalari Tatoeba'dan yoki belgilangan joyda bizniki.</div>
+  <div class="b"><b>Yaponcha gaplar</b><br>Tatoeba loyihasidan, <a href="https://tatoeba.org">tatoeba.org</a> (CC BY 2.0 FR). Har gapning raqami sahifasida turibdi. ${QOLIP.filter(x => x.ex.some(e => !e[0])).length} ta N1 qolipiga u yerda gap topilmadi, ularni o'zimiz tuzdik va sahifasida belgiladik. O'zbekcha tarjimalar bizniki, ruschalari Tatoeba'dan yoki belgilangan joyda bizniki.</div>
   <div class="b"><b>Ma'nolar</b><br>JMdict lug'ati bilan solishtirilgan: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">EDRDG</a> (CC BY-SA 4.0).</div>
   <div class="b"><b>So'zlarning kelib chiqishi</b><br><a href="https://en.wiktionary.org/wiki/Category:Japanese_particles">Wiktionary</a> (CC BY-SA 4.0). Solishtirilganlari sahifasida aytilgan. Qolgan «Nega shunday?» izohlari so'z tarkibidan chiqarilgan: eslab qolishga yordam beradi, lekin ilmiy etimologiya emas.</div>
   <div class="b"><b>Darajalar</b><br>JLPT 2010-yildan beri rasmiy grammatika ro'yxatini chiqarmaydi, shuning uchun N5–N1 belgilari taxminiy.</div></div>`, { back: home });

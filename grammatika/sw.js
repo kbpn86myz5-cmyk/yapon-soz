@@ -1,5 +1,5 @@
 // Avval internet, bo'lmasa saqlangan nusxa. Kesh nomi "yapon-soz" bilan boshlanmasin: So'z daftar uni o'chirib yuboradi
-const C = 'yapon-gram-1', FILES = ['./', 'app.js', 'qoliplar.js', '../srs.js', 'icon.png', 'manifest.webmanifest'];
+const C = 'yapon-gram-2', FILES = ['./', 'app.js', 'qoliplar.js', '../srs.js', 'icon.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(FILES))));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('yapon-gram') && k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
