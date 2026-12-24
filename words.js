@@ -1526,7 +1526,7 @@ const RAW = `
 地平線|ちへいせん|ufq|горизонт|太陽が[地平線]の下に沈みつつある。|Quyosh ufqqa botyapti.|Солнце заходит за горизонт.|3
 摘む|つむ|termoq (gul)|срывать, собирать|彼女は花を[摘んだ]。|U gul terdi.|Она нарвала цветов.|3
 農業|のうぎょう|qishloq xo'jaligi|сельское хозяйство|政府は[農業]にもっと投資するべきだ。|Hukumat qishloq xo'jaligiga ko'proq sarmoya kiritishi kerak.|Правительство должно вкладывать больше денег в сельское хозяйство.|3
-尾|お|dum; oxiri|хвост|彼女は列の最後[尾]に並んでしまった。|U navbatning eng oxiriga turib qoldi.|Она стояла в последнем ряду.|3
+尾|お|dum; oxiri|хвост|犬が[尾]を振っている。|It dumini likillatyapti.|Собака виляет хвостом.|3
 翼|つばさ|qanot|крыло|天使には一対の[翼]が、悪魔にはしっぽがある。|Farishtaning bir juft qanoti, shaytonning dumi bor.|У ангелов есть пара крыльев, а у дьявола — хвост.|3
 大陸|たいりく|qit'a|континент|地球上には７つの[大陸]がある。|Yer yuzida yettita qit'a bor.|На Земле семь континентов.|3
 蚊|か|chivin|комар|[蚊]に刺された。|Meni chivin chaqdi.|Меня искусали комары.|3

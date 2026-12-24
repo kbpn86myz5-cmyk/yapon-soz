@@ -9,6 +9,7 @@ Manbalar:
 - Misol gaplarning ko'pi: [Tatoeba](https://tatoeba.org), [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
 
 - Kitoblar (`kitob.js`): 新完全マスター N2 語彙 darslari va 漢字 回 lari tartibi. Kitoblardan faqat so'z va ieroglif ro'yxati olingan; tarjima va misollar o'zimizniki. `QISQA`: faqat qisqa ma'nosi bor so'zlar.
+- Furigana (`furi.js`): `make_furi.py` [Sudachi](https://github.com/WorksApplications/SudachiPy) (Apache 2.0) bilan yasaydi, xatolari `furi-tuzat.txt` da tuzatiladi. `words.js` dagi gap o'zgarsa, qayta yurgizing. O'zlashtirish qoidasi va yashirish: `furigana.js`.
 
 Test: `node test.js & node test-lugat.js & node grammatika/test.js & wait`
 

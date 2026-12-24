@@ -69,14 +69,35 @@ const cats = {}; WORDS.forEach(x => cats[x.cat] = (cats[x.cat] || 0) + 1); conso
 // kitoblar va ekranlar: index.html skripti soxta DOM bilan ishga tushadi
 {
   const el = () => ({ classList: { add() {} }, style: {}, value: '', set innerHTML(v) { this.h = v; }, get innerHTML() { return this.h; } }), app = el();
-  const code = ['words.js', 'srs.js', 'tahlil.js', 'izoh.js', 'kitob.js'].map(f => fs.readFileSync(f)).join('\n') + fs.readFileSync('index.html', 'utf8').match(/<script>\n([\s\S]*)<\/script>/)[1];
-  const A = new Function('document', 'localStorage', 'navigator', 'scrollTo', 'scrollY', 'speechSynthesis', code + ';return{GOI,KANJI_N2,QISQA,KANJI,WORDS,goiWords,kanjiWords,books,goi,kai,kanji,home,use,cards}')(
+  const code = ['words.js', 'srs.js', 'tahlil.js', 'izoh.js', 'kitob.js', 'furi.js', 'furigana.js'].map(f => fs.readFileSync(f)).join('\n') + fs.readFileSync('index.html', 'utf8').match(/<script>\n([\s\S]*)<\/script>/)[1];
+  const A = new Function('document', 'localStorage', 'navigator', 'scrollTo', 'scrollY', 'speechSynthesis', code + ';return{FURI,bolaklar,kalitlar,kalit,gap,bahola,biladi,daraja,oz,izoh,bil,getSt:()=>st,GOI,KANJI_N2,QISQA,KANJI,WORDS,goiWords,kanjiWords,books,goi,kai,kanji,home,use,cards}')(
     { getElementById: i => i === 'app' ? app : el() }, { getItem: () => null, setItem() {} }, {}, () => {}, 0, { getVoices: () => [], cancel() {} });
   const ok = (n, f) => { f(); assert(!/undefined|NaN|null/.test(app.h), n); }, none = () => {};
   const k = A.KANJI_N2.flatMap(x => [...x[2]]); assert.equal(k.length, 1046); assert.equal(new Set(k).size, 1046);
   for (const c of k) { assert(A.KANJI.get(c)?.uz && A.KANJI.get(c).st, c); assert(A.kanjiWords(c).length || [...A.QISQA.keys()].some(w => w.includes(c)), c + ": so'z yo'q"); ok(c, () => A.kanji(c, none)); }
   A.GOI.forEach((g, i) => { const l = A.goiWords(i); assert(l.every(Boolean) && new Set(l).size === l.length && l.filter(x => x.ex).length >= 4, g[0]); ok(g[0], () => A.goi(i, none)); });
   const W = new Set(A.WORDS.map(x => x.w)); for (const x of A.QISQA.values()) assert(!W.has(x.w) && x.r && x.uz && !/[\u0400-\u04ff]/.test(x.uz) && /^[〜\u3040-\u30ff・]+$/.test(x.r), x.w);
+  // furigana: har misol gapdagi hamma ieroglif tartib bilan qoplangan, matn o'zgarmagan
+  assert.equal(A.FURI.size, A.WORDS.length);
+  const H = s => s.replace(/<rt>.*?<\/rt>|<[^>]+>/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n));
+  for (const x of A.WORDS) {
+    const u = A.FURI.get(x.w), l = A.bolaklar(x.ex, u); assert(l && u.every(([c, r]) => /^[ぁ-ゖー]+$/.test(r)), x.w);
+    assert.equal(l.map(p => p[0]).join(''), x.ex.replace(/[\[\]]/g, ''), x.w);
+    assert(l.every(p => p[1] || !/[\p{Script=Han}々]/u.test(p[0])), x.w + ': furigana yetishmaydi');
+    assert.equal(H(A.gap(x)), x.ex.replace(/[\[\]]/g, '')); assert.equal(H(A.gap(x, true)), x.ex.replace(/\[.+?\]/, '＿＿＿'));
+  }
+  { // o'zlashtirish: 4 marta eslansa yashirinadi, unutilsa qaytadi, qo'lda belgi ishlaydi
+    const x = A.WORDS.find(o => o.w === '活動'), key = A.kalit('活', 'かつ'), st = A.getSt(), t = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
+    const step = g => { if (st.s[x.w]) st.s[x.w].d = t; A.bahola(x, g); };
+    assert(A.kalitlar(x).includes(key) && !A.biladi(key));
+    for (const want of [1, 1, 2, 3]) { step('good'); assert.equal(A.daraja(st.s[x.w]), want); }
+    assert(A.biladi(key) && /class="hid">活/.test(A.gap(x)) && !A.biladi(A.kalit('火', 'か')));
+    step('again'); assert(!A.biladi(key) && !/class="hid">活/.test(A.gap(x)));
+    for (let i = 0; i < 4; i++) step('good'); assert(A.biladi(key));
+    st.k['火'] = 1; assert(A.biladi(A.kalit('火', 'か')) && A.biladi(A.kalit('火', 'ひ'))); assert.equal(A.kalit('山', 'ざん'), A.kalit('山', 'さん'));
+    st.fu = 2; assert(!/<ruby/.test(A.gap(x))); st.fu = 1; assert(!/hid/.test(A.gap(x))); st.fu = 0;
+    ok('oz', A.oz); ok('izoh', () => A.izoh('活動', none)); st.s = {}; st.k = {};
+  }
   A.KANJI_N2.forEach((x, i) => ok(x[0], () => A.kai(i, none))); ok('home', A.home); ok('books', A.books);
   console.log(`Kitoblar: ${A.GOI.length} dars, ${new Set(A.GOI.flatMap(g => g[4].split('|'))).size} so'z, ${k.length} ieroglif, qisqa: ${A.QISQA.size}`);
 }
