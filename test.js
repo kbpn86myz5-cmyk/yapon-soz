@@ -21,6 +21,7 @@ const s = { [WORDS[0].w]: { d: 5, i: 1, a: 4 }, [WORDS[1].w]: { d: 9, i: 1, a: 4
 const q = queue(WORDS, s, 6, 10); assert.equal(q.length, 11); assert.equal(q[0], WORDS[0]); assert(!q.includes(WORDS[1]));
 assert.equal(queue(WORDS, s, 6, -3).length, 1);
 assert.equal(new Set(queue(WORDS, {}, 1, 20).map(x => x.cat)).size, 20); // kunlik 20 ta so'z 20 xil turkumdan
+assert(queue(WORDS, {}, 1, 30).every(x => x.lv < 4) && queue(WORDS.filter(x => x.lv === 5), {}, 1, 30).length === 30); // daraja tanlanmasa, N5 va N4 oxirida
 assert.equal(new Set(spread(WORDS)).size, WORDS.length); assert.deepEqual(spread([]), []);
 assert.deepEqual(parseLines('経済, けいざい, iqtisod, экономика\n猫\tmushuk\nxato').ok.map(x => x.uz), ['iqtisod', 'mushuk']);
 assert.equal(parseLines('xato').bad.length, 1);
@@ -57,9 +58,11 @@ const cats = {}; WORDS.forEach(x => cats[x.cat] = (cats[x.cat] || 0) + 1); conso
     for (const y of A.yozilish(x)) assert(!/undefined|\(\)/.test(y.t), x.w + y.t);
     for (const s of A.shakl(x)) assert(s.every(Boolean), x.w);
   }
-  assert(ist < 40, 'istisno ' + ist);
-  assert(!by('ある') && !by('いい') && !by('行く') && !by('問う')); // shakli qoidadan chiqadigan so'zlar yo'q
+  assert(ist < 80, 'istisno ' + ist);
+  assert(!by('問う')); // shakli qoidadan chiqadi, qo'shilsa NOTEKIS ga yozing
   const f = (w, i) => A.shakl(by(w))[i][1];
+  for (const [w, i, r] of [['行く', 1, '行って'], ['来る', 2, '来ない'], ['する', 0, 'します'], ['ある', 2, 'ない'], ['いい', 0, 'よかった'], ['いらっしゃる', 0, 'いらっしゃいます'], ['くれる', 1, 'くれて'], ['帰る', 0, '帰ります']]) assert.equal(f(w, i), r);
+  for (const l of [5, 4]) assert(A.WORDS.filter(x => x.lv === l).length > 500);
   assert.equal(f('増やす', 0), '増やします'); assert.equal(f('減る', 1), '減って'); assert.equal(f('去る', 2), '去らない'); assert.equal(f('栄える', 1), '栄えて'); assert.equal(f('接する', 0), '接します'); assert.equal(f('詳しい', 0), '詳しかった');
   assert.equal(A.manba(by('会議'))[0], '漢語'); assert.equal(A.manba(by('締め切り'))[0], '和語'); assert.equal(A.manba(by('梅雨'))[0], '熟字訓'); assert.equal(A.manba(by('マンション'))[0], '外来語');
   assert(A.oqilish(by('発表')).length === 3 && A.oqilish(by('虫歯'))[1][1].includes('連濁'));

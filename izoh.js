@@ -3,7 +3,7 @@ const KANJI = new Map(KANJI_RAW.trim().split('\n').map(l => { const [k, uz, on, 
 const TAHLIL = new Map(TAHLIL_RAW.trim().split('\n').map(l => { const [w, pos, misc, fld, seg, ant, src] = l.split('|'); return [w, { pos: pos.split(' ').filter(Boolean), misc: misc.split(' ').filter(Boolean), fld, seg, ant: ant ? ant.split(',') : [], src }]; }));
 const isHan = c => /\p{Script=Han}/u.test(c) || c === '々';
 const kata = s => s.replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt() + 96));
-const POS = { n: 'ot (существительное)', vs: "する bilan fe'l bo'ladi", 'adj-i': "い-sifat", 'adj-na': "な-sifat", 'adj-no': "の bilan aniqlovchi bo'ladi", adv: 'ravish (наречие)', 'adv-to': 'と bilan ravish', exp: 'ibora (выражение)', int: 'undov', conj: "bog'lovchi", suf: "qo'shimcha", pref: "old qo'shimcha", 'n-suf': "so'z oxiriga qo'shiladi", ctr: "sanoq so'zi", pn: 'olmosh', 'adj-pn': "faqat ot oldida keladi", 'adj-f': "ot oldida keladi" };
+const POS = { n: 'ot (существительное)', vs: "する bilan fe'l bo'ladi", 'adj-i': "い-sifat", 'adj-na': "な-sifat", 'adj-no': "の bilan aniqlovchi bo'ladi", adv: 'ravish (наречие)', 'adv-to': 'と bilan ravish', exp: 'ibora (выражение)', int: 'undov', conj: "bog'lovchi", suf: "qo'shimcha", pref: "old qo'shimcha", 'n-suf': "so'z oxiriga qo'shiladi", ctr: "sanoq so'zi", num: 'son (числительное)', vk: "notekis fe'l", 'adj-ix': "い-sifat (notekis)", pn: 'olmosh', 'adj-pn': "faqat ot oldida keladi", 'adj-f': "ot oldida keladi" };
 const MISC = { uk: 'odatda kana bilan yoziladi', hum: 'kamtarona (謙譲語)', hon: 'hurmat (尊敬語)', pol: 'xushmuomala (丁寧語)', col: "og'zaki nutq", form: 'rasmiy', 'on-mim': 'taqlidiy (擬音語・擬態語)', id: 'ibora', proverb: 'maqol', yoji: "to'rt ieroglifli ibora", arch: 'eskirgan', derog: 'kamsituvchi', sl: 'jargon', fam: 'yaqinlar orasida', joc: 'hazil', rare: 'kam uchraydi', dated: "eskicha" };
 const FLD = { comp: 'informatika', law: 'huquq', econ: 'iqtisod', finc: 'moliya', bus: 'biznes', med: 'tibbiyot', physics: 'fizika', chem: 'kimyo', math: 'matematika', biol: 'biologiya', astron: 'astronomiya' };
 const TIL = { eng: 'ingliz', dut: 'golland', ger: 'nemis', fre: 'fransuz', por: 'portugal', rus: 'rus' };
@@ -66,13 +66,23 @@ function oqilish(x) {
 // Fe'l va sifat shakllari: guruh qoidasi bilan hisoblanadi
 const QATOR = { う: 'わいえお', く: 'かきけこ', ぐ: 'がぎげご', す: 'さしせそ', つ: 'たちてと', ぬ: 'なにねの', ぶ: 'ばびべぼ', む: 'まみめも', る: 'らりれろ' };
 const TE = { う: 'って', つ: 'って', る: 'って', む: 'んで', ぶ: 'んで', ぬ: 'んで', く: 'いて', ぐ: 'いで', す: 'して' };
+const KELMOQ = [['ます', '来ます', '来 bu yerda き'], ['て', '来て', '来 bu yerda き'], ['ない', '来ない', '来 bu yerda こ'], ['imkon', '来られる', '来 bu yerda こ']];
+// Qoidaga tushmaydigan eng ko'p ishlatiladigan so'zlar
+const NOTEKIS = {
+  来る: KELMOQ,
+  ある: [['ます', 'あります', 'る → り'], ['て', 'あって', 'る → って'], ['ない', 'ない', "istisno: あらない emas, ない"]],
+  いい: [["o'tgan", 'よかった', 'istisno: いい → よ'], ['ない', 'よくない', 'istisno: いい → よ'], ['て', 'よくて', 'istisno: いい → よ'], ['ravish', 'よく', 'istisno: いい → よ']],
+  同じ: [], なかなか: [], たくさん: [], 大抵: [], 本当: [], 大人: [], // な odatda qo'shilmaydi
+  ない: [["o'tgan", 'なかった', 'い → かった'], ['て', 'なくて', 'い → くて'], ['ravish', 'なく', 'い → く']],
+};
 function shakl(x) {
   const t = TAHLIL.get(x.w); if (!t) return [];
+  if (NOTEKIS[x.w]) return NOTEKIS[x.w];
   const e = x.w.slice(-1), b = x.w.slice(0, -1), v = t.pos.find(q => /^v[15]/.test(q)), imk = t.pos.includes('vt'); // imkon shakli faqat o'timli fe'lda: ko'p o'timsizlar ixtiyorsiz harakat
   if (v?.startsWith('v1') && e === 'る') return [['ます', b + 'ます', 'る tushadi'], ['て', b + 'て', 'る tushadi'], ['ない', b + 'ない', 'る tushadi'], ...(imk ? [['imkon', b + 'られる', "る o'rniga られる"]] : [])];
   if (v?.startsWith('v5') && QATOR[e]) {
-    const [a, i, u] = QATOR[e], iku = v === 'v5k-s';
-    return [['ます', b + i + 'ます', `${e} → ${i}`], ['て', b + (iku ? 'って' : TE[e]), iku ? "istisno: いて emas, って" : `${e} → ${TE[e]}`], ['ない', b + a + 'ない', `${e} → ${a}`], ...(imk ? [['imkon', b + u + 'る', `${e} → ${u}る`]] : [])];
+    const [a, i, u] = QATOR[e], iku = v === 'v5k-s', aru = v === 'v5aru';
+    return [['ます', b + (aru ? 'い' : i) + 'ます', aru ? 'istisno: り emas, い' : `${e} → ${i}`], ['て', b + (iku ? 'って' : TE[e]), iku ? "istisno: いて emas, って" : `${e} → ${TE[e]}`], ['ない', b + a + 'ない', `${e} → ${a}`], ...(imk ? [['imkon', b + u + 'る', `${e} → ${u}る`]] : [])];
   }
   if (x.w.endsWith('する') && t.pos.some(q => /^vs/.test(q))) { const s = x.w.slice(0, -2); return [['ます', s + 'します', 'する → し'], ['て', s + 'して', 'する → し'], ['ない', s + 'しない', 'する → し']]; }
   if (t.pos.includes('vs')) return [['ます', x.w + 'します', "する qo'shiladi"], ['て', x.w + 'して', "する qo'shiladi"], ['ない', x.w + 'しない', "する qo'shiladi"]];

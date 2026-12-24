@@ -39,6 +39,7 @@ textarea{min-height:88px}.link.word{flex:1;color:inherit;padding:0}.list>.why{di
 ruby[data-a]{cursor:pointer}rt{font-size:.5em;font-weight:400;color:var(--dim)}.hid rt{visibility:hidden}.ja:has(ruby){line-height:2.1}.oz{color:var(--ok)}.panel{border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:8px;font-size:17px}
 .ok{border-color:var(--ok);color:var(--ok);font-weight:600}.no{border-color:var(--bad);color:var(--bad)}
 textarea,input{width:100%;min-height:48px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.row.lv{gap:6px}.row.lv>*{padding:10px 2px;font-size:15px}.row.lv>:last-child{flex:1.7}
 </style>
 </head>
 <body><main id="app"></main>
@@ -48,7 +49,7 @@ const KEY = 'yapon-soz', MINE = "Mening so'zlarim", app = document.getElementByI
 const empty = () => ({ s: {}, u: [], m: {}, rev: false, lv: 0, n: 10, k: {}, fu: 0 }); // k: bilinadigan ierogliflar, fu: furigana (0 aqlli, 1 hammasi, 2 yopiq), s: takrorlash, u: o'z so'zlari, m: o'z gaplari, lv: daraja (0: hammasi), n: kunlik yangi so'z
 let st = empty();
 try { st = { ...st, ...JSON.parse(localStorage.getItem(KEY)) }; } catch {}
-const PER_DAY = [10, 20, 30], tidy = () => { if (!PER_DAY.includes(st.n)) st.n = 10; if (![0, 1, 2, 3].includes(st.lv)) st.lv = 0; if (![0, 1, 2].includes(st.fu)) st.fu = 0; if (!st.k || typeof st.k !== 'object' || Array.isArray(st.k)) st.k = {}; };
+const PER_DAY = [10, 20, 30], tidy = () => { if (!PER_DAY.includes(st.n)) st.n = 10; if (![0, 1, 2, 3, 4, 5].includes(st.lv)) st.lv = 0; if (![0, 1, 2].includes(st.fu)) st.fu = 0; if (!st.k || typeof st.k !== 'object' || Array.isArray(st.k)) st.k = {}; };
 tidy();
 let autoK; // o'zlashtirilgan o'qilishlar, har saqlashda yangilanadi
 const save = () => { autoK = null; try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { alert("Natija saqlanmadi: brauzer xotirasi yopiq yoki to'lgan."); } };
@@ -105,6 +106,8 @@ function home() {
   const fresh = Math.min(inCat().filter(x => !st.s[x.w]).length, Math.max(0, st.n - today));
   const cats = [...new Set(inCat().map(x => x.cat))];
   show(`<h1>So'z daftar</h1>
+  <div class="row lv" role="group" aria-label="Darajangiz (JLPT)">${[5, 4, 3, 2, 1, 0].map(l => `<button data-a="lv" data-v="${l}" aria-pressed="${st.lv === l}"${st.lv === l ? ' class="main"' : ''}>${l ? 'N' + l : 'Hammasi'}</button>`).join('')}</div>
+  ${learnt.length || st.lv ? '' : "<p>Darajangizni tanlang: N5 boshlovchilar uchun, N1 eng qiyini. Yangi so'zlar shu darajadan chiqadi, istagan payt almashtirasiz.</p>"}
   <p>${due + fresh ? `Bugun: ${due} ta takrorlash, ${fresh} ta yangi so'z` : 'Bugungi reja bajarildi. Endi so\'zlarni gapda ishlatib ko\'ring.'}</p>
   <div class="row">${due + fresh ? '<button class="main" data-a="cards">Kartochkalar</button>' : ''}<button data-a="use">Gapda ishlatish</button></div>
   <button data-a="dict">Lug'atdan so'z qidirish</button>
@@ -112,7 +115,6 @@ function home() {
   <button data-a="gram">Grammatika (N5–N1)</button>
   <button data-a="oz">O'zlashtirildi: ${learnt.filter(c => daraja(c) === 3).length} ta so'z</button>
   <h2>Turkumlar</h2>
-  <div class="row" role="group" aria-label="JLPT darajasi">${[0, 3, 2, 1].map(l => `<button data-a="lv" data-v="${l}" aria-pressed="${st.lv === l}"${st.lv === l ? ' class="main"' : ''}>${l ? 'N' + l : 'Hammasi'}</button>`).join('')}</div>
   <div class="list">${cats.map(c => { const w = inCat(c); return `<button data-a="cat" data-v="${esc(c)}"><span>${esc(c)}</span><span class="dim">${w.filter(x => st.s[x.w]).length} / ${w.length}</span></button>`; }).join('')}</div>
   <h2>Sozlamalar</h2>
   <div class="list"><button data-a="rev"><span>Kartochka old tomoni</span><span class="dim">${st.rev ? "O'zbekcha, ruscha" : 'Yaponcha'}</span></button>

@@ -1,12 +1,13 @@
 # So'z daftar
 
-Yaponcha so'zlarni o'rganish uchun ilova (N3–N1, o'zbekcha va ruscha tarjima). Internetsiz ham ishlaydi.
+Yaponcha so'zlarni o'rganish uchun ilova (N5–N1, o'zbekcha va ruscha tarjima). Internetsiz ham ishlaydi.
 
 Manbalar:
 - Lug'at (`dict.txt`): [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html), EDRDG, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). `make_dict.py` bilan qisqartirilgan.
 - O'zbekcha qidiruv (`uz.txt`): [Wiktionary](https://kaikki.org), CC BY-SA 4.0, va qo'lda yozilgan `uz-n5.txt`. `make_uz.py` bilan yig'ilgan.
 - So'z tahlili (`tahlil.js`): JMdict, [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) (CC BY-SA 4.0) va [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) `dictionary.txt` ([LGPL](https://www.gnu.org/licenses/lgpl-3.0.html), Unihan va CJKlib asosida). `make_tahlil.py` yig'adi, ieroglif ma'nolari `kanji-uz.txt` da qo'lda yozilgan, matnlarni `izoh.js` tuzadi.
 - Misol gaplarning ko'pi: [Tatoeba](https://tatoeba.org), [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
+- N5 va N4 so'zlari: [open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks) (tanos.co.uk) ro'yxati bo'yicha tanlangan, unda yo'q salomlashuv, oy nomlari va sanoq so'zlar qo'shilgan. Misollarini o'zimiz tuzganmiz.
 
 - Kitoblar (`kitob.js`): 新完全マスター N2 語彙 darslari va 漢字 回 lari tartibi. Kitoblardan faqat so'z va ieroglif ro'yxati olingan; tarjima va misollar o'zimizniki. `QISQA`: faqat qisqa ma'nosi bor so'zlar.
 - Furigana (`furi.js`): `make_furi.py` [Sudachi](https://github.com/WorksApplications/SudachiPy) (Apache 2.0) bilan yasaydi, xatolari `furi-tuzat.txt` da tuzatiladi. `words.js` dagi gap o'zgarsa, qayta yurgizing. O'zlashtirish qoidasi va yashirish: `furigana.js`.

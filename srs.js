@@ -32,8 +32,8 @@ function spread(words) {
 // Bugungi navbat: muddati kelganlar, keyin kunlik me'yorgacha yangi so'zlar
 function queue(words, s, today, limit) {
   const due = words.filter(x => isDue(s[x.w], today));
-  const fresh = words.filter(x => !s[x.w]);
-  return [...spread(due), ...spread(fresh).slice(0, Math.max(0, limit))];
+  const fresh = words.filter(x => !s[x.w]), oson = x => x.lv >= 4; // daraja tanlanmagan bo'lsa, N5 va N4 oxirida
+  return [...spread(due), ...[...spread(fresh.filter(x => !oson(x))), ...spread(fresh.filter(oson))].slice(0, Math.max(0, limit))];
 }
 
 function parseLines(text) {
@@ -114,9 +114,10 @@ function search(words, lines, text, uz = []) {
   const q = norm(text);
   if (!q) return [];
   const jp = /[ぁ-ヶ一-龯々]/.test(q), bases = new Set(jp ? [swapKana(q), ...baseForms(q)] : []);
+  const hx = k => k.replace(/h/g, 'x'); // xavo = havo
   const rank = x => {
     const keys = [x.w, x.r, ...parts(norm(x.uz)), ...parts(norm(x.ru))].map(norm);
-    return keys.includes(q) ? 0 : bases.has(x.w) || bases.has(x.r) ? 1 : keys.some(k => k.startsWith(q)) ? 2 : keys.some(k => k.includes(q)) ? 3 : 4;
+    return keys.includes(q) ? 0 : bases.has(x.w) || bases.has(x.r) || keys.some(k => hx(k) === hx(q)) ? 1 : keys.some(k => k.startsWith(q)) ? 2 : keys.some(k => k.includes(q)) ? 3 : 4;
   };
   const own = words.map(x => [rank(x), x]).filter(x => x[0] < 4).sort((a, b) => a[0] - b[0]).slice(0, 40).map(x => x[1]);
   const have = new Set(own.map(x => x.w + '\t' + x.r));

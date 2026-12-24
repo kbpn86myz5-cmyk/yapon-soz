@@ -80,7 +80,6 @@ const QISQA = new Map(`
 一時間目|いちじかんめ|birinchi dars (〜目: tartib)
 一日おき|いちにちおき|kun ora (〜おき: oralatib)
 一流校|いちりゅうこう|nufuzli maktab
-いる|いる|qovurmoq (yog'siz)
 印刷機能|いんさつきのう|chop etish funksiyasi
 ウイルス対策|ウイルスたいさく|virusga qarshi chora
 英国式|えいこくしき|inglizcha uslub
@@ -408,112 +407,25 @@ const QISQA = new Map(`
 各方面|かくほうめん|turli tomonlar, sohalar
 個人競技|こじんきょうぎ|yakka tartibdagi sport
 個人旅行|こじんりょこう|yakka sayohat
-駅|えき|bekat
-夏|なつ|yoz
-漢字|かんじ|ieroglif
-九つ|ここのつ|to'qqizta
-魚|さかな|baliq
-兄|あに|akam
-関係|かんけい|aloqa, munosabat
 係|かかり|mas'ul xodim
-犬|いぬ|it
 県|けん|prefektura
-五つ|いつつ|beshta
 氏名|しめい|ism-familiya
-寺|てら|ibodatxona
-七つ|ななつ|yettita
-秋|あき|kuz
-今週|こんしゅう|shu hafta
-十日|とおか|o'ninchi kun, o'n kun
-春|はる|bahor
 千円|せんえん|ming iyena
-男|おとこ|erkak
-町|まち|shaharcha
-鳥|とり|qush
-弟|おとうと|uka
-冬|ふゆ|qish
-食堂|しょくどう|oshxona
-南|みなみ|janub
-八つ|やっつ|sakkizta
-今晩|こんばん|bugun kechqurun
-北|きた|shimol
-木|き|daraxt
-毎日|まいにち|har kuni
 曜日|ようび|hafta kuni
-六つ|むっつ|oltita
-雲|くも|bulut
-泳ぐ|およぐ|suzmoq
 一億|いちおく|yuz million
-寒い|さむい|sovuq
-橋|はし|ko'prik
-黄色|きいろ|sariq rang
-港|みなと|port
-昨日|きのう|kecha
-草|くさ|o't
-庭|にわ|hovli
 二倍|にばい|ikki baravar
-彼|かれ|u (erkak)
-忙しい|いそがしい|band
-忘れる|わすれる|unutmoq
-一枚|いちまい|bir varaq
-お菓子|おかし|shirinlik
-靴|くつ|poyabzal
-皆さん|みなさん|hammangiz
-机|つくえ|stol
-季節|きせつ|fasl
-喫茶店|きっさてん|qahvaxona
 御飯|ごはん|ovqat, guruch
-隅|すみ|burchak
-君|きみ|sen
 太陽系|たいようけい|Quyosh tizimi
 一軒|いっけん|bitta uy
-郊外|こうがい|shahar cheti
-野菜|やさい|sabzavot
-二十歳|はたち|yigirma yosh
-咲く|さく|gullamoq
-一冊|いっさつ|bitta (kitob)
-伺う|うかがう|so'ramoq, bormoq (kamtarona)
-枝|えだ|shox
-雑誌|ざっし|jurnal
-捨てる|すてる|tashlamoq
-舟|ふね|qayiq
-拾う|ひろう|terib olmoq
-柔らかい|やわらかい|yumshoq
-準備|じゅんび|tayyorgarlik
-召し上がる|めしあがる|yemoq, ichmoq (hurmat)
-将来|しょうらい|kelajak
 精神|せいしん|ruh
-昔|むかし|qadimda
-浅い|あさい|sayoz
-窓|まど|deraza
 乾燥|かんそう|qurish
-冷蔵庫|れいぞうこ|sovutgich
 内側|うちがわ|ichki tomon
-洗濯|せんたく|kir yuvish
 県庁|けんちょう|prefektura mahkamasi
 一兆|いっちょう|trillion
-珍しい|めずらしい|noyob
 水滴|すいてき|suv tomchisi
-塗る|ぬる|surtmoq, bo'yamoq
-電灯|でんとう|elektr chiroq
-封筒|ふうとう|konvert
 銅|どう|mis
-曇る|くもる|havo bulut bo'lmoq
 軟らかい|やわらかい|yumshoq (軟)
-箱|はこ|quti
-坂|さか|qiyalik
-一匹|いっぴき|bitta (hayvon)
-猫|ねこ|mushuk
-切符|きっぷ|chipta
-壁|かべ|devor
-帽子|ぼうし|bosh kiyim
-貿易|ぼうえき|savdo (xalqaro)
-娘|むすめ|qiz (farzand)
 羊|ひつじ|qo'y
-踊る|おどる|raqsga tushmoq
 翌日|よくじつ|ertasi kuni
-連絡|れんらく|xabar berish
-卵|たまご|tuxum
 一粒|ひとつぶ|bir dona
-緑|みどり|yashil
 `.trim().split('\n').map(l => { const [w, r, uz] = l.split('|'); return [w, { w, r, uz }]; }));

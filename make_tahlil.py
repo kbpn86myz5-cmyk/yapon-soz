@@ -77,21 +77,24 @@ def qism(k):
     if e.get('type')=='pictographic': return 'p'
     return ''
 # JMdict'da alohida maqolasi yo'q yasama so'zlar: turkumi qo'lda
-YASAMA={'足を延ばす':'exp v5s','温め直す':'v5s vt','痛み出す':'v5s vi','一段と':'adv','収穫量':'n','新年度':'n','ずらりと':'adv','正確さ':'n','選挙活動':'n','相互に':'adv','ただの':'adj-f','旅番組':'n','中華風':'n adj-no','疲れ気味':'adj-na n','日本産':'n adj-no','恥ずかしがり':'n adj-na','各分野':'n','年代別':'n adj-no'}
+YASAMA={'はず':'n','足を延ばす':'exp v5s','温め直す':'v5s vt','痛み出す':'v5s vi','一段と':'adv','収穫量':'n','新年度':'n','ずらりと':'adv','正確さ':'n','選挙活動':'n','相互に':'adv','ただの':'adj-f','旅番組':'n','中華風':'n adj-no','疲れ気味':'adj-na n','日本産':'n adj-no','恥ずかしがり':'n adj-na','各分野':'n','年代別':'n adj-no'}
+# omonim: to'g'ri yozuv shu turkumdagisi; SURUSIZ: する bilan fe'l bo'lishi kam uchraydi, shakllari ko'rsatilmaydi
+TANLA={'いる':'v1','ああ':'int','なんか':'pn','そう':'adv','はく':'v5k','ふく':'v5k','ほうぼう':'adv','あの':'adj-pn'}
+SURUSIZ=set('帽子 プール ポスト 将来 暇 幸い 梯子 表紙 現在 都合 在庫 タイプ 十分 科学 評判 教授 芝居 ノート どうぞ プログラム 慣習 利益 密接 野生'.split())
 X=gzip.open(D+'/jm.gz','rt').read(); want={w[0]:w[1] for w in W}; E={}
 for e in re.findall(r'<entry>(.*?)</entry>',X,re.S):
     rb=re.findall(r'<reb>(.*?)</reb>',e)
     for w in set(re.findall(r'<[kr]eb>(.*?)</[kr]eb>',e)):
         if want.get(w) in rb: E.setdefault(w,[]).append(e)
-KEEP={'n','vs','vt','vi','adj-i','adj-na','adj-no','adv','adv-to','exp','int','conj','suf','pref','n-suf','ctr','pn','adj-pn','adj-f','v1'}
+KEEP={'n','vs','vt','vi','adj-i','adj-na','adj-no','adv','adv-to','exp','int','conj','suf','pref','n-suf','ctr','pn','adj-pn','adj-f','v1','vk','adj-ix','num'}
 MISC={'uk','hum','hon','pol','col','form','on-mim','id','proverb','yoji','arch','derog','sl','fam','joc','rare','dated'}
 FLD={'comp','law','econ','finc','bus','med','physics','chem','math','biol','ling','sports','Buddh','Shinto','music','mil','archit','baseb','food','engr','elec','geol','astron','bot','zool','gramm'}
 out=[]; kj=''
 for w in W:
-    es=E.get(w[0]) or ['<sense>'+''.join(f'<pos>&{q};</pos>' for q in YASAMA[w[0]].split())+'</sense>']; e=max(es,key=lambda e:(len(re.findall('<(?:ke|re)_pri>',e)), -es.index(e)))
+    es=E.get(w[0]) or ['<sense>'+''.join(f'<pos>&{q};</pos>' for q in YASAMA[w[0]].split())+'</sense>']; e=max(es,key=lambda e:(f'<pos>&{TANLA.get(w[0])};' in e, w[0]==w[1] and ('<keb>' not in e or '&uk;' in e.split('</sense>')[0]), len(re.findall('<(?:ke|re)_pri>',e)), -es.index(e))) # kana so'z: avval odatda kana bilan yoziladigani
     sn=re.findall(r'<sense>(.*?)</sense>',e,re.S); f=lambda t,s:re.findall(rf'<{t}>&(.*?);',s)
-    p=f('pos',sn[0]); a=[q for q in f('pos',e) if q in('vs','vt','vi')]
-    code=[q for q in dict.fromkeys(p+a) if q in KEEP or q.startswith('v5') or q.startswith('vs-')]
+    p=f('pos',sn[0]); a=[q for q in f('pos',e) if q in('vs','vt','vi') and not(q=='vs' and w[0] in SURUSIZ)]
+    code=[q for q in dict.fromkeys(p+a) if q in KEEP or q.startswith(('v5','v1')) or q.startswith('vs-')]
     m=[q for q in dict.fromkeys(f('misc',sn[0])) if q in MISC]; fl=[q for q in dict.fromkeys(f('field',sn[0])) if q in FLD]
     ant=list(dict.fromkeys(re.split('・',t)[0] for t in re.findall(r'<ant>(.*?)</ant>',sn[0])))[:2]
     ls=re.findall(r'<lsource([^>]*?)/?>(?:([^<]*)</lsource>)?',e)
@@ -103,10 +106,11 @@ for w in W:
     kb=next((b for b in re.findall(r'<k_ele>(.*?)</k_ele>',e,re.S) if f'<keb>{w[0]}</keb>' in b),'')
     if '&ateji;' in kb: m.append('ateji')
     seg='/'.join(f'{c}:{r}:{t}' if t else c for c,r,t in s) if s else ('?' if h else '')
+    if not code: code=YASAMA[w[0]].split()
     out.append('|'.join([w[0],' '.join(code),' '.join(m),' '.join(fl),seg,','.join(ant),src])); kj+=w[0]
 kj+=''.join(re.findall(r'^\["[\d–]+", "\d+", "(.+?)"\]',open(H+'kitob.js').read(),re.M)) # kanji kitobidagi hamma ieroglif
 ks=list(dict.fromkeys(c for c in kj if han(c)))
-assert not [k for k in ks if k not in U],'kanji-uz.txt da yoq'
+assert not [k for k in ks if k not in U],'kanji-uz.txt da yoq: '+' '.join(k for k in ks if k not in U)
 kl=['|'.join([k,U[k],' '.join(K[k]['on'][:3]),' '.join(K[k]['kun'][:4]),K[k]['st'],qism(k)]) for k in ks]
 rad={c:v for c,v in RAD.items()}
 open(H+'tahlil.js','w').write("// make_tahlil.py yasaydi, qo'lda o'zgartirmang. Manbalar: JMdict, KANJIDIC2 (EDRDG, CC BY-SA 4.0), Make Me a Hanzi (LGPL)\n"
