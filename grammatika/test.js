@@ -1,7 +1,7 @@
 // node grammatika/test.js
 const fs = require('fs'), assert = require('assert'), D = __dirname + '/', rd = f => fs.readFileSync(D + f, 'utf8');
-const stub = `const el=()=>({classList:{add(){}},style:{},set innerHTML(v){this.h=v},get innerHTML(){return this.h}});const A=el();const document={getElementById:i=>i==='app'?A:el()},localStorage={getItem:()=>null,setItem(){}},navigator={},scrollTo=()=>{};`;
-const G = new Function(stub + rd('../srs.js') + rd('qoliplar.js') + rd('kitob.js') + rd('app.js') + ';return{KITOB,unit,books,lesson,QOLIP,BOLIM,FORM,find,cores,related,question,near,page,cat,forms,about,learn,quiz,home,A}')();
+const stub = `const el=()=>({classList:{add(){}},style:{},set innerHTML(v){this.h=v},get innerHTML(){return this.h}});const A=el();const document={getElementById:i=>i==='app'?A:el()},localStorage={getItem:()=>null,setItem(){}},navigator={},addEventListener=()=>{},scrollTo=()=>{};`;
+const G = new Function(stub + rd('../srs.js') + rd('qoliplar.js') + rd('kitob.js') + rd('furi.js') + rd('../furigana.js') + rd('app.js') + ';return{FURI,gap,bolaklar,KITOB,unit,books,lesson,QOLIP,BOLIM,FORM,find,cores,related,question,near,page,cat,forms,about,learn,quiz,home,A}')();
 const { QOLIP: Q, BOLIM } = G, cyr = /[Ѐ-ӿ]/;
 assert.equal(new Set(Q.map(x => x.w)).size, Q.length); assert.equal(new Set(Q.map(x => x.q)).size, Q.length);
 for (const x of Q) {
@@ -9,6 +9,11 @@ for (const x of Q) {
   assert(BOLIM[x.cat] && [1, 2, 3, 4, 5].includes(x.lv) && 'WT'.includes(x.m) && x.ex.length, x.w);
   assert(!cyr.test(x.uz + x.ul + x.tur + x.nega + x.farq) && cyr.test(x.ru), `${x.w}: til aralashgan`);
   for (const [id, j, uz, ru] of x.ex) assert(/^\d*$/.test(id) && (j.match(/\[.+?\]/g) || []).length === 1 && uz && !cyr.test(uz) && cyr.test(ru), `${x.w} ${id}`);
+  x.ex.forEach((e, i) => { // furigana hamma ieroglifni qoplaydi, matn o'zgarmaydi
+    const l = G.bolaklar(e[1], G.FURI.get(x.w + '.' + i)), H = s => s.replace(/<rt>.*?<\/rt>|<[^>]+>/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n));
+    assert(l && l.every(p => /^[ぁ-ゖー]+$/.test(p[1]) || !p[1] && !/[\p{Script=Han}々]/u.test(p[0])), x.w + ': furigana');
+    assert.equal(H(G.gap(x, i)), e[1].replace(/[\[\]]/g, '')); assert.equal(H(G.gap(x, i, true)), e[1].replace(/\[.+?\]/, '＿＿＿'));
+  });
   G.page(x.w, () => {}); assert(!/undefined|null|NaN/.test(G.A.innerHTML), x.w);
   for (const kind of ['gap', 'mano']) for (let i = 0; i < 5; i++) {
     const { opt } = G.question(x, kind); assert.equal(opt.length, 4); assert(opt.includes(x));

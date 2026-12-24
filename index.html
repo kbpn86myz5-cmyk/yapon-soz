@@ -58,35 +58,12 @@ const lvOk = x => !st.lv || x.cat === MINE || x.lv === st.lv;
 const inCat = c => all().filter(x => lvOk(x) && (!c || x.cat === c));
 const ja = (t, cls = '') => `<div lang="ja" class="${cls}">${t}</div>`;
 const mark = (ex, blank) => esc(ex).replace(/\[(.+?)\]/, blank ? '<b>＿＿＿</b>' : '<b>$1</b>');
-const biladi = key => bilinadi(key, st.k, autoK ??= ozlashgan(all(), st.s));
-// Misol gap furigana bilan. Ieroglifni bossa, o'qilishi va belgilash paneli ochiladi
-function gap(x, blank) {
-  const u = st.fu !== 2 && FURI.get(x.w), l = u && bolaklar(x.ex, u);
-  if (!l) return mark(x.ex, blank);
-  let h = '', b = false;
-  for (const [t, r, key, inB] of l) {
-    if (inB !== b) { h += inB ? '<b>' + (blank ? '＿＿＿' : '') : '</b>'; b = inB; }
-    if (b && blank) continue;
-    h += r ? `<ruby data-a="furi" data-v="${esc(key)}" role="button" tabindex="0"${st.fu === 0 && biladi(key) ? ' class="hid"' : ''}>${esc(t)}<rt>${esc(r)}</rt></ruby>` : esc(t);
-  }
-  return h + (b ? '</b>' : '');
-}
-function furi(key, el) {
-  const box = el.closest('.ja') || el.parentElement, old = box.nextElementSibling, c = key.split(':')[0], r = el.querySelector('rt').textContent, one = [...c].length === 1;
-  if (old?.classList.contains('panel')) { old.remove(); if (old.dataset.k === key) return; }
-  const p = document.createElement('div'), on = biladi(key), uz = one && KANJI.get(c)?.uz; p.className = 'panel'; p.dataset.k = key;
-  p.innerHTML = `<div><span lang="ja" class="tr">${esc(c)}</span> <span lang="ja">${esc(r)}</span>${uz ? `, ${esc(uz)}` : ''}</div>
-  <button data-a="bil" data-v="${on ? 0 : 1}|${esc(key)}">${on ? 'Furiganasini qaytarish' : "Bu o'qilishini bilaman"}</button>${one && !on ? `<button data-a="bil" data-v="1|${esc(c)}">${esc(c)}: hamma o'qilishini bilaman</button>` : ''}`;
-  box.after(p);
-}
-// v: "1|活:かつ", "1|活" yoki "0|活:かつ"
-function bil(v) {
-  const on = v[0] === '1', key = v.slice(2), c = key.split(':')[0];
-  if (key === c) for (const k in st.k) if (k.split(':')[0] === c) delete st.k[k];
-  st.k[key] = on ? 1 : 0; save();
-  app.querySelectorAll('ruby[data-v]').forEach(e => e.classList.toggle('hid', st.fu === 0 && biladi(e.dataset.v)));
-  app.querySelectorAll('.panel').forEach(e => e.remove());
-}
+const yangila = () => { autoK = ozlashgan(all(), st.s); try { localStorage.setItem('yapon-soz-bilim', JSON.stringify([...autoK])); } catch {} return autoK; }; // Grammatika daftar ham o'qiydi
+const biladi = key => bilinadi(key, st.k, autoK || yangila());
+// Misol gap furigana bilan (furigana.js). O'rganilayotgan so'z ustida yozilmaydi: o'qilishi yonida turibdi
+const gap = (x, blank) => gapFuri(x.ex, FURI.get(x.w), { fu: st.fu, bor: biladi, blank, oz: true }) ?? mark(x.ex, blank);
+const furi = (key, el) => furiPanel(key, el, biladi(key), KANJI.get(key.split(':')[0])?.uz);
+function bil(v) { belgila(st.k, v); save(); furiYangila(app, st.fu, biladi); }
 // Baho qo'yilganda: unutilsa furigana qaytadi, o'zlashsa qo'lda qo'yilgan "kerak" belgisi olinadi
 function bahola(x, g) {
   st.s[x.w] = grade(st.s[x.w], g, dayOf()); autoK = null;
@@ -122,6 +99,7 @@ function remind() {
   { back: home, go: () => { location.href = 'webcal://' + location.host + location.pathname.replace(/[^/]*$/, '') + 'eslatma.ics'; } });
 }
 function home() {
+  if (!autoK) yangila();
   const t = dayOf(), learnt = Object.values(st.s), today = learnt.filter(c => c.a === t).length;
   const due = all().filter(x => isDue(st.s[x.w], t)).length;
   const fresh = Math.min(inCat().filter(x => !st.s[x.w]).length, Math.max(0, st.n - today));
@@ -153,7 +131,7 @@ function home() {
 // O'zlashtirish standarti: darajalar soni va qoidasi
 function oz() {
   const n = [0, 0, 0, 0]; for (const x of all()) n[daraja(st.s[x.w])]++;
-  autoK ??= ozlashgan(all(), st.s);
+  if (!autoK) yangila();
   const hand = Object.keys(st.k).filter(k => st.k[k]).length;
   const why = ['Hali boshlanmagan', 'Takrorlash oralig\'i 8 kundan kam', "Oraliq 8 kundan 19 kungacha", "Oraliq 20 kun va undan ko'p: ketma-ket kamida 4 marta eslagansiz"];
   show(`${back('')}<h1>O'zlashtirish</h1>
@@ -328,24 +306,28 @@ function dict() {
   };
 }
 
+const zaxira = () => { let gram; try { gram = JSON.parse(localStorage.getItem('yapon-gram')) || undefined; } catch {} return JSON.stringify({ ...st, gram }); };
 function backup() {
-  show(`${back('')}<h1>Zaxira nusxa</h1><p>Natijalar faqat shu telefonda turadi. Matnni nusxalab, Eslatmalar (Notes) ilovasida saqlab qo'ying.</p>
+  show(`${back('')}<h1>Zaxira nusxa</h1><p>Natijalar faqat shu telefonda turadi. Zaxiraga Grammatika daftar natijasi ham kiradi. Matnni nusxalab, Eslatmalar (Notes) ilovasida saqlab qo'ying.</p>
   <button class="main" data-a="copy">Nusxalash</button><p>Tiklash uchun saqlangan matnni shu yerga joylang:</p>
   <textarea id="t" aria-label="Zaxira matni"></textarea><button data-a="load">Tiklash</button><p id="msg" role="status"></p>`,
   { back: home,
-    copy: () => navigator.clipboard.writeText(JSON.stringify(st)).then(() => msg.textContent = 'Nusxalandi.', () => { t.value = JSON.stringify(st); msg.textContent = "Avtomatik nusxalanmadi. Yuqoridagi matnni qo'lda nusxalang."; }),
+    copy: () => navigator.clipboard.writeText(zaxira()).then(() => msg.textContent = 'Nusxalandi.', () => { t.value = zaxira(); msg.textContent = "Avtomatik nusxalanmadi. Yuqoridagi matnni qo'lda nusxalang."; }),
     load: () => {
       let d; try { d = JSON.parse(t.value); } catch {}
       const obj = o => o && typeof o === 'object' && !Array.isArray(o);
       if (!obj(d) || !obj(d.s) || !obj(d.m) || !Array.isArray(d.u) || !d.u.every(x => obj(x) && x.w && x.uz) || !Object.values(d.s).every(c => obj(c) && [c.d, c.i, c.a].every(Number.isFinite))) return msg.textContent = "Bu zaxira matni emas yoki to'liq nusxalanmagan.";
       if (!confirm('Hozirgi natijalar zaxiradagisi bilan almashtirilsinmi?')) return;
-      st = { ...empty(), ...d }; tidy(); save(); msg.textContent = 'Tiklandi.';
+      const { gram, ...my } = d;
+      if (obj(gram) && obj(gram.s)) try { localStorage.setItem('yapon-gram', JSON.stringify(gram)); } catch {}
+      st = { ...empty(), ...my }; tidy(); save(); msg.textContent = 'Tiklandi.';
     } });
 }
 
 // Internetsiz ishlash: hamma fayl va katta lug'at oldindan saqlanadi, holati bosh ekranda ko'rinadi
 const offline = t => { offText = t; const p = document.getElementById('off'); if (p) p.textContent = t; };
 home();
+addEventListener('pageshow', e => { if (e.persisted) location.reload(); }); // Grammatika daftarda qo'yilgan belgilar o'qilsin
 if ('serviceWorker' in navigator) (async () => {
   try {
     navigator.serviceWorker.register('sw.js').catch(() => {});

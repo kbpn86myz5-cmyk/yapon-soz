@@ -1,6 +1,6 @@
-# python3 make_furi.py : misol gaplardagi har ieroglifning o'qilishi -> furi.js. Kerak: pip install sudachipy sudachidict_core
+# python3 make_furi.py : misol gaplardagi har ieroglifning o'qilishi -> furi.js va grammatika/furi.js. Kerak: pip install sudachipy sudachidict_core
 # Argument: make_tahlil.py dagi manbalar papkasi (kd.gz uchun). Xatolar furi-tuzat.txt da tuzatiladi. --tekshir: ko'p o'qilishli joylar ro'yxati
-import re,sys,os
+import re,sys,os,json
 H=os.path.dirname(os.path.abspath(__file__))+'/'
 exec(open(H+'make_tahlil.py').read().split("U=dict(")[0]) # K, W, hira, han, al
 from sudachipy import Dictionary,SplitMode
@@ -8,7 +8,7 @@ T=Dictionary().create(); kj=lambda c:han(c) or c in '々〆ヶ'
 FIX=[l.rstrip('\n').split('|') for l in open(H+'furi-tuzat.txt') if l.strip() and l[0]!='#']; used=set()
 # doim shu o'qilishda (lug'at rasmiy yoki eski shaklini beradi)
 ALWAYS={'私':'わたし','明日':'あした','四月':'しがつ','七月':'しちがつ','四つ':'よっつ','箱':'はこ','米':'こめ','日本':'にほん','日本人':'にほんじん'}
-QOIDA=[('四月','しがつ'),('七月','しちがつ'),('九月','くがつ'),('四時','よじ'),('九時','くじ'),('七時','しちじ'),('四年','よねん'),('一泊','いっぱく'),('一冊','いっさつ'),('一回','いっかい'),('一週間','いっしゅうかん'),('三百','さんびゃく'),('十歳','じゅっさい'),('(?<=[０１３４６８013468])分(?!の)','ぷん'),('(?<=[３3])匹','びき')] # son bilan birga o'qilish
+QOIDA=[('二十日','はつか'),('四月','しがつ'),('七月','しちがつ'),('九月','くがつ'),('四時','よじ'),('九時','くじ'),('七時','しちじ'),('四年','よねん'),('一泊','いっぱく'),('一冊','いっさつ'),('一回','いっかい'),('一週間','いっしゅうかん'),('三百','さんびゃく'),('十歳','じゅっさい'),('(?<=[０１３４６８013468])分(?!の)','ぷん'),('(?<=[３3])匹','びき')] # son bilan birga o'qilish
 def units(s,r): # so'zni ieroglif:o'qilish bo'laklariga ajratadi
     if not any(map(kj,s)): return []
     r=hira(r)
@@ -32,7 +32,7 @@ def furi(x):
         if s in ALWAYS: r=ALWAYS[s]
         if s[0]=='言' and r[:1]=='ゆ': r='い'+r[1:]
         if s=='種' and r=='しゅ' and nx in 'をがかのはに' and '起源' not in ex: r='たね'
-        if s=='何': r='なん' if nx in 'でてのだ' and nx or kj(nx) and nx!='一' else 'なに'
+        if s=='何': r='なん' if nx in 'でてのだと' and nx or kj(nx) and nx!='一' else 'なに'
         if s[:1]=='通' and r=='とおり' and pv and kj(pv): r='どおり'
         d=re.match('[０-９0-9]+',s)
         if d and s[d.end():] in ('万','千','億','万円','千円','億円'): # raqamlar o'qilishsiz qoladi
@@ -55,7 +55,10 @@ def furi(x):
     assert all(re.fullmatch('[ぁ-ゖー]+',r) for *_,r in U),(ex,U)
     return ex,U
 R=[(x,*furi(x)) for x in W]
+# grammatika: kalit "qolip id.gap raqami", belgilangan qism qolip bo'lgani uchun o'qilishi gapdan olinadi
+G=[(f"{q['w']}.{i}",*furi(['','','','',e[1]])) for q in json.loads('['+open(H+'grammatika/qoliplar.js').read().split('const QOLIP = [')[1].rsplit('];',1)[0]+']') for i,e in enumerate(q['ex'])]
 print('ishlatilmagan tuzatish:',[k for k,_ in FIX if k not in used])
+open(H+'grammatika/furi.js','w').write("// make_furi.py yasaydi: qolip id.gap raqami|ierogliflar o'qilishi\nconst FURI_RAW = `\n"+'\n'.join(k+'|'+' '.join(f'{c}:{r}' for _,c,r in U) for k,ex,U in G)+'\n`;\n')
 open(H+'furi.js','w').write("// make_furi.py yasaydi: so'z|misol gapdagi ierogliflar o'qilishi, tartib bilan. O'qilish: Sudachi, xatolari furi-tuzat.txt da tuzatilgan\nconst FURI_RAW = `\n"+'\n'.join(x[0]+'|'+' '.join(f'{c}:{r}' for _,c,r in U) for x,ex,U in R)+'\n`;\n')
 for x,ex,U in R: # belgilangan so'z kartochkadagi o'qilishi bilan bir xil bo'lsin
     b,e=x[4].index('['),x[4].index(']')-1; h=[u for u in U if b<=u[0]<e]; c=units(x[0],x[1]) if any(map(kj,x[0])) else []

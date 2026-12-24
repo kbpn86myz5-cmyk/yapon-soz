@@ -70,8 +70,8 @@ const cats = {}; WORDS.forEach(x => cats[x.cat] = (cats[x.cat] || 0) + 1); conso
 {
   const el = () => ({ classList: { add() {} }, style: {}, value: '', set innerHTML(v) { this.h = v; }, get innerHTML() { return this.h; } }), app = el();
   const code = ['words.js', 'srs.js', 'tahlil.js', 'izoh.js', 'kitob.js', 'furi.js', 'furigana.js'].map(f => fs.readFileSync(f)).join('\n') + fs.readFileSync('index.html', 'utf8').match(/<script>\n([\s\S]*)<\/script>/)[1];
-  const A = new Function('document', 'localStorage', 'navigator', 'scrollTo', 'scrollY', 'speechSynthesis', code + ';return{FURI,bolaklar,kalitlar,kalit,gap,bahola,biladi,daraja,oz,izoh,bil,getSt:()=>st,GOI,KANJI_N2,QISQA,KANJI,WORDS,goiWords,kanjiWords,books,goi,kai,kanji,home,use,cards}')(
-    { getElementById: i => i === 'app' ? app : el() }, { getItem: () => null, setItem() {} }, {}, () => {}, 0, { getVoices: () => [], cancel() {} });
+  const A = new Function('document', 'localStorage', 'navigator', 'scrollTo', 'scrollY', 'speechSynthesis', 'addEventListener', code + ';return{FURI,bolaklar,kalitlar,kalit,gap,bahola,biladi,daraja,oz,izoh,bil,getSt:()=>st,GOI,KANJI_N2,QISQA,KANJI,WORDS,goiWords,kanjiWords,books,goi,kai,kanji,home,use,cards}')(
+    { getElementById: i => i === 'app' ? app : el() }, { getItem: () => null, setItem() {} }, {}, () => {}, 0, { getVoices: () => [], cancel() {} }, () => {});
   const ok = (n, f) => { f(); assert(!/undefined|NaN|null/.test(app.h), n); }, none = () => {};
   const k = A.KANJI_N2.flatMap(x => [...x[2]]); assert.equal(k.length, 1046); assert.equal(new Set(k).size, 1046);
   for (const c of k) { assert(A.KANJI.get(c)?.uz && A.KANJI.get(c).st, c); assert(A.kanjiWords(c).length || [...A.QISQA.keys()].some(w => w.includes(c)), c + ": so'z yo'q"); ok(c, () => A.kanji(c, none)); }
@@ -91,8 +91,9 @@ const cats = {}; WORDS.forEach(x => cats[x.cat] = (cats[x.cat] || 0) + 1); conso
     const step = g => { if (st.s[x.w]) st.s[x.w].d = t; A.bahola(x, g); };
     assert(A.kalitlar(x).includes(key) && !A.biladi(key));
     for (const want of [1, 1, 2, 3]) { step('good'); assert.equal(A.daraja(st.s[x.w]), want); }
-    assert(A.biladi(key) && /class="hid">活/.test(A.gap(x)) && !A.biladi(A.kalit('火', 'か')));
-    step('again'); assert(!A.biladi(key) && !/class="hid">活/.test(A.gap(x)));
+    assert(A.biladi(key) && !/<ruby(?![^>]*hid)[^>]*>活/.test(A.gap(x)) && !A.biladi(A.kalit('火', 'か')));
+    step('again'); assert(!A.biladi(key));
+    { const y = A.WORDS.find(o => o.w !== '活動' && /活動/.test(o.ex) && !/\[[^\]]*活動/.test(o.ex)); assert(/<ruby(?![^>]*hid)[^>]*>活/.test(A.gap(y))); assert(/data-oz="1" class="hid">活/.test(A.gap(x)) && /<ruby(?![^>]*hid)[^>]*>火/.test(A.gap(x))); } // o'rganilayotgan so'z ustida yozilmaydi, boshqalarida bor
     for (let i = 0; i < 4; i++) step('good'); assert(A.biladi(key));
     st.k['火'] = 1; assert(A.biladi(A.kalit('火', 'か')) && A.biladi(A.kalit('火', 'ひ'))); assert.equal(A.kalit('山', 'ざん'), A.kalit('山', 'さん'));
     st.fu = 2; assert(!/<ruby/.test(A.gap(x))); st.fu = 1; assert(!/hid/.test(A.gap(x))); st.fu = 0;

@@ -5,6 +5,18 @@ if (!PER_DAY.includes(st.n)) st.n = 5;
 if (![0, 1, 2, 3, 4, 5].includes(st.lv)) st.lv = 0;
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { alert("Natija saqlanmadi: brauzer xotirasi yopiq yoki to'lgan."); } };
 const esc = t => String(t ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt()};`);
+// Furigana: So'z daftar bilan bitta standart. Bilingan o'qilishlar va qo'lda qo'yilgan belgilar o'sha yerdan o'qiladi
+const soz = () => { try { const d = JSON.parse(localStorage.getItem('yapon-soz')); return d && typeof d === 'object' ? d : {}; } catch { return {}; } };
+let bilim; // { fu, k, auto }
+const yukla = () => { const d = soz(); let a = []; try { a = JSON.parse(localStorage.getItem('yapon-soz-bilim')) || []; } catch {} return bilim = { fu: d.fu || 0, k: d.k || {}, auto: new Set(a) }; };
+const biladi = key => bilinadi(key, (bilim || yukla()).k, bilim.auto);
+const gap = (x, i, blank) => gapFuri(x.ex[i][1], FURI.get(x.w + '.' + i), { fu: (bilim || yukla()).fu, bor: biladi, blank }) ?? mark(x.ex[i][1], blank);
+const furi = (key, el) => furiPanel(key, el, biladi(key));
+function bil(v) {
+  const d = soz(); d.k = d.k && typeof d.k === 'object' ? d.k : {}; belgila(d.k, v);
+  try { localStorage.setItem('yapon-soz', JSON.stringify(d)); } catch { alert("Belgi saqlanmadi: brauzer xotirasi yopiq yoki to'lgan."); }
+  yukla(); furiYangila(app, bilim.fu, biladi);
+}
 const LV = n => 'N' + n, level = () => QOLIP.filter(x => !st.lv || x.lv === st.lv), byId = id => QOLIP.find(x => x.w === id);
 // iPhone'dagi Eloquence ovozlari robotga o'xshaydi: ular oxirida. So'z daftarda tanlangan ovoz bu yerda ham ishlaydi
 const ROBOT = /eloquence|^(Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
@@ -14,7 +26,8 @@ const say = t => { speechSynthesis.cancel(); const u = new SpeechSynthesisUttera
 
 function show(html, acts) {
   app.innerHTML = html; scrollTo(0, 0);
-  app.onclick = e => { const b = e.target.closest('[data-a]'); if (b) acts[b.dataset.a](b.dataset.v, b); };
+  app.onclick = e => { const b = e.target.closest('[data-a]'); if (b) (acts[b.dataset.a] || { furi, bil }[b.dataset.a])(b.dataset.v, b); };
+  app.onkeydown = e => { if (e.key === 'Enter' && e.target.matches('ruby')) furi(e.target.dataset.v, e.target); };
 }
 const back = t => `<div class="top"><button class="link" data-a="back">‹ Orqaga</button><span class="dim">${t}</span></div>`;
 const mark = (t, blank) => esc(t).replace(/\[(.+?)\]/, blank ? '<b>＿＿＿</b>' : '<b>$1</b>');
@@ -80,7 +93,7 @@ function related(x) {
   const runs = new Set((x.farq.match(/[ぁ-ヿ一-龯〜]+/g) || []).flatMap(r => [r, r.replace(/〜/g, '')]));
   return QOLIP.filter(o => o !== x && cores(o).some(c => c.length > 1 && runs.has(c))).slice(0, 6);
 }
-const exs = x => x.ex.map(([id, j, uz, ru], i) => `<div class="b"><div class="top"><div lang="ja" class="ja">${mark(j)}</div><button class="link" data-a="say" data-v="${i}" aria-label="Gapni eshitish">Eshitish</button></div><div>${esc(uz)}</div><div class="dim" lang="ru">${esc(ru)}</div></div>`).join('');
+const exs = x => x.ex.map(([id, j, uz, ru], i) => `<div class="b"><div class="top"><div lang="ja" class="ja">${gap(x, i)}</div><button class="link" data-a="say" data-v="${i}" aria-label="Gapni eshitish">Eshitish</button></div><div>${esc(uz)}</div><div class="dim" lang="ru">${esc(ru)}</div></div>`).join('');
 function page(id, exit) {
   const x = byId(id), rel = related(x);
   show(back(`${LV(x.lv)} · ${BOLIM[x.cat]}`) + `<div><h1 lang="ja">${mix(x.q)}</h1><p class="tr">${mix(x.uz)}</p><p class="dim" lang="ru">${esc(x.ru)}</p></div>
@@ -98,8 +111,8 @@ function learn(only, exit = home) { // only: kitob darsi qoliplari, kunlik chega
   let left = only ? [...only] : l;
   const next = () => {
     if (!left.length) return show(back('') + `<div class="card"><div class="tr">Qoliplar tugadi</div></div><button class="main" data-a="quiz">Test ishlash</button>`, { back: exit, quiz: () => quiz(only, exit) });
-    const x = left[0], [, j] = x.ex[0];
-    show(back(`${left.length} ta qoldi`) + `<div class="card"><div lang="ja" class="big">${mix(x.q)}</div><div lang="ja" class="ja">${mark(j)}</div></div><button class="main" data-a="flip">Javobni ko'rish</button>`,
+    const x = left[0];
+    show(back(`${left.length} ta qoldi`) + `<div class="card"><div lang="ja" class="big">${mix(x.q)}</div><div lang="ja" class="ja">${gap(x, 0)}</div></div><button class="main" data-a="flip">Javobni ko'rish</button>`,
       { back: exit, flip: () => {
         show(back(`${LV(x.lv)} · ${BOLIM[x.cat]}`) + `<div><h1 lang="ja">${mix(x.q)}</h1><p class="tr">${mix(x.uz)}</p><p class="dim" lang="ru">${esc(x.ru)}</p></div><div class="list">${exs(x)}<div class="b"><span class="dim">Qo'shilishi</span><br>${mix(x.ul)}</div><div class="b"><span class="dim">Nega shunday?</span><br>${mix(x.nega)}.</div><div class="b"><span class="dim">Farqi</span><br>${mix(x.farq)}.</div></div>
         <div class="row"><button data-a="g" data-v="again">Bilmadim</button><button data-a="g" data-v="hard">Qiyin</button><button class="main" data-a="g" data-v="good">Bildim</button></div>`,
@@ -116,8 +129,8 @@ function question(x, kind, pool = QOLIP) {
   const wrong = [];
   for (const o of [...shuffle(pool), ...shuffle(QOLIP)]) if (wrong.length < 3 && !PLAIN.includes(o.w) && !near(x, o) && !wrong.some(w => w === o || near(w, o))) wrong.push(o);
   const opt = shuffle([x, ...wrong]), e = x.ex[Math.floor(Math.random() * x.ex.length)];
-  if (kind === 'gap') return { x, opt, e, head: 'Bo\'sh joyga qaysi qolip mos?', body: `<div lang="ja" class="ja">${mark(e[1], true)}</div><div>${esc(e[2])}</div><div class="dim" lang="ru">${esc(e[3])}</div>`, label: o => `<span lang="ja">${mix(o.q)}</span>` };
-  return { x, opt, e, head: "Belgilangan qolipning ma'nosi qaysi?", body: `<div lang="ja" class="big">${mix(x.q)}</div><div lang="ja" class="ja">${mark(e[1])}</div>`, label: o => mix(o.uz) };
+  if (kind === 'gap') return { x, opt, e, head: 'Bo\'sh joyga qaysi qolip mos?', body: `<div lang="ja" class="ja">${gap(x, x.ex.indexOf(e), true)}</div><div>${esc(e[2])}</div><div class="dim" lang="ru">${esc(e[3])}</div>`, label: o => `<span lang="ja">${mix(o.q)}</span>` };
+  return { x, opt, e, head: "Belgilangan qolipning ma'nosi qaysi?", body: `<div lang="ja" class="big">${mix(x.q)}</div><div lang="ja" class="ja">${gap(x, x.ex.indexOf(e))}</div>`, label: o => mix(o.uz) };
 }
 function quiz(only, exit = home) {
   const started = level().filter(x => st.s[x.w]), pool = only || (started.length >= 10 ? started : level());
@@ -126,7 +139,7 @@ function quiz(only, exit = home) {
   const next = () => {
     if (n === qs.length) return show(back('') + `<div class="card"><div class="big">${right} / ${qs.length}</div></div><button class="main" data-a="again">Yana 10 ta</button>`, { back: exit, again: () => quiz(only, exit) });
     const { x, opt, e, head, body, label } = qs[n];
-    show(back(`${n + 1} / ${qs.length}`) + `<p class="dim">${head}</p><div class="card">${body}</div>${opt.map((o, i) => `<button data-a="pick" data-v="${i}">${label(o)}</button>`).join('')}<div id="after" hidden><div class="list"><div class="b"><div lang="ja" class="ja">${mark(e[1])}</div><div>${esc(e[2])}</div><p>${mix(x.nega)}.</p></div></div><div class="row" style="margin-top:16px"><button data-a="more">Batafsil</button><button class="main" data-a="next">Keyingisi</button></div></div>`,
+    show(back(`${n + 1} / ${qs.length}`) + `<p class="dim">${head}</p><div class="card">${body}</div>${opt.map((o, i) => `<button data-a="pick" data-v="${i}">${label(o)}</button>`).join('')}<div id="after" hidden><div class="list"><div class="b"><div lang="ja" class="ja">${gap(x, x.ex.indexOf(e))}</div><div>${esc(e[2])}</div><p>${mix(x.nega)}.</p></div></div><div class="row" style="margin-top:16px"><button data-a="more">Batafsil</button><button class="main" data-a="next">Keyingisi</button></div></div>`,
     { back: exit, next: () => { n++; next(); }, more: () => page(x.w, () => { n++; next(); }),
       pick: (v, b) => { if (!document.getElementById('after').hidden) return; const ok = opt[v] === x; right += ok; app.querySelectorAll('[data-a=pick]')[opt.indexOf(x)].classList.add('ok'); if (!ok) b.classList.add('no'); const a = document.getElementById('after'); a.hidden = false; a.scrollIntoView({ block: 'end' }); } });
   };
@@ -159,4 +172,5 @@ function about() {
   <div class="b"><b>Darajalar</b><br>JLPT 2010-yildan beri rasmiy grammatika ro'yxatini chiqarmaydi, shuning uchun N5–N1 belgilari taxminiy.</div></div>`, { back: home });
 }
 home();
+addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

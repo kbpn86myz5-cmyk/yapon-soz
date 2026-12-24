@@ -30,3 +30,34 @@ function bolaklar(ex, units) {
   }
   text(ex.slice(p)); return out;
 }
+// Gapning HTML ko'rinishi. fu: 0 bilmaganlari, 1 hammasi, 2 yopiq; bor(kalit): bilinadimi; oz: belgilangan so'z ustida furigana kerak emas
+function gapFuri(ex, units, { fu, bor, blank, oz }) {
+  const l = fu !== 2 && units && bolaklar(ex, units);
+  if (!l) return null;
+  let h = '', b = false;
+  for (const [t, r, key, inB] of l) {
+    if (inB !== b) { h += inB ? '<b>' + (blank ? '＿＿＿' : '') : '</b>'; b = inB; }
+    if (b && blank) continue;
+    h += r ? `<ruby data-a="furi" data-v="${esc(key)}" role="button" tabindex="0"${oz && b ? ' data-oz="1"' : ''}${fu === 0 && (oz && b || bor(key)) ? ' class="hid"' : ''}>${esc(t)}<rt>${esc(r)}</rt></ruby>` : esc(t);
+  }
+  return h + (b ? '</b>' : '');
+}
+// Ieroglif bosilganda gap ostida o'qilishi va belgilash tugmalari
+function furiPanel(key, el, on, uz) {
+  const ja = el.closest('.ja') || el.parentElement, box = ja.parentElement.classList.contains('top') ? ja.parentElement : ja, old = box.nextElementSibling, c = key.split(':')[0], r = el.querySelector('rt').textContent, one = [...c].length === 1;
+  if (old?.classList.contains('panel')) { old.remove(); if (old.dataset.k === key) return; }
+  const p = document.createElement('div'); p.className = 'panel'; p.dataset.k = key;
+  p.innerHTML = `<div><span lang="ja" class="tr">${esc(c)}</span> <span lang="ja">${esc(r)}</span>${one && uz ? `, ${esc(uz)}` : ''}</div>
+  <button data-a="bil" data-v="${on ? 0 : 1}|${esc(key)}">${on ? 'Furiganasini qaytarish' : "Bu o'qilishini bilaman"}</button>${one && !on ? `<button data-a="bil" data-v="1|${esc(c)}">${esc(c)}: hamma o'qilishini bilaman</button>` : ''}`;
+  box.after(p);
+}
+// v: "1|活:かつ", "1|活" yoki "0|活:かつ"
+function belgila(k, v) {
+  const key = v.slice(2), c = key.split(':')[0];
+  if (key === c) for (const o in k) if (o.split(':')[0] === c) delete k[o];
+  k[key] = +v[0];
+}
+function furiYangila(app, fu, bor) {
+  app.querySelectorAll('ruby[data-v]').forEach(e => e.classList.toggle('hid', fu === 0 && (!!e.dataset.oz || bor(e.dataset.v))));
+  app.querySelectorAll('.panel').forEach(e => e.remove());
+}
