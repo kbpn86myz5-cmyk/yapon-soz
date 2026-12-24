@@ -1,4 +1,4 @@
-# python3 make_qolip.py <papka> : qolip1-4.txt -> qoliplar.js. Papkada Tatoeba eksporti: j.bz2 (jpn_sentences), r.bz2 (rus_sentences), l.bz2 (jpn-rus_links)
+# python3 make_qolip.py <papka> : qolip1-5.txt -> qoliplar.js. Papkada Tatoeba eksporti: j.bz2 (jpn_sentences), r.bz2 (rus_sentences), l.bz2 (jpn-rus_links)
 import bz2,json,os,sys
 D=sys.argv[1]; H=os.path.dirname(os.path.abspath(__file__))+'/'
 rd=lambda f:{p[0]:p[2] for p in (l.rstrip('\n').split('\t') for l in bz2.open(f'{D}/{f}','rt'))}
@@ -7,7 +7,7 @@ for l in bz2.open(D+'/l.bz2','rt'):
     a,b=l.split()[:2]
     if b in R: L.setdefault(a,R[b])
 S={}; Q=[]; err=[]
-for f in ('qolip1.txt','qolip2.txt','qolip3.txt','qolip4.txt'):
+for f in ('qolip1.txt','qolip2.txt','qolip3.txt','qolip4.txt','qolip5.txt'):
     for l in open(H+f):
         l=l.rstrip('\n')
         if not l: continue

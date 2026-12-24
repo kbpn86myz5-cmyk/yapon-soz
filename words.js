@@ -164,6 +164,29 @@ const RAW = `
 手続き|てつづき|rasmiylashtirish|оформление, процедура|搭乗[手続き]をするのはどこですか。|Reysga qayerda ro'yxatdan o'tiladi?|Где проходит регистрация на рейс?|2
 促進|そくしん|jadallashtirish, ilgari surish|содействие, продвижение|彼は平和を[促進]するために尽力した。|U tinchlikni mustahkamlash uchun ko'p mehnat qildi.|Он приложил много сил для укрепления мира.|1
 要請|ようせい|talab, iltimos (rasmiy)|запрос, просьба|彼は一日休みたいという彼女の[要請]を拒否した。|U ayolning bir kun dam olish iltimosini rad etdi.|Он отклонил её просьбу об одном выходном.|1
+一流企業|いちりゅうきぎょう|yetakchi kompaniya (一流〜: yetakchi)|первоклассная компания|兄は[一流企業]に就職した。|Akam yetakchi kompaniyaga ishga kirdi.|Брат устроился в первоклассную компанию.|2
+思いつく|おもいつく|xayoliga kelmoq|прийти в голову|いい方法を[思いついた]。|Yaxshi yo'l xayolimga keldi.|Мне пришёл в голову хороший способ.|2
+管理職|かんりしょく|rahbar lavozimi (〜職: lavozim)|руководящая должность|父は[管理職]になった。|Otam rahbar lavozimiga ko'tarildi.|Отец стал руководителем.|2
+経営方針|けいえいほうしん|boshqaruv yo'nalishi (〜方針: yo'nalish)|политика управления|社長が[経営方針]を発表した。|Direktor boshqaruv yo'nalishini e'lon qildi.|Директор объявил политику компании.|2
+芸能界|げいのうかい|shou-biznes (〜界: olam)|мир шоу-бизнеса|彼女は[芸能界]に入った。|U shou-biznesga kirdi.|Она пришла в шоу-бизнес.|2
+月給|げっきゅう|oylik maosh|месячная зарплата|[月給]は二十五日に出る。|Oylik yigirma beshinchi kuni beriladi.|Зарплату платят двадцать пятого.|2
+研修|けんしゅう|malaka oshirish, o'quv|стажировка, обучение|新人は一か月の[研修]を受ける。|Yangilar bir oylik o'quvdan o'tadi.|Новички проходят месячное обучение.|2
+資本金|しほんきん|ustav sarmoyasi|уставный капитал|会社の[資本金]は一億円だ。|Kompaniya sarmoyasi yuz million iyena.|Уставный капитал компании сто миллионов иен.|2
+就職活動|しゅうしょくかつどう|ish qidirish (〜活動: faoliyat)|поиск работы|四年生は[就職活動]で忙しい。|To'rtinchi kurslar ish qidirish bilan band.|Четверокурсники заняты поиском работы.|2
+就任|しゅうにん|lavozimga kirishish|вступление в должность|新しい社長が[就任]した。|Yangi direktor lavozimga kirishdi.|Новый директор вступил в должность.|2
+重役|じゅうやく|yuqori rahbar|топ-менеджер|会社の[重役]が集まった。|Kompaniya rahbarlari yig'ildi.|Собрались руководители компании.|2
+対立|たいりつ|qarama-qarshilik|противостояние|二つの意見が[対立]している。|Ikki fikr bir-biriga zid.|Два мнения противостоят друг другу.|2
+つぶれる|つぶれる|ezilmoq; bankrot bo'lmoq|раздавиться; разориться|近所の店が[つぶれた]。|Yaqindagi do'kon yopilib ketdi.|Соседний магазин разорился.|2
+入社|にゅうしゃ|ishga kirish|поступление на работу|今年の四月に[入社]した。|Shu yil aprelda ishga kirdim.|Я поступил в компанию в апреле.|2
+張り切る|はりきる|g'ayratga to'lmoq|быть полным энтузиазма|新人が[張り切って]働いている。|Yangi xodim g'ayrat bilan ishlayapti.|Новичок работает с энтузиазмом.|2
+ボーナス|ボーナス|mukofot puli (ishda)|премия|[ボーナス]で車を買った。|Mukofot puliga mashina oldim.|На премию я купил машину.|2
+利害|りがい|manfaat (foyda-zarar)|интересы, выгода и убыток|二つの国の[利害]が対立する。|Ikki davlat manfaati to'qnashdi.|Интересы двух стран сталкиваются.|2
+労働組合|ろうどうくみあい|kasaba uyushmasi|профсоюз|[労働組合]が賃上げを求めた。|Kasaba uyushmasi maosh oshirishni talab qildi.|Профсоюз потребовал повысить зарплату.|2
+労働条件|ろうどうじょうけん|mehnat sharoiti|условия труда|[労働条件]を確認して契約する。|Mehnat shartlarini tekshirib shartnoma tuzaman.|Подписываю договор, проверив условия труда.|2
+指示|しじ|ko'rsatma|указание|上司の[指示]に従う。|Boshliq ko'rsatmasiga amal qilaman.|Следую указаниям начальника.|2
+能率|のうりつ|ish unumi|производительность|音楽を聞くと[能率]が上がる。|Musiqa eshitsam, ish unumi oshadi.|С музыкой работа идёт продуктивнее.|2
+もうかる|もうかる|foyda keltirmoq|приносить прибыль|この商売は[もうかる]。|Bu savdo foyda keltiradi.|Это дело приносит прибыль.|2
+もうける|もうける|foyda ko'rmoq, pul ishlamoq|зарабатывать|株で百万円[もうけた]。|Aksiyadan million iyena foyda ko'rdim.|Я заработал на акциях миллион иен.|2
 # Pul va iqtisod
 契約|けいやく|shartnoma|договор, контракт|アパートの[契約]は二年間です。|Kvartira shartnomasi ikki yillik.|Договор на квартиру — на два года.|3
 予算|よさん|byudjet|бюджет, смета|[予算]が足りないので、計画を変えた。|Byudjet yetmagani uchun rejani o'zgartirdik.|Из-за нехватки бюджета мы изменили план.|3
@@ -285,6 +308,42 @@ const RAW = `
 営業|えいぎょう|savdo ishi, faoliyat|торговля, коммерческая деятельность|[営業]の者と話をしてみました。|Savdo bo'limidagi odam bilan gaplashib ko'rdim.|Я поговорил с сотрудником отдела продаж.|3
 宝|たから|xazina|сокровище|私は大英博物館の[宝]を見た。|Britaniya muzeyi xazinalarini ko'rdim.|Я видел сокровища Британского музея.|3
 金庫|きんこ|seyf|сейф|貴重品は[金庫]にしまっておきなさい。|Qimmatbaho narsani seyfga qo'ying.|Храните ценные вещи в сейфе.|3
+エネルギー資源|エネルギーしげん|energiya manbalari (〜資源: resurs)|энергетические ресурсы|日本は[エネルギー資源]が少ない。|Yaponiyada energiya manbalari kam.|В Японии мало энергетических ресурсов.|2
+納める|おさめる|to'lamoq, topshirmoq|уплатить, сдать|税金を[納める]。|Soliq to'layman.|Плачу налоги.|2
+株式|かぶしき|aksiya|акции|[株式]に投資する。|Aksiyaga sarmoya kiritaman.|Инвестирую в акции.|2
+黒字|くろじ|foyda (daromad ortiqligi)|прибыль, профицит|今年は[黒字]になった。|Bu yil foyda bilan chiqdik.|В этом году мы вышли в плюс.|2
+経済危機|けいざいきき|iqtisodiy inqiroz (〜危機: inqiroz)|экономический кризис|[経済危機]で失業者が増えた。|Iqtisodiy inqirozdan ishsizlar ko'paydi.|Из-за кризиса выросло число безработных.|2
+決して|けっして|hech qachon, aslo|никогда, ни за что|約束は[決して]忘れない。|Va'dani aslo unutmayman.|Я ни за что не забуду обещание.|3
+削減|さくげん|qisqartirish|сокращение|経費を[削減]する。|Xarajatni qisqartiramiz.|Сокращаем расходы.|2
+仕事ぶり|しごとぶり|ishlash tarzi|манера работать|彼の[仕事ぶり]は立派だ。|Uning ishlashi tahsinga loyiq.|Он отлично работает.|2
+支払い|しはらい|to'lov|оплата|[支払い]はカードでお願いします。|To'lovni karta orqali qilaman.|Оплачу картой.|2
+出荷|しゅっか|jo'natish (mahsulot)|отгрузка|商品を工場から[出荷]する。|Mahsulot zavoddan jo'natiladi.|Товар отгружают с завода.|2
+製作|せいさく|yasash, ishlab chiqarish|изготовление|機械の部品を[製作]する。|Mashina qismini yasaymiz.|Изготавливаем детали машин.|2
+田|た|sholipoya|рисовое поле|[田]に水を入れる。|Sholipoyaga suv qo'yaman.|Пускаю воду на рисовое поле.|2
+耕す|たがやす|yer haydamoq|пахать|畑を[耕して]種をまく。|Yer haydab, urug' sepaman.|Вспахиваю поле и сею семена.|2
+貯蓄|ちょちく|jamg'arma|сбережения|将来のために[貯蓄]する。|Kelajak uchun jamg'araman.|Делаю сбережения на будущее.|2
+定期預金|ていきよきん|muddatli omonat (〜預金: omonat)|срочный вклад|[定期預金]は利息が高い。|Muddatli omonatning foizi yuqori.|По срочному вкладу выше проценты.|2
+転じる|てんじる|aylanmoq, o'tmoq|перейти, превратиться|景気が上向きに[転じた]。|Iqtisod yuksalishga o'tdi.|Экономика перешла к росту.|2
+天然資源|てんねんしげん|tabiiy boyliklar|природные ресурсы|その国は[天然資源]が豊かだ。|U mamlakat tabiiy boyliklarga boy.|Та страна богата природными ресурсами.|2
+電力|でんりょく|elektr quvvati|электроэнергия|夏は[電力]が不足する。|Yozda elektr yetishmaydi.|Летом не хватает электроэнергии.|2
+得意先|とくいさき|doimiy mijoz (〜先: tomon)|постоянный клиент|[得意先]を回る。|Doimiy mijozlarni aylanib chiqaman.|Объезжаю постоянных клиентов.|2
+取引先|とりひきさき|savdo hamkori|деловой партнёр|[取引先]と会食をした。|Hamkor kompaniya bilan ovqatlandik.|Мы обедали с деловыми партнёрами.|2
+なんと|なんと|buni qarang-ki, naqadar|как же! представьте|優勝したのは[なんと]十歳の子だ。|G'olib kim deng, o'n yoshli bola!|Победил, представьте, десятилетний ребёнок!|2
+値上がり|ねあがり|narx oshishi|подорожание|野菜が[値上がり]した。|Sabzavot qimmatladi.|Овощи подорожали.|2
+値上げ|ねあげ|narxni oshirish|повышение цены|来月、電車賃を[値上げ]する。|Kelasi oy yo'l haqi oshiriladi.|В следующем месяце повысят плату за проезд.|2
+値下がり|ねさがり|narx tushishi|удешевление|パソコンが[値下がり]した。|Kompyuterlar arzonladi.|Компьютеры подешевели.|2
+農作業|のうさぎょう|dala ishi|полевые работы|家族で[農作業]をする。|Oilaviy dala ishini qilamiz.|Всей семьёй работаем в поле.|2
+不景気|ふけいき|iqtisodiy turg'unlik|спад, застой|[不景気]で仕事が減った。|Turg'unlikdan ish kamaydi.|Из-за спада стало меньше работы.|2
+負担|ふたん|yuk, zimma|нагрузка, бремя|家族に[負担]をかけたくない。|Oilamga yuk bo'lgim kelmaydi.|Не хочу быть обузой семье.|2
+返済|へんさい|qarzni qaytarish|возврат долга|ローンの[返済]が終わった。|Qarzni to'lab bo'ldim.|Я выплатил кредит.|2
+預金|よきん|bankdagi pul, omonat|банковский вклад|銀行に[預金]する。|Bankka pul qo'yaman.|Кладу деньги в банк.|2
+利子|りし|foiz (qarz uchun)|процент (по кредиту)|[利子]をつけて返す。|Foizi bilan qaytaraman.|Возвращаю с процентами.|2
+利息|りそく|foiz (omonat uchun)|процент (по вкладу)|預金に[利息]がつく。|Omonatga foiz qo'shiladi.|На вклад начисляют проценты.|2
+ローン|ローン|kredit, bo'lib to'lash|кредит|[ローン]で家を買った。|Kreditga uy oldim.|Я купил дом в кредит.|2
+コスト|コスト|xarajat, tannarx|затраты, себестоимость|[コスト]を下げる方法を考える。|Xarajatni kamaytirish yo'lini o'ylaymiz.|Думаем, как снизить затраты.|2
+強いる|しいる|majburlamoq|принуждать|部下に残業を[強いる]な。|Xodimni ortiqcha ishlashga majburlama.|Не принуждай подчинённых к сверхурочной работе.|2
+資産|しさん|mol-mulk, aktiv|имущество, активы|彼は多くの[資産]を持っている。|Uning mol-mulki ko'p.|У него большое состояние.|2
+納税|のうぜい|soliq to'lash|уплата налогов|[納税]は国民の義務だ。|Soliq to'lash fuqaro burchi.|Уплата налогов — долг гражданина.|2
 # Qurilish va chizma
 図面|ずめん|chizma|чертёж|[図面]の通りに壁を作ってください。|Devorni chizmaga muvofiq quring.|Возведите стену по чертежу.|0
 設計|せっけい|loyihalash|проектирование|この家は有名な建築家が[設計]した。|Bu uyni mashhur me'mor loyihalagan.|Этот дом спроектировал известный архитектор.|3
@@ -377,6 +436,40 @@ const RAW = `
 機能|きのう|funksiya|функция|ブレーキの[機能]は車を止めることだ。|Tormozning vazifasi mashinani to'xtatish.|Функция тормозов — останавливать машину.|3
 欠陥|けっかん|nuqson|дефект|この制度は[欠陥]だらけだ。|Bu tizim nuqsonga to'la.|Эта система полна изъянов.|3
 装置|そうち|qurilma|устройство|これは電気を作る[装置]だ。|Bu elektr ishlab chiqaradigan qurilma.|Это устройство для выработки электричества.|3
+遺伝|いでん|irsiyat|наследственность|目の色は[遺伝]で決まる。|Ko'z rangi irsiyatga bog'liq.|Цвет глаз определяется наследственностью.|2
+遺伝子|いでんし|gen|ген|[遺伝子]の研究が進んでいる。|Genlar tadqiqoti rivojlanyapti.|Исследования генов продвигаются.|2
+遺伝子組み換え|いでんしくみかえ|gen o'zgartirish (GMO)|генная модификация|[遺伝子組み換え]の大豆は使っていません。|Geni o'zgartirilgan soya ishlatilmagan.|Генно-модифицированная соя не используется.|2
+受け継ぐ|うけつぐ|meros qilib olmoq, davom ettirmoq|унаследовать, перенять|父の店を[受け継いだ]。|Otamning do'konini davom ettirdim.|Я унаследовал магазин отца.|2
+科学|かがく|fan, ilm|наука|[科学]の力で問題を解決する。|Muammoni fan kuchi bilan hal qilamiz.|Решаем проблемы силой науки.|3
+感染|かんせん|yuqish (kasallik)|заражение|ウイルスに[感染]した。|Virus yuqtirdim.|Я заразился вирусом.|2
+技術的|ぎじゅつてき|texnik (〜的: ...ga oid)|технический|[技術的]な問題で止まった。|Texnik muammo sababli to'xtadi.|Остановилось из-за технической проблемы.|2
+業績|ぎょうせき|erishilgan natija, yutuq|достижения, результаты|会社の[業績]が伸びた。|Kompaniya natijalari yaxshilandi.|Показатели компании выросли.|2
+菌|きん|bakteriya, mikrob|бактерия|手には多くの[菌]がついている。|Qo'lda ko'p mikrob bo'ladi.|На руках много бактерий.|2
+組み込む|くみこむ|tarkibiga kiritmoq|включить в состав, встроить|予定に観光を[組み込んだ]。|Rejaga sayohatni kiritdim.|Я включил в план экскурсию.|2
+携帯電話|けいたいでんわ|mobil telefon|мобильный телефон|電車で[携帯電話]を忘れた。|Poyezdda telefonimni unutdim.|Я забыл мобильный телефон в поезде.|3
+効率|こうりつ|samaradorlik|эффективность|[効率]よく働きたい。|Samarali ishlashni xohlayman.|Хочу работать эффективно.|2
+受賞|じゅしょう|mukofot olish|получение премии|彼女は文学賞を[受賞]した。|U adabiyot mukofotini oldi.|Она получила литературную премию.|2
+消費者|しょうひしゃ|iste'molchi|потребитель|[消費者]の声を聞く。|Iste'molchi fikrini tinglaymiz.|Прислушиваемся к мнению потребителей.|2
+丈夫|じょうぶ|mustahkam; sog'lom|крепкий|この靴は[丈夫]だ。|Bu poyabzal mustahkam.|Эта обувь крепкая.|3
+進化|しんか|evolyutsiya, rivojlanish|эволюция, развитие|技術は日々[進化]している。|Texnologiya kundan-kunga rivojlanyapti.|Технологии развиваются с каждым днём.|2
+人工的|じんこうてき|sun'iy|искусственный|[人工的]に雨を降らせる。|Sun'iy yomg'ir yog'diriladi.|Дождь вызывают искусственно.|2
+退化|たいか|qobiliyat yo'qolishi, tanazzul|регресс, атрофия|使わない機能は[退化]する。|Ishlatilmagan a'zo zaiflashadi.|Неиспользуемая функция атрофируется.|2
+チェック|チェック|tekshirish|проверка|出す前に[チェック]してください。|Topshirishdan oldin tekshiring.|Проверьте перед сдачей.|3
+通信網|つうしんもう|aloqa tarmog'i|сеть связи|全国に[通信網]を広げる。|Butun mamlakatga aloqa tarmog'ini yoyamiz.|Расширяем сеть связи по стране.|2
+テクノロジー|テクノロジー|texnologiya|технология|新しい[テクノロジー]が生活を変えた。|Yangi texnologiya hayotni o'zgartirdi.|Новые технологии изменили жизнь.|2
+手間|てま|mehnat va vaqt, ovoragarchilik|хлопоты, труд|この料理は[手間]がかかる。|Bu ovqat ko'p mehnat talab qiladi.|Это блюдо требует хлопот.|2
+長持ち|ながもち|uzoq chidash|долговечность|この電池は[長持ち]する。|Bu batareya uzoqqa yetadi.|Эта батарейка долго служит.|2
+ニーズ|ニーズ|ehtiyoj, talab|потребности|客の[ニーズ]に応える。|Mijoz ehtiyojini qondiramiz.|Отвечаем потребностям клиентов.|2
+発想|はっそう|fikrlash, g'oya|ход мысли, идея|子供の[発想]はおもしろい。|Bolalarning fikrlashi qiziq.|У детей интересный ход мысли.|2
+標本|ひょうほん|namuna, kolleksiya nusxasi|образец (коллекционный)|昆虫の[標本]を作る。|Hasharotlar kolleksiyasini tayyorlayman.|Делаю коллекцию насекомых.|2
+品種改良|ひんしゅかいりょう|navni yaxshilash, seleksiya|селекция|[品種改良]で甘いいちごができた。|Seleksiya bilan shirin qulupnay yaratildi.|Благодаря селекции вывели сладкую клубнику.|2
+不良品|ふりょうひん|yaroqsiz mahsulot|бракованный товар|[不良品]を取り替えてもらった。|Yaroqsiz mahsulotni almashtirib berishdi.|Мне заменили бракованный товар.|2
+返品|へんぴん|tovarni qaytarish|возврат товара|服を店に[返品]した。|Kiyimni do'konga qaytardim.|Я вернул одежду в магазин.|2
+ますます|ますます|tobora|всё больше|日本語が[ますます]好きになった。|Yapon tilini tobora yaxshi ko'rib qoldim.|Японский нравится мне всё больше.|2
+めざましい|めざましい|ko'zga tashlanadigan, zo'r|поразительный, выдающийся|科学は[めざましい]進歩をとげた。|Fan ulkan yutuqqa erishdi.|Наука добилась поразительного прогресса.|2
+生み出す|うみだす|yaratmoq, kashf qilmoq|создавать, порождать|新しい技術を[生み出した]。|Yangi texnologiya yaratdi.|Он создал новую технологию.|2
+システム|システム|tizim|система|新しい[システム]に慣れない。|Yangi tizimga ko'nikolmayapman.|Не могу привыкнуть к новой системе.|2
+ノーベル賞|ノーベルしょう|Nobel mukofoti|Нобелевская премия|日本の学者が[ノーベル賞]を受けた。|Yapon olimi Nobel mukofotini oldi.|Японский учёный получил Нобелевскую премию.|2
 # His-tuyg'ular
 感動|かんどう|hayajonlanish, ta'sirlanish|быть тронутым, волнение|その映画に[感動]して泣いた。|O'sha filmdan ta'sirlanib yig'ladim.|Фильм так тронул меня, что я заплакал.|3
 緊張|きんちょう|hayajon, asabiy taranglik|напряжение, волнение|面接の前はいつも[緊張]する。|Suhbatdan oldin doim hayajonlanaman.|Перед собеседованием я всегда волнуюсь.|3
@@ -507,6 +600,31 @@ const RAW = `
 恥|はじ|uyat, sharmandalik|стыд, позор|このようなスラム街は市の[恥]だ。|Bunday xarob mahalla shaharning uyatidir.|Такие трущобы — позор города.|1
 悲鳴|ひめい|qichqiriq, chinqiriq|крик, визг|蛇をみたとき、彼女は[悲鳴]をあげた。|Ilonni ko'rib, u chinqirib yubordi.|Увидев змею, она закричала.|1
 憧れる|あこがれる|orzu qilmoq, havas qilmoq|мечтать, восхищаться|彼は都会の生活に[憧れている]。|U shahar hayotini orzu qiladi.|Он мечтает о городской жизни.|2
+ありがたい|ありがたい|minnatdor bo'larli, quvonarli|благодарный, ценный|手伝ってくれると[ありがたい]。|Yordam bersangiz, minnatdor bo'lardim.|Буду благодарен, если поможете.|2
+言いつける|いいつける|buyurmoq; chaqmoq, chaqimchilik qilmoq|велеть; наябедничать|先生に[言いつける]よ。|O'qituvchiga aytib beraman!|Я расскажу учителю!|2
+敬う|うやまう|hurmat qilmoq, e'zozlamoq|почитать, уважать|お年寄りを[敬う]べきだ。|Keksalarni e'zozlash kerak.|Следует почитать стариков.|2
+うらやましい|うらやましい|havas qilarli|завидный, завидовать (по-доброму)|歌が上手で[うらやましい]。|Qo'shiqni yaxshi aytishingga havasim keladi.|Завидую, что ты так хорошо поёшь.|2
+エチケット|エチケット|odob, etiket|этикет|せきをするときの[エチケット]を守ろう。|Yo'talganda odobga rioya qilaylik.|Соблюдайте этикет при кашле.|2
+恩|おん|yaxshilik, minnatdorlik qarzi|благодеяние, долг благодарности|先生の[恩]は忘れません。|Ustozning yaxshiligini unutmayman.|Не забуду доброты учителя.|2
+敬意|けいい|hurmat|уважение|相手に[敬意]を払う。|Suhbatdoshga hurmat ko'rsataman.|Проявляю уважение к собеседнику.|2
+敬語|けいご|hurmat nutqi|вежливая речь (кэйго)|お客様には[敬語]を使う。|Mijozga hurmat bilan gapiramiz.|С клиентами используют вежливую речь.|2
+けなす|けなす|yomonlamoq, kamsitmoq|хулить, принижать|人の作品を[けなすな]。|Birovning asarini yomonlama.|Не хули чужие работы.|2
+作法|さほう|odob qoidalari|манеры, этикет|食事の[作法]を習う。|Ovqatlanish odobini o'rganaman.|Учусь правилам поведения за столом.|2
+姿勢|しせい|gavda holati; munosabat|осанка; позиция|[姿勢]を正しくして座る。|Gavdamni tik tutib o'tiraman.|Сижу с прямой осанкой.|2
+道徳|どうとく|axloq|мораль|学校で[道徳]を教える。|Maktabda axloq o'rgatiladi.|В школе учат морали.|2
+道徳的|どうとくてき|axloqiy|моральный|[道徳的]に許されない。|Axloqan kechirib bo'lmaydi.|Морально недопустимо.|2
+怒鳴る|どなる|baqirmoq|орать|父に大声で[怒鳴られた]。|Otam menga baqirdi.|Отец на меня наорал.|2
+慰める|なぐさめる|yupatmoq, tasalli bermoq|утешать|落ち込む友達を[慰めた]。|Tushkun do'stimga tasalli berdim.|Я утешил расстроенного друга.|2
+憎い|にくい|yomon ko'rinadigan, nafratli|ненавистный|弟を殺した犯人が[憎い]。|Ukamni o'ldirgan jinoyatchidan nafratlanaman.|Ненавижу преступника, убившего брата.|2
+憎らしい|にくらしい|g'ashga tegadigan|противный, досадный|[憎らしい]ほど歌がうまい。|Hasad qilgudek yaxshi kuylaydi.|Поёт так хорошо, что даже досадно.|2
+ののしる|ののしる|so'kmoq, haqorat qilmoq|ругать, поносить|人前で[ののしられた]。|Odamlar oldida meni haqorat qilishdi.|Меня обругали при людях.|2
+皮肉|ひにく|kinoya, piching|ирония, сарказм|彼はいつも[皮肉]を言う。|U doim piching qiladi.|Он вечно говорит с сарказмом.|2
+ぶつぶつ|ぶつぶつ|to'ng'illab|ворча, бормоча|彼は[ぶつぶつ]文句を言っている。|U to'ng'illab norozilik qilyapti.|Он ворчит и жалуется.|2
+結びつける|むすびつける|bog'lamoq|связывать|二つの事件を[結びつけて]考える。|Ikki voqeani bog'lab o'ylayman.|Рассматриваю два случая во взаимосвязи.|2
+申し訳ない|もうしわけない|uzr, xijolatdaman|очень виноват, простите|遅れて[申し訳ない]。|Kechikkanim uchun uzr.|Простите за опоздание.|2
+もてる|もてる|(qizlarga, yigitlarga) yoqadigan|пользоваться успехом|兄は女の子に[もてる]。|Akam qizlarga yoqadi.|Брат пользуется успехом у девушек.|2
+理想的|りそうてき|ideal|идеальный|ここは子育てに[理想的]な町だ。|Bu bola tarbiyasi uchun ideal shahar.|Это идеальный город, чтобы растить детей.|2
+済まない|すまない|uzr, xijolatdaman|извини, виноват|君には[済まない]ことをした。|Senga nisbatan yomon ish qildim, uzr.|Я виноват перед тобой.|2
 # Xarakter
 正直|しょうじき|halol, rostgo'y|честный|彼は[正直]な人で、うそをつかない。|U rostgo'y odam, yolg'on gapirmaydi.|Он честный человек и не лжёт.|3
 真面目|まじめ|jiddiy, intiluvchan|серьёзный, добросовестный|彼女は[真面目]に授業を受けている。|U darslarga jiddiy qatnashadi.|Она добросовестно занимается на уроках.|4
@@ -595,6 +713,33 @@ const RAW = `
 いい加減|いいかげん|naridan-beri, mas'uliyatsiz|небрежный, кое-как|物事を[いいかげん]にするな。|Ishni naridan-beri qilma.|Не делай дела спустя рукава.|1
 人格|じんかく|shaxsiyat|личность, индивидуальность|それは彼の[人格]を阻害することになる。|Bu uning shaxsiyatiga putur yetkazadi.|Это навредит его личности.|1
 発揮|はっき|namoyon qilish (qobiliyatni)|проявление (способностей)|彼女は才能を[発揮した]。|U iste'dodini namoyon qildi.|Она проявила свой талант.|2
+飽きっぽい|あきっぽい|tez zerikadigan, bir ishda turmaydigan|непостоянный, быстро остывающий|弟は[飽きっぽくて]、何も続かない。|Ukam tez zerikadi, hech bir ishni oxiriga yetkazmaydi.|Брат быстро ко всему остывает и ничего не доводит до конца.|2
+威張る|いばる|kekkaymoq, o'zini katta tutmoq|важничать, зазнаваться|先輩だからといって[威張るな]。|Kattaman deb kekkayma.|Не важничай только потому, что ты старше.|2
+勘|かん|sezgi|интуиция, чутьё|母は[勘]が鋭い。|Onamning sezgisi o'tkir.|У мамы острая интуиция.|2
+規則正しい|きそくただしい|tartibli, muntazam (〜正しい)|регулярный, размеренный|[規則正しい]生活をしましょう。|Tartibli hayot kechiraylik.|Давайте жить размеренной жизнью.|2
+けち|けち|xasis|жадный, скупой|彼は[けち]で、おごってくれない。|U xasis, hech mehmon qilmaydi.|Он скупой, никогда не угощает.|2
+しゃれ|しゃれ|so'z o'yini, askiya|каламбур, острота|父はよく[しゃれ]を言う。|Otam ko'p askiya qiladi.|Отец часто каламбурит.|2
+消極的|しょうきょくてき|sust, tashabbussiz|пассивный|彼は何にでも[消極的]だ。|U har narsada sust.|Он во всём пассивен.|2
+心理|しんり|ruhiyat, psixologiya|психология|客の[心理]を考える。|Mijozning ruhiyatini o'ylaymiz.|Думаем о психологии клиента.|2
+心理的|しんりてき|ruhiy|психологический|[心理的]な負担が大きい。|Ruhiy yuk og'ir.|Психологическая нагрузка велика.|2
+そそっかしい|そそっかしい|shoshqaloq, parishon|рассеянный, торопливый|[そそっかしくて]、また財布を忘れた。|Parishonman, yana hamyonimni unutdim.|Я рассеянный, опять забыл кошелёк.|2
+頼り|たより|suyanchiq, ishonch|опора|地図を[頼り]に歩いた。|Xaritaga suyanib yurdim.|Я шёл, полагаясь на карту.|2
+だらしない|だらしない|palapartish, betartib|неряшливый|[だらしない]服装はやめなさい。|Palapartish kiyinishni bas qil.|Перестань одеваться неряшливо.|2
+強気|つよき|dadil, o'ziga ishongan|уверенный, напористый|彼は試合前から[強気]だ。|U o'yindan oldinoq dadil.|Он уверен в себе ещё до матча.|2
+どきどき|どきどき|yurak duk-duk urishi|сердце колотится|面接の前は[どきどき]する。|Suhbat oldidan yuragim duk-duk uradi.|Перед собеседованием колотится сердце.|3
+生意気|なまいき|surbet, hadidan oshgan|дерзкий, нахальный|[生意気]なことを言うな。|Haddingdan oshib gapirma.|Не дерзи.|2
+にこにこ|にこにこ|jilmayib|улыбаясь|祖母はいつも[にこにこ]している。|Buvim doim jilmayib yuradi.|Бабушка всегда улыбается.|2
+のん気|のんき|beparvo, g'amsiz|беспечный|試験前なのに[のん気]だね。|Imtihon oldida ham beparvosan-a.|Перед экзаменом, а ты такой беспечный.|2
+ひきょう|ひきょう|pastkash, nomard|подлый, трусливый|うそをつくのは[ひきょう]だ。|Yolg'on gapirish — nomardlik.|Лгать подло.|2
+不潔|ふけつ|iflos|грязный, нечистоплотный|[不潔]な手で触るな。|Iflos qo'l bilan tegma.|Не трогай грязными руками.|2
+ふざける|ふざける|hazillashmoq, sho'xlik qilmoq|дурачиться|授業中に[ふざけるな]。|Darsda sho'xlik qilma.|Не дурачься на уроке.|2
+不真面目|ふまじめ|mas'uliyatsiz|несерьёзный|[不真面目]な態度はよくない。|Mas'uliyatsiz munosabat yaxshi emas.|Несерьёзное отношение — это плохо.|2
+見かけ|みかけ|tashqi ko'rinish|внешний вид|人は[見かけ]によらない。|Odamni ko'rinishiga qarab bilib bo'lmaydi.|По внешности о человеке не судят.|2
+ユーモア|ユーモア|hazil-mutoyiba, yumor|юмор|彼は[ユーモア]のある人だ。|U hazilkash odam.|Он человек с юмором.|2
+要領|ようりょう|ish yo'rig'i; epchillik|суть; сноровка|彼は[要領]がいい。|U ishning ko'zini biladi.|У него есть сноровка.|2
+弱気|よわき|jur'atsiz, umidsiz|робкий, пессимистичный|[弱気]になるな。|Ruhingni tushirma.|Не падай духом.|2
+乱暴|らんぼう|qo'pol, zo'ravon|грубый, буйный|ドアを[乱暴]に閉めるな。|Eshikni qarsillatib yopma.|Не хлопай грубо дверью.|2
+礼儀正しい|れいぎただしい|odobli|вежливый, воспитанный|彼は[礼儀正しい]青年だ。|U odobli yigit.|Он воспитанный юноша.|2
 # Munosabat va muloqot
 誤解|ごかい|noto'g'ri tushunish|недоразумение|それは[誤解]です。説明させてください。|Bu tushunmovchilik. Tushuntirishga ijozat bering.|Это недоразумение. Позвольте объяснить.|3
 約束|やくそく|va'da, kelishuv|обещание, договорённость|友達との[約束]を忘れてしまった。|Do'stim bilan kelishuvni unutib qo'yibman.|Я забыл о договорённости с другом.|4
@@ -746,6 +891,40 @@ const RAW = `
 内緒|ないしょ|sir, yashirincha|секрет, по секрету|彼女は[内緒]で私にその話をした。|U bu gapni menga sir tutib aytdi.|Она рассказала мне это по секрету.|1
 愚痴|ぐち|nolish, hasrat|нытьё, жалобы|彼女の[愚痴]は聞き飽きた。|Uning nolishlari jonimga tegdi.|Мне надоело слушать её жалобы.|1
 再会|さいかい|qayta uchrashuv|встреча после разлуки|私たちは全く偶然に[再会した]。|Biz mutlaqo tasodifan qayta uchrashdik.|Мы совершенно случайно встретились вновь.|1
+祈る|いのる|ibodat qilmoq, tilamoq|молиться, желать|成功を[祈って]います。|Sizga muvaffaqiyat tilayman.|Желаю вам успеха.|2
+園児|えんじ|bog'cha bolasi|воспитанник детсада|[園児]たちが公園で遊んでいる。|Bog'cha bolalari bog'da o'ynayapti.|Дети из детсада играют в парке.|2
+解消|かいしょう|barham berish, bekor qilish|устранение, снятие|運動でストレスを[解消]する。|Sport bilan stressni yo'qotaman.|Снимаю стресс спортом.|2
+既婚者|きこんしゃ|oilali kishi|женатый, замужняя|社員の半分は[既婚者]だ。|Xodimlarning yarmi oilali.|Половина сотрудников семейные.|2
+行事|ぎょうじ|tadbir, marosim|мероприятие|学校の[行事]に参加する。|Maktab tadbirida qatnashaman.|Участвую в школьном мероприятии.|2
+形式的|けいしきてき|nomigagina, rasman|формальный|[形式的]なあいさつは要らない。|Nomigagina salomlashish kerak emas.|Формальные приветствия ни к чему.|2
+豪華|ごうか|hashamatli|роскошный|[豪華]なホテルに泊まった。|Hashamatli mehmonxonada turdim.|Я остановился в роскошном отеле.|2
+故人|こじん|marhum|покойный|[故人]の写真を飾る。|Marhumning suratini qo'yamiz.|Ставим фотографию покойного.|2
+新年|しんねん|yangi yil|новый год|[新年]おめでとうございます。|Yangi yil muborak bo'lsin.|С Новым годом.|3
+ストレス|ストレス|stress|стресс|仕事の[ストレス]がたまる。|Ishdan stress yig'ilib qolyapti.|Накапливается стресс от работы.|2
+成人式|せいじんしき|balog'atga yetish marosimi (〜式: marosim)|церемония совершеннолетия|[成人式]に着物を着た。|Balog'at marosimida kimono kiydim.|На церемонию совершеннолетия я надела кимоно.|2
+盛大|せいだい|dabdabali|пышный, грандиозный|[盛大]なパーティーが開かれた。|Dabdabali bazm bo'ldi.|Состоялся пышный приём.|2
+託児所|たくじしょ|yasli|ясли|子供を[託児所]に預ける。|Bolani yasliga topshiraman.|Отдаю ребёнка в ясли.|2
+ためる|ためる|yig'moq, jamg'armoq|копить|旅行のためにお金を[ためる]。|Sayohat uchun pul yig'yapman.|Коплю деньги на поездку.|3
+できるだけ|できるだけ|imkon boricha|по возможности|[できるだけ]早く来てください。|Imkon boricha tezroq keling.|Приходите как можно раньше.|3
+天国|てんごく|jannat|рай|祖父は[天国]にいる。|Bobom jannatda.|Дедушка в раю.|2
+伝統的|でんとうてき|an'anaviy|традиционный|[伝統的]な祭りを見る。|An'anaviy bayramni tomosha qilaman.|Смотрю традиционный праздник.|2
+独身者|どくしんしゃ|bo'ydoq, turmush qurmagan|холостяк, незамужняя|[独身者]向けのアパートだ。|Bo'ydoqlar uchun kvartira.|Квартиры для одиноких.|2
+眠る|ねむる|uxlamoq|спать|赤ちゃんがすやすや[眠って]いる。|Chaqaloq tinchgina uxlayapti.|Малыш сладко спит.|3
+墓参り|はかまいり|qabr ziyorati|посещение могилы|お盆に[墓参り]をする。|Obonda qabr ziyorat qilamiz.|На Обон ходим на могилы предков.|2
+花婿|はなむこ|kuyov|жених|[花婿]が緊張している。|Kuyov hayajonda.|Жених волнуется.|2
+花嫁|はなよめ|kelin|невеста|[花嫁]は白いドレスを着ていた。|Kelin oq ko'ylakda edi.|Невеста была в белом платье.|2
+華やか|はなやか|hashamatli, yorqin|яркий, пышный|[華やか]な衣装で踊る。|Yorqin libosda raqs tushadi.|Танцует в ярком наряде.|2
+払い込む|はらいこむ|(pul) o'tkazmoq, to'lamoq|внести (деньги)|銀行で授業料を[払い込んだ]。|Bankda o'qish pulini to'ladim.|Я внёс плату за обучение в банке.|2
+ふさわしい|ふさわしい|munosib|подходящий, достойный|場に[ふさわしい]服を選ぶ。|Joyiga munosib kiyim tanlayman.|Выбираю одежду, подходящую случаю.|2
+奮闘|ふんとう|astoydil kurashish|упорная борьба, усилия|父は一人で[奮闘]している。|Otam yolg'iz o'zi astoydil kurashyapti.|Отец в одиночку изо всех сил старается.|2
+法事|ほうじ|marhumni xotirlash marosimi (buddaviy)|буддийская поминальная служба|祖父の[法事]に親戚が集まった。|Bobom xotirasiga qarindoshlar yig'ildi.|На поминки дедушки собрались родственники.|2
+仏|ほとけ|Budda; marhum|Будда; покойный|[仏]の像に手を合わせる。|Budda haykaliga qo'l qovushtiraman.|Складываю ладони перед статуей Будды.|2
+未婚者|みこんしゃ|turmush qurmagan|не состоящий в браке|[未婚者]の割合が増えている。|Turmush qurmaganlar ulushi oshyapti.|Доля не состоящих в браке растёт.|2
+役目|やくめ|vazifa, burch|обязанность, роль|ごみ出しは私の[役目]だ。|Chiqindini olib chiqish mening vazifam.|Выносить мусор — моя обязанность.|2
+幼稚園|ようちえん|bolalar bog'chasi|детский сад|娘は[幼稚園]に通っている。|Qizim bog'chaga boradi.|Дочь ходит в детский сад.|3
+地獄|じごく|do'zax|ад|朝の電車は[地獄]のようだ。|Ertalabki poyezd do'zaxning o'zi.|Утренняя электричка — сущий ад.|2
+すくすく|すくすく|bo'y cho'zib, sog'lom (o'smoq)|быстро и здоровым (расти)|子供が[すくすく]育つ。|Bola sog'lom o'syapti.|Ребёнок растёт здоровым.|2
+申し込み|もうしこみ|ariza, yozilish|заявка|[申し込み]は金曜日までです。|Ariza jumagacha qabul qilinadi.|Заявки принимаются до пятницы.|3
 # Sog'liq
 症状|しょうじょう|kasallik alomati|симптом|どんな[症状]がありますか。|Qanday alomatlar bor?|Какие у вас симптомы?|3
 診察|しんさつ|shifokor ko'rigi|осмотр врача|病院で[診察]を受けた。|Kasalxonada ko'rikdan o'tdim.|Я прошёл осмотр в больнице.|3
@@ -863,6 +1042,37 @@ const RAW = `
 肉体|にくたい|jism, tana|плоть, тело|[肉体]は滅んでいく。|Tana o'tkinchi.|Плоть тленна.|1
 肘|ひじ|tirsak|локоть|彼女は私の[肘]をちょっと押した。|U tirsagimni sal turtdi.|Она слегка толкнула меня в локоть.|2
 休息|きゅうそく|dam olish|отдых|[休息]をとったほうがいいよ。|Dam olganingiz ma'qul.|Тебе лучше отдохнуть.|3
+青白い|あおじろい|rangi oqargan, zahil|бледный|顔が[青白い]けど、大丈夫？|Rangingiz oqarib ketibdi, yaxshimisiz?|Ты бледный, всё в порядке?|2
+あくび|あくび|esnash|зевота|会議中に[あくび]が出た。|Majlis paytida esnab yubordim.|На совещании я зевнул.|2
+インフルエンザ|インフルエンザ|gripp|грипп|[インフルエンザ]がはやっている。|Gripp tarqalgan.|Ходит грипп.|2
+ウイルス|ウイルス|virus|вирус|パソコンが[ウイルス]に感染した。|Kompyuterga virus tushdi.|Компьютер заразился вирусом.|2
+衛生的|えいせいてき|toza, gigiyenik|гигиеничный|[衛生的]な台所で料理する。|Toza oshxonada ovqat pishiraman.|Готовлю на чистой кухне.|2
+かみそり|かみそり|ustara|бритва|[かみそり]でひげをそる。|Ustara bilan soqol olaman.|Бреюсь бритвой.|2
+くし|くし|taroq|расчёска|[くし]で髪をとかす。|Taroq bilan soch tarayman.|Расчёсываю волосы расчёской.|2
+くしゃみ|くしゃみ|aksirish|чихание|[くしゃみ]が止まらない。|Aksirishim to'xtamayapti.|Не могу перестать чихать.|2
+外科|げか|jarrohlik|хирургия|けがをして[外科]に行った。|Yaralanib jarrohga bordim.|Я поранился и пошёл к хирургу.|2
+しびれる|しびれる|uvishmoq|неметь, затекать|正座で足が[しびれた]。|Tiz cho'kib o'tirib oyog'im uvishdi.|От сидения на коленях затекли ноги.|2
+しゃがむ|しゃがむ|cho'nqaymoq|присесть на корточки|[しゃがんで]花を見る。|Cho'nqayib gulga qarayman.|Присев, смотрю на цветок.|2
+しゃっくり|しゃっくり|hiqichoq|икота|[しゃっくり]が止まらない。|Hiqichog'im to'xtamayapti.|Икота не проходит.|2
+消毒|しょうどく|dezinfeksiya|дезинфекция|傷を[消毒]する。|Yarani dezinfeksiya qilaman.|Дезинфицирую рану.|2
+白髪|しらが|oq soch|седина|父は[白髪]が増えた。|Otamning oq sochi ko'paydi.|У отца прибавилось седины.|2
+診断|しんだん|tashxis|диагноз|医者に風邪と[診断]された。|Shifokor shamollash deb tashxis qo'ydi.|Врач поставил диагноз «простуда».|2
+睡眠不足|すいみんぶそく|uyqu yetishmasligi (〜不足: yetishmaslik)|недосып|[睡眠不足]で頭が痛い。|Uyquga to'ymay boshim og'riyapti.|От недосыпа болит голова.|2
+せき|せき|yo'tal|кашель|風邪で[せき]が出る。|Shamollab yo'talyapman.|От простуды кашляю.|3
+そる|そる|(soqol) olmoq|брить|毎朝ひげを[そる]。|Har kuni ertalab soqol olaman.|Каждое утро бреюсь.|2
+とかす|とかす|(soch) taramoq|расчёсывать|髪を[とかして]出かける。|Sochimni tarab chiqaman.|Причёсываюсь и выхожу.|2
+内科|ないか|terapiya, ichki kasalliklar|терапия|おなかが痛くて[内科]へ行った。|Qornim og'rib terapevtga bordim.|Заболел живот, и я пошёл к терапевту.|2
+ねじる|ねじる|buramoq; qayirmoq|скручивать; вывихнуть|ふたを[ねじって]開ける。|Qopqoqni burab ochaman.|Открываю крышку, поворачивая.|2
+寝不足|ねぶそく|uyquga to'ymaslik|недосып|今日は[寝不足]で眠い。|Uyquga to'ymadim, bugun mudrayapman.|Сегодня не выспался и хочу спать.|2
+はう|はう|emaklamoq|ползать|赤ちゃんが床を[はって]いる。|Chaqaloq polda emaklayapti.|Малыш ползает по полу.|2
+ひげ|ひげ|soqol-mo'ylov|усы, борода|父は[ひげ]を生やしている。|Otam soqol qo'ygan.|Отец носит бороду.|3
+ひねる|ひねる|buramoq; qayirib olmoq|повернуть; подвернуть|足首を[ひねって]しまった。|To'pig'imni qayirib oldim.|Я подвернул лодыжку.|2
+不規則|ふきそく|tartibsiz|нерегулярный|[不規則]な生活は体に悪い。|Tartibsiz hayot sog'liqqa zarar.|Беспорядочная жизнь вредна для здоровья.|2
+ブラシ|ブラシ|cho'tka|щётка|[ブラシ]で髪をとかす。|Cho'tka bilan soch tarayman.|Расчёсываю волосы щёткой.|2
+平均気温|へいきんきおん|o'rtacha harorat (平均〜: o'rtacha)|средняя температура|今月の[平均気温]は五度だ。|Bu oy o'rtacha harorat besh daraja.|Средняя температура месяца пять градусов.|2
+平均寿命|へいきんじゅみょう|o'rtacha umr|средняя продолжительность жизни|日本人の[平均寿命]は長い。|Yaponlarning o'rtacha umri uzun.|Средняя продолжительность жизни японцев велика.|2
+包帯|ほうたい|bint|бинт|けがした手に[包帯]を巻く。|Yaralangan qo'lga bint o'rayman.|Бинтую раненую руку.|2
+もむ|もむ|uqalamoq|разминать, массировать|父の肩を[もんだ]。|Otamning yelkasini uqaladim.|Я размял отцу плечи.|2
 # Ta'lim va fan
 研究|けんきゅう|tadqiqot|исследование|大学で地震の[研究]をしている。|Universitetda zilzilalarni tadqiq qilaman.|В университете я исследую землетрясения.|4
 論文|ろんぶん|ilmiy maqola, dissertatsiya|научная статья, диссертация|卒業[論文]のテーマを決めた。|Bitiruv ishim mavzusini tanladim.|Я выбрал тему дипломной работы.|3
@@ -981,6 +1191,36 @@ const RAW = `
 望遠鏡|ぼうえんきょう|teleskop|телескоп|彼は[望遠鏡]に目を当てた。|U teleskopga ko'zini tutdi.|Он приложил глаз к телескопу.|2
 定義|ていぎ|ta'rif|определение|[定義]するのが難しい語もある。|Ta'riflash qiyin bo'lgan so'zlar ham bor.|Есть слова, которым трудно дать определение.|1
 法則|ほうそく|qonuniyat|закон (природы)|あらゆるものは自然の[法則]を受けている。|Hamma narsa tabiat qonuniga bo'ysunadi.|Всё подчиняется законам природы.|2
+演習|えんしゅう|amaliy mashg'ulot, seminar|семинар, практикум, учения|午後は[演習]の授業がある。|Tushdan keyin amaliy mashg'ulot bor.|После обеда практическое занятие.|2
+学力|がくりょく|bilim darajasi|уровень знаний|[学力]を上げるために勉強する。|Bilimimni oshirish uchun o'qiyman.|Учусь, чтобы повысить уровень знаний.|2
+学会|がっかい|ilmiy jamiyat, konferensiya|научное общество, конференция|来月、[学会]で発表する。|Kelasi oy ilmiy konferensiyada chiqaman.|В следующем месяце выступаю на научной конференции.|2
+期末試験|きまつしけん|semestr oxiri imtihoni|экзамен в конце семестра|来週から[期末試験]だ。|Kelasi haftadan yakuniy imtihonlar.|Со следующей недели семестровые экзамены.|2
+休講|きゅうこう|dars bo'lmasligi|отмена лекции|先生が病気で[休講]になった。|O'qituvchi kasal bo'lib, dars bo'lmadi.|Лекцию отменили из-за болезни преподавателя.|2
+教育実習|きょういくじっしゅう|o'qituvchilik amaliyoti|педагогическая практика|母校で[教育実習]をした。|O'zim o'qigan maktabda amaliyot o'tadim.|Я проходил педпрактику в своей школе.|2
+教員|きょういん|o'qituvchi (lavozim)|преподаватель|この学校は[教員]が足りない。|Bu maktabda o'qituvchi yetishmaydi.|В этой школе не хватает учителей.|2
+教師|きょうし|o'qituvchi (kasb)|учитель|姉は高校の[教師]です。|Opam litsey o'qituvchisi.|Сестра — учитель старшей школы.|3
+講師|こうし|o'qituvchi, ma'ruzachi|лектор, преподаватель|大学の[講師]をしている。|Universitetda dars beraman.|Я преподаю в университете.|2
+国語|こくご|ona tili (fan)|родной язык (предмет)|[国語]の成績がいい。|Ona tilidan bahosi yaxshi.|У него хорошие оценки по родному языку.|3
+国立大学|こくりつだいがく|davlat universiteti|государственный университет|兄は[国立大学]に通っている。|Akam davlat universitetida o'qiydi.|Брат учится в государственном университете.|2
+在学中|ざいがくちゅう|o'qish davrida|во время учёбы|[在学中]に資格を取った。|O'qib yurganimda malaka guvohnomasi oldim.|Во время учёбы я получил сертификат.|2
+参考書|さんこうしょ|qo'llanma|справочник, пособие|試験のために[参考書]を買った。|Imtihon uchun qo'llanma oldim.|Я купил пособие для экзамена.|2
+参考文献|さんこうぶんけん|foydalanilgan adabiyotlar|список литературы|論文の最後に[参考文献]を書く。|Maqola oxirida adabiyotlarni yozaman.|В конце статьи указываю литературу.|2
+自然科学|しぜんかがく|tabiiy fanlar|естественные науки|[自然科学]の本を読む。|Tabiiy fanlarga oid kitob o'qiyman.|Читаю книгу по естественным наукам.|2
+社会科学|しゃかいかがく|ijtimoiy fanlar|общественные науки|経済学は[社会科学]の一つだ。|Iqtisodiyot ijtimoiy fanlardan biri.|Экономика — одна из общественных наук.|2
+私立大学|しりつだいがく|xususiy universitet|частный университет|[私立大学]は学費が高い。|Xususiy universitetda o'qish qimmat.|В частном университете дорогая учёба.|2
+進学|しんがく|o'qishni yuqori bosqichda davom ettirish|поступление (на след. ступень)|大学に[進学]するつもりだ。|Universitetga kirmoqchiman.|Собираюсь поступать в университет.|2
+人文科学|じんぶんかがく|gumanitar fanlar|гуманитарные науки|大学で[人文科学]を学ぶ。|Universitetda gumanitar fanlarni o'qiyman.|Изучаю гуманитарные науки в университете.|2
+生徒|せいと|o'quvchi|ученик|この学校の[生徒]は三百人だ。|Bu maktabda uch yuz o'quvchi bor.|В этой школе триста учеников.|4
+説|せつ|nazariya, qarash|теория, точка зрения|この[説]は正しいだろうか。|Bu qarash to'g'rimikan?|Верна ли эта теория?|2
+ゼミ|ゼミ|seminar|семинар|[ゼミ]で発表をした。|Seminarda ma'ruza qildim.|Я выступил на семинаре.|2
+妥当|だとう|o'rinli, maqbul|обоснованный, уместный|それは[妥当]な判断だ。|Bu o'rinli qaror.|Это обоснованное решение.|2
+中間試験|ちゅうかんしけん|oraliq imtihon|промежуточный экзамен|十月に[中間試験]がある。|Oktabrda oraliq imtihon bor.|В октябре промежуточный экзамен.|2
+筆記試験|ひっきしけん|yozma imtihon|письменный экзамен|[筆記試験]の後に面接がある。|Yozma imtihondan keyin suhbat bor.|После письменного экзамена собеседование.|2
+物理学|ぶつりがく|fizika (〜学: fan)|физика|大学で[物理学]を専攻した。|Universitetda fizikani tanlaganman.|В университете я изучал физику.|2
+文学|ぶんがく|adabiyot|литература|日本[文学]に興味がある。|Yapon adabiyotiga qiziqaman.|Интересуюсь японской литературой.|3
+文学部|ぶんがくぶ|adabiyot fakulteti|филологический факультет|姉は[文学部]の学生だ。|Opam adabiyot fakulteti talabasi.|Сестра учится на филфаке.|2
+自習|じしゅう|mustaqil o'qish|самостоятельные занятия|図書館で[自習]する。|Kutubxonada mustaqil shug'ullanaman.|Занимаюсь самостоятельно в библиотеке.|2
+まとめる|まとめる|jamlamoq, umumlashtirmoq|собрать, обобщить|意見を一つに[まとめる]。|Fikrlarni birlashtiraman.|Свожу мнения воедино.|3
 # Jamiyat va qonun
 法律|ほうりつ|qonun|закон|[法律]を守るのは国民の義務だ。|Qonunga rioya qilish fuqaro burchi.|Соблюдать закон — обязанность гражданина.|4
 政府|せいふ|hukumat|правительство|[政府]は新しい計画を発表した。|Hukumat yangi rejani e'lon qildi.|Правительство объявило новый план.|3
@@ -1170,6 +1410,61 @@ const RAW = `
 儀式|ぎしき|marosim|церемония, обряд|この[儀式]は幾世代にもわたって伝わってきた。|Bu marosim avloddan avlodga o'tib kelgan.|Этот обряд передавался из поколения в поколение.|2
 福祉|ふくし|farovonlik, ijtimoiy ta'minot|благосостояние|公共の[福祉]のために働く。|Jamiyat farovonligi uchun ishlayman.|Я работаю ради общественного блага.|1
 法廷|ほうてい|sud (zali)|суд, зал суда|[法廷]は彼を死刑に処した。|Sud uni o'limga hukm qildi.|Суд приговорил его к смертной казни.|1
+遭う|あう|(yomon narsaga) uchramoq|попасть (в беду), столкнуться|帰り道で事故に[遭った]。|Qaytishda avariyaga uchradim.|По дороге домой я попал в аварию.|2
+改める|あらためる|o'zgartirmoq, tuzatmoq|исправить, изменить|悪い習慣を[改めよう]。|Yomon odatni tuzataylik.|Давай исправим вредную привычку.|2
+欧州連合|おうしゅうれんごう|Yevropa Ittifoqi (〜連合: ittifoq)|Европейский союз|[欧州連合]の会議が開かれた。|Yevropa Ittifoqi yig'ilishi bo'lib o'tdi.|Состоялось заседание Европейского союза.|2
+外交政策|がいこうせいさく|tashqi siyosat (〜政策: siyosat)|внешняя политика|政府の[外交政策]が変わった。|Hukumatning tashqi siyosati o'zgardi.|Внешняя политика правительства изменилась.|2
+外務省|がいむしょう|Tashqi ishlar vazirligi (〜省: vazirlik)|министерство иностранных дел|父は[外務省]に勤めている。|Otam Tashqi ishlar vazirligida ishlaydi.|Отец работает в министерстве иностранных дел.|2
+外務大臣|がいむだいじん|tashqi ishlar vaziri (〜大臣: vazir)|министр иностранных дел|[外務大臣]が会談に出席した。|Tashqi ishlar vaziri muzokarada qatnashdi.|Министр иностранных дел участвовал во встрече.|2
+がけ崩れ|がけくずれ|jar ko'chkisi, qulash|обвал, оползень|大雨で[がけ崩れ]が起きた。|Kuchli yomg'irdan jar quladi.|Из-за ливня произошёл обвал.|2
+河川|かせん|daryolar|реки|大雨で[河川]の水が増えた。|Yomg'irdan daryolar suvi ko'paydi.|Из-за дождей вода в реках поднялась.|2
+貴族|きぞく|zodagon|аристократ|昔、[貴族]がこの家に住んでいた。|Qadimda bu uyda zodagonlar yashagan.|Раньше в этом доме жили аристократы.|2
+救済|きゅうさい|yordam berib qutqarish|помощь, спасение|被災者の[救済]を急ぐ。|Jabrlanganlarga tezroq yordam beramiz.|Спешим помочь пострадавшим.|2
+強化|きょうか|kuchaytirish|усиление|警備を[強化]する。|Qo'riqlashni kuchaytiramiz.|Усиливаем охрану.|2
+憲法|けんぽう|konstitutsiya|конституция|[憲法]は国の基本の法だ。|Konstitutsiya davlatning asosiy qonuni.|Конституция — основной закон страны.|2
+交通事故|こうつうじこ|yo'l-transport hodisasi|ДТП, авария|[交通事故]でけがをした。|Yo'l hodisasida jarohatlandim.|Я пострадал в аварии.|3
+強盗事件|ごうとうじけん|talonchilik ishi (〜事件: jinoyat)|дело о грабеже|銀行で[強盗事件]があった。|Bankda talonchilik bo'ldi.|В банке произошло ограбление.|2
+国際連合|こくさいれんごう|Birlashgan Millatlar Tashkiloti|Организация Объединённых Наций|[国際連合]は一九四五年にできた。|BMT 1945-yilda tuzilgan.|ООН основана в 1945 году.|2
+国連|こくれん|BMT (qisqasi)|ООН|[国連]で演説した。|BMTda nutq so'zladi.|Он выступил в ООН.|2
+財政的|ざいせいてき|moliyaviy|финансовый|市は[財政的]に苦しい。|Shahar moliyaviy qiyinchilikda.|Город в трудном финансовом положении.|2
+再発防止|さいはつぼうし|takrorlanishining oldini olish (〜防止)|предотвращение повторения|事故の[再発防止]に努める。|Halokat takrorlanmasligi uchun harakat qilamiz.|Стараемся не допустить повторения аварии.|2
+裁判|さいばん|sud|суд|[裁判]で無罪になった。|Sudda oqlandi.|Суд его оправдал.|2
+財務省|ざいむしょう|Moliya vazirligi|министерство финансов|[財務省]が予算案を出した。|Moliya vazirligi byudjet loyihasini taqdim etdi.|Министерство финансов представило проект бюджета.|2
+差し押さえる|さしおさえる|musodara qilmoq, xatlamoq|арестовать (имущество)|裁判所が家を[差し押さえた]。|Sud uyni xatladi.|Суд арестовал дом.|2
+定める|さだめる|belgilamoq, o'rnatmoq|установить, определить|法律で税率を[定める]。|Soliq foizi qonun bilan belgilanadi.|Ставка налога устанавливается законом.|2
+殺人事件|さつじんじけん|qotillik ishi|дело об убийстве|静かな町で[殺人事件]が起きた。|Tinch shaharchada qotillik yuz berdi.|В тихом городке произошло убийство.|2
+次年度|じねんど|kelasi (moliya, o'quv) yil|следующий (учебный, финансовый) год|[次年度]の計画を立てる。|Kelasi yil rejasini tuzamiz.|Составляем план на следующий год.|2
+死亡事故|しぼうじこ|o'limli halokat|авария со смертельным исходом|この道で[死亡事故]があった。|Bu yo'lda o'limli halokat bo'lgan.|На этой дороге была авария со смертельным исходом.|2
+首脳|しゅのう|davlat rahbari|глава, лидер|各国の[首脳]が集まった。|Davlat rahbarlari to'plandi.|Собрались лидеры стран.|2
+庶民|しょみん|oddiy xalq|простой народ|[庶民]の生活は苦しい。|Oddiy xalqning hayoti og'ir.|Простому народу живётся трудно.|2
+選挙活動|せんきょかつどう|saylovoldi tashviqoti|предвыборная кампания|候補者が[選挙活動]を始めた。|Nomzod saylov tashviqotini boshladi.|Кандидат начал предвыборную кампанию.|2
+捜査|そうさ|tergov, qidiruv|расследование|警察が事件を[捜査]している。|Politsiya ishni tergov qilyapti.|Полиция расследует дело.|2
+地方公共団体|ちほうこうきょうだんたい|mahalliy hokimiyat (〜団体: tashkilot)|орган местного самоуправления|市や県は[地方公共団体]だ。|Shahar va viloyat mahalliy hokimiyat hisoblanadi.|Город и префектура — органы самоуправления.|2
+駐車違反|ちゅうしゃいはん|noto'g'ri to'xtash (〜違反: qoidabuzarlik)|нарушение правил парковки|[駐車違反]で罰金を払った。|Noto'g'ri to'xtab, jarima to'ladim.|Я заплатил штраф за неправильную парковку.|2
+天皇|てんのう|(Yaponiya) imperatori|император (Японии)|[天皇]がお言葉を述べた。|Imperator nutq so'zladi.|Император произнёс речь.|2
+統一|とういつ|birlashtirish, bir xillik|объединение, единообразие|文字の大きさを[統一]する。|Harf o'lchamini bir xil qilamiz.|Приводим шрифт к единому размеру.|2
+土砂崩れ|どしゃくずれ|ko'chki (〜崩れ: qulash)|оползень|[土砂崩れ]で道が通れない。|Ko'chkidan yo'l yopildi.|Дорога закрыта из-за оползня.|2
+取り押さえる|とりおさえる|ushlab olmoq|схватить, задержать|駅員が男を[取り押さえた]。|Bekat xodimi erkakni ushlab oldi.|Служащий станции задержал мужчину.|2
+取り組み|とりくみ|sa'y-harakat, ishga kirishish|усилия, меры|環境問題への[取り組み]が進む。|Ekologiya bo'yicha ishlar olg'a siljiyapti.|Продвигается работа над экологическими проблемами.|2
+取り締まる|とりしまる|nazorat qilmoq, tartibga chaqirmoq|пресекать, контролировать|警察が違反を[取り締まる]。|Politsiya qoidabuzarlikni nazorat qiladi.|Полиция пресекает нарушения.|2
+内閣総理大臣|ないかくそうりだいじん|Bosh vazir|премьер-министр|[内閣総理大臣]は国会で選ばれる。|Bosh vazirni parlament saylaydi.|Премьер-министра избирает парламент.|2
+ねらう|ねらう|nishonga olmoq, ko'zlamoq|целиться, метить|優勝を[ねらって]いる。|G'oliblikni ko'zlayapmiz.|Мы метим на победу.|2
+はんらん|はんらん|toshqin|наводнение, разлив|大雨で川が[はんらん]した。|Kuchli yomg'irdan daryo toshdi.|От ливня река вышла из берегов.|2
+被災者|ひさいしゃ|ofatdan jabrlangan|пострадавший от бедствия|[被災者]に食べ物を送る。|Jabrlanganlarga oziq-ovqat yuboramiz.|Отправляем еду пострадавшим.|2
+被災地|ひさいち|ofat bo'lgan hudud (〜地: joy)|зона бедствия|[被災地]でボランティアをした。|Ofat hududida ko'ngilli bo'ldim.|Я был волонтёром в зоне бедствия.|2
+非常に|ひじょうに|nihoyatda|чрезвычайно|この問題は[非常に]難しい。|Bu masala nihoyatda qiyin.|Эта задача чрезвычайно трудная.|3
+一人暮らし|ひとりぐらし|yolg'iz yashash|жизнь в одиночку|大学から[一人暮らし]を始めた。|Universitetdan beri yolg'iz yashayman.|С университета живу один.|2
+避難|ひなん|xavfsiz joyga ko'chish, evakuatsiya|эвакуация|地震の時は公園に[避難]する。|Zilzilada bog'ga chiqamiz.|При землетрясении эвакуируемся в парк.|2
+武士|ぶし|samuray, jangchi|самурай, воин|江戸時代の[武士]の生活を調べる。|Edo davri samuraylari hayotini o'rganaman.|Изучаю жизнь самураев эпохи Эдо.|2
+復旧|ふっきゅう|qayta tiklash|восстановление|電車は昼に[復旧]した。|Poyezd qatnovi tushda tiklandi.|Движение поездов восстановили к полудню.|2
+保険金|ほけんきん|sug'urta puli|страховая выплата|事故の後、[保険金]が下りた。|Halokatdan keyin sug'urta puli berildi.|После аварии выплатили страховку.|2
+滅びる|ほろびる|yo'q bo'lmoq, halok bo'lmoq|погибнуть, исчезнуть|恐竜は大昔に[滅びた]。|Dinozavrlar qadimda qirilib ketgan.|Динозавры вымерли в глубокой древности.|2
+野党|やとう|muxolifat partiyasi|оппозиционная партия|[野党]が法案に反対した。|Muxolifat qonun loyihasiga qarshi chiqdi.|Оппозиция выступила против законопроекта.|2
+行方|ゆくえ|qayerga ketgani, daragi|местонахождение, куда делся|犬の[行方]が分からない。|Itning daragi yo'q.|Неизвестно, куда пропала собака.|2
+予算案|よさんあん|byudjet loyihasi (〜案: loyiha)|проект бюджета|国会で[予算案]が通った。|Parlamentda byudjet loyihasi qabul qilindi.|Парламент принял проект бюджета.|2
+与党|よとう|hukmron partiya|правящая партия|選挙で[与党]が勝った。|Saylovda hukmron partiya g'olib bo'ldi.|На выборах победила правящая партия.|2
+確保|かくほ|ta'minlab qo'yish, band qilish|обеспечение, резервирование|早く行って席を[確保]した。|Erta borib joy band qildim.|Я пришёл пораньше и занял место.|2
+スピード違反|スピードいはん|tezlikni oshirish|превышение скорости|[スピード違反]で罰金を取られた。|Tezlikni oshirib, jarima to'ladim.|Меня оштрафовали за превышение скорости.|2
 # Tabiat va ekologiya
 環境|かんきょう|atrof-muhit, sharoit|окружающая среда, условия|[環境]を守るために、ごみを減らそう。|Atrof-muhitni asrash uchun chiqindini kamaytiraylik.|Давайте сокращать отходы ради охраны среды.|3
 地震|じしん|zilzila|землетрясение|日本は[地震]が多い国だ。|Yaponiya zilzila ko'p bo'ladigan mamlakat.|Япония — страна, где часто бывают землетрясения.|4
@@ -1321,6 +1616,72 @@ const RAW = `
 天|てん|osmon, samo|небо, небеса|縁組は[天]でなされる。|Nikoh ko'kda bitiladi.|Браки заключаются на небесах.|1
 岸|きし|qirg'oq|берег|彼らはその船を[岸]にあげた。|Ular kemani qirg'oqqa chiqardi.|Они вытащили судно на берег.|3
 獲物|えもの|o'lja|добыча|ワシは[獲物]めがけて急降下した。|Burgut o'ljasiga tashlandi.|Орёл спикировал на добычу.|1
+明ける|あける|(tong) otmoq, (davr) tugamoq|рассветать; заканчиваться (о периоде)|もうすぐ夜が[明ける]。|Hademay tong otadi.|Скоро рассветёт.|2
+稲|いね|sholi|рис (растение)|秋に[稲]を刈る。|Kuzda sholi o'riladi.|Осенью жнут рис.|2
+植える|うえる|ekmoq, o'tqazmoq|сажать (растение)|庭に桜の木を[植えた]。|Hovliga olcha daraxti ekdim.|Я посадил в саду сакуру.|2
+薄暗い|うすぐらい|nim qorong'i, g'ira-shira|полутёмный|[薄暗い]部屋で本を読むな。|Nim qorong'i xonada kitob o'qima.|Не читай в полутёмной комнате.|2
+えさ|えさ|yem, xo'rak|корм, приманка|鳥に[えさ]をやらないでください。|Qushlarga yem bermang.|Не кормите птиц.|2
+沖|おき|ochiq dengiz (qirg'oqdan uzoq)|открытое море|船が[沖]に出た。|Kema ochiq dengizga chiqdi.|Судно вышло в открытое море.|2
+雄|おす|erkak (hayvon)|самец|この犬は[雄]です。|Bu it erkak.|Эта собака — самец.|2
+及ぼす|およぼす|(ta'sir) ko'rsatmoq, yetkazmoq|оказывать (влияние)|たばこは健康に影響を[及ぼす]。|Chekish sog'liqqa ta'sir ko'rsatadi.|Курение влияет на здоровье.|2
+開花|かいか|gullash, ochilish|цветение, расцвет|桜の[開花]は来週です。|Sakura kelasi hafta gullaydi.|Сакура зацветёт на следующей неделе.|2
+回収|かいしゅう|yig'ib olish, qaytarib olish|сбор, изъятие|ごみの[回収]は月曜日です。|Chiqindi dushanba kuni yig'iladi.|Мусор собирают по понедельникам.|2
+花粉|かふん|gul changi|пыльца|[花粉]で目がかゆい。|Gul changidan ko'zim qichiyapti.|От пыльцы чешутся глаза.|2
+環境破壊|かんきょうはかい|atrof-muhitni buzish (〜破壊: buzish)|разрушение окружающей среды|開発による[環境破壊]が問題だ。|Qurilish tufayli tabiat buzilishi muammo.|Разрушение среды из-за застройки — проблема.|2
+環境保護|かんきょうほご|atrof-muhitni asrash (〜保護: asrash)|охрана окружающей среды|[環境保護]の活動に参加する。|Tabiatni asrash harakatida qatnashaman.|Участвую в деятельности по охране среды.|2
+危害|きがい|zarar, shikast|вред|この犬は人に[危害]を加えない。|Bu it odamga zarar yetkazmaydi.|Эта собака не причинит людям вреда.|2
+気候変動|きこうへんどう|iqlim o'zgarishi|изменение климата|[気候変動]が農業に影響する。|Iqlim o'zgarishi dehqonchilikka ta'sir qiladi.|Изменение климата влияет на сельское хозяйство.|2
+茎|くき|poya|стебель|花の[茎]を切る。|Gulning poyasini kesaman.|Срезаю стебель цветка.|2
+クマ|クマ|ayiq|медведь|山で[クマ]に会った。|Tog'da ayiqqa duch keldim.|В горах я встретил медведя.|2
+暮れる|くれる|qorong'i tushmoq, (yil) tugamoq|темнеть; кончаться (о годе)|冬は日が[暮れる]のが早い。|Qishda qorong'i erta tushadi.|Зимой рано темнеет.|2
+下水道|げすいどう|kanalizatsiya|канализация|[下水道]の工事をしている。|Kanalizatsiya qurilyapti.|Ведутся работы на канализации.|2
+公害|こうがい|sanoat ifloslanishi|загрязнение среды (промышленное)|工場の[公害]が問題になった。|Zavod ifloslantirishi muammo bo'ldi.|Загрязнение от завода стало проблемой.|2
+高気圧|こうきあつ|yuqori atmosfera bosimi|антициклон|[高気圧]に覆われて晴れる。|Yuqori bosim tufayli havo ochiq bo'ladi.|Из-за антициклона будет ясно.|2
+凍える|こごえる|sovuqdan qotmoq|окоченеть, мёрзнуть|手が[凍えて]字が書けない。|Qo'lim muzlab yoza olmayapman.|Руки окоченели, не могу писать.|2
+砂漠化|さばくか|cho'lga aylanish|опустынивание|この地域は[砂漠化]が進んでいる。|Bu hudud cho'lga aylanib boryapti.|В этом регионе идёт опустынивание.|2
+自然環境|しぜんかんきょう|tabiiy muhit|природная среда|豊かな[自然環境]を守る。|Boy tabiatni asraymiz.|Бережём богатую природную среду.|2
+自然保護|しぜんほご|tabiatni muhofaza qilish|охрана природы|[自然保護]の団体に入った。|Tabiatni muhofaza qilish tashkilotiga kirdim.|Я вступил в организацию по охране природы.|2
+自然破壊|しぜんはかい|tabiatni vayron qilish|разрушение природы|道路工事が[自然破壊]につながる。|Yo'l qurilishi tabiatni vayron qiladi.|Строительство дорог разрушает природу.|2
+地盤|じばん|yer, zamin (asos)|грунт, основание|この土地は[地盤]が弱い。|Bu yerning zamini bo'sh.|Здесь слабый грунт.|2
+深刻化|しんこくか|jiddiylashish|обострение|人手不足が[深刻化]している。|Ishchi yetishmasligi jiddiylashyapti.|Нехватка кадров обостряется.|2
+森林|しんりん|o'rmon|лес|[森林]が年々減っている。|O'rmonlar yildan-yilga kamayyapti.|Лесов с каждым годом меньше.|2
+砂|すな|qum|песок|靴に[砂]が入った。|Poyabzalimga qum kirdi.|В обувь попал песок.|3
+整備|せいび|ta'mirlab sozlash|техобслуживание, обустройство|車を[整備]に出す。|Mashinani sozlashga beraman.|Отдаю машину на техобслуживание.|2
+大気汚染|たいきおせん|havo ifloslanishi|загрязнение воздуха|[大気汚染]で空が白い。|Havo iflosligidan osmon oqarib turibdi.|Из-за смога небо белёсое.|2
+滝|たき|sharshara|водопад|山の中に大きな[滝]がある。|Tog' ichida katta sharshara bor.|В горах есть большой водопад.|2
+地下水|ちかすい|yer osti suvi|подземные воды|[地下水]をくみ上げる。|Yer osti suvini chiqaramiz.|Выкачиваем подземную воду.|2
+地球温暖化|ちきゅうおんだんか|global isish|глобальное потепление|[地球温暖化]を防ごう。|Global isishning oldini olaylik.|Остановим глобальное потепление.|2
+つぼみ|つぼみ|g'uncha|бутон|桜の[つぼみ]がふくらんだ。|Sakura g'unchalari bo'rtdi.|Бутоны сакуры набухли.|2
+なだらか|なだらか|yotiq, qiya emas|пологий|[なだらか]な坂を上る。|Yotiq qiyalikdan chiqaman.|Поднимаюсь по пологому склону.|2
+二酸化炭素|にさんかたんそ|karbonat angidrid|углекислый газ|[二酸化炭素]を減らす。|Karbonat angidridni kamaytiramiz.|Сокращаем выбросы углекислого газа.|2
+日本列島|にほんれっとう|Yaponiya orollari|Японский архипелаг|[日本列島]は南北に長い。|Yaponiya orollari shimoldan janubga cho'zilgan.|Японский архипелаг вытянут с севера на юг.|2
+鶏|にわとり|tovuq|курица|庭で[鶏]を飼っている。|Hovlida tovuq boqaman.|Держу во дворе кур.|2
+排出量|はいしゅつりょう|chiqarilish miqdori|объём выбросов|ガスの[排出量]を減らす。|Gaz chiqarish miqdorini kamaytiramiz.|Сокращаем объём выбросов газа.|2
+発芽|はつが|unib chiqish|прорастание|種が[発芽]した。|Urug' unib chiqdi.|Семя проросло.|2
+初霜|はつしも|birinchi qirov|первый иней|今朝、[初霜]が降りた。|Bugun ertalab birinchi qirov tushdi.|Сегодня утром выпал первый иней.|2
+初雪|はつゆき|birinchi qor|первый снег|昨日、[初雪]が降った。|Kecha birinchi qor yog'di.|Вчера выпал первый снег.|2
+繁殖|はんしょく|ko'payish|размножение|細菌が[繁殖]する。|Bakteriyalar ko'payadi.|Бактерии размножаются.|2
+半島|はんとう|yarimorol|полуостров|伊豆[半島]を旅行した。|Izu yarimorolida sayohat qildim.|Я путешествовал по полуострову Идзу.|2
+ヒヨコ|ヒヨコ|jo'ja|цыплёнок|卵から[ヒヨコ]が生まれた。|Tuxumdan jo'ja chiqdi.|Из яйца вылупился цыплёнок.|2
+品種|ひんしゅ|nav, zot|сорт, порода|新しい[品種]の米を作る。|Yangi navli guruch yetishtiraman.|Выращиваю рис нового сорта.|2
+ふもと|ふもと|tog' etagi|подножие горы|山の[ふもと]に村がある。|Tog' etagida qishloq bor.|У подножия горы есть деревня.|2
+古新聞|ふるしんぶん|eski gazeta (古〜: eski)|старые газеты|[古新聞]をひもで縛る。|Eski gazetalarni bog'layman.|Связываю старые газеты.|2
+ペットボトル|ペットボトル|plastik idish|пластиковая бутылка|[ペットボトル]をリサイクルする。|Plastik idishni qayta ishlashga beraman.|Сдаю пластиковые бутылки в переработку.|2
+変動|へんどう|tebranish, o'zgarish|колебание, изменение|株の値段が[変動]する。|Aksiya narxi o'zgarib turadi.|Цены акций колеблются.|2
+盆地|ぼんち|soylik, havza|котловина|京都は[盆地]で夏が暑い。|Kioto soylikda, yozi issiq.|Киото лежит в котловине, лето там жаркое.|2
+見誤る|みあやまる|adashib boshqacha ko'rmoq|принять за другое, ошибиться|信号を[見誤って]事故になった。|Svetoforni adashtirib, halokat bo'ldi.|Он не так понял сигнал, и случилась авария.|2
+見下ろす|みおろす|yuqoridan pastga qaramoq|смотреть сверху вниз|山の上から町を[見下ろす]。|Tog' ustidan shaharga qarayman.|Смотрю на город с вершины горы.|2
+岬|みさき|burun (quruqlikning dengizga chiqqan joyi)|мыс|[岬]から海を眺める。|Burundan dengizga qarayman.|Смотрю на море с мыса.|2
+湖|みずうみ|ko'l|озеро|[湖]で魚を釣る。|Ko'lda baliq tutaman.|Ловлю рыбу на озере.|3
+見分ける|みわける|farqlamoq, ajratmoq|различать|本物と偽物を[見分ける]。|Asl bilan soxtani ajrataman.|Отличаю подлинник от подделки.|2
+雌|めす|urg'ochi|самка|この猫は[雌]です。|Bu mushuk urg'ochi.|Эта кошка — самка.|2
+有害|ゆうがい|zararli|вредный|[有害]なガスが出ている。|Zararli gaz chiqyapti.|Выделяется вредный газ.|2
+リサイクル|リサイクル|qayta ishlash|переработка|紙を[リサイクル]する。|Qog'ozni qayta ishlashga beramiz.|Перерабатываем бумагу.|2
+わく|わく|qaynamoq; otilib chiqmoq|закипеть; бить ключом|お湯が[わいた]。|Suv qaynadi.|Вода закипела.|3
+飼育|しいく|hayvon boqish|разведение, содержание (животных)|動物園でパンダを[飼育]している。|Hayvonot bog'ida panda boqiladi.|В зоопарке содержат панду.|2
+シーズン|シーズン|mavsum|сезон|今はスキーの[シーズン]だ。|Hozir chang'i mavsumi.|Сейчас лыжный сезон.|2
+杉|すぎ|yapon kedri (kriptomeriya)|криптомерия, японский кедр|山には[杉]の木が多い。|Tog'da kriptomeriya ko'p.|В горах много криптомерий.|2
+まぶしい|まぶしい|ko'zni qamashtiradigan|слепящий, яркий|太陽が[まぶしい]。|Quyosh ko'zni qamashtiryapti.|Солнце слепит глаза.|2
 # Transport va sayohat
 渋滞|じゅうたい|tirbandlik|пробка (на дороге)|[渋滞]で一時間も遅れた。|Tirbandlik tufayli bir soat kechikdim.|Из-за пробки я опоздал на целый час.|3
 往復|おうふく|borib-kelish|туда и обратно|東京までの[往復]切符を買った。|Tokiogacha borib-kelish chiptasini oldim.|Я купил билет до Токио туда и обратно.|2
@@ -1393,6 +1754,37 @@ const RAW = `
 着陸|ちゃくりく|qo'nish|посадка (самолёта)|飛行機は無事[着陸した]。|Samolyot eson-omon qo'ndi.|Самолёт благополучно приземлился.|1
 宿泊|しゅくはく|tunash, joylashish|ночлег, проживание|６人[宿泊]させて欲しい。|Olti kishi tunamoqchi edik.|Мы хотели бы остановиться вшестером.|3
 発車|はっしゃ|jo'nash (transport)|отправление|バスは五分後に[発車]します。|Avtobus besh daqiqadan keyin jo'naydi.|Автобус отправляется через пять минут.|3
+大通り|おおどおり|katta ko'cha|большая улица, проспект|[大通り]に出ると駅が見える。|Katta ko'chaga chiqsangiz, bekat ko'rinadi.|Выйдете на проспект — увидите станцию.|2
+回数券|かいすうけん|bir necha martalik chipta (〜券: chipta)|билет на несколько поездок|[回数券]を買うと安い。|Ko'p martalik chipta olsangiz arzon.|Билет на несколько поездок выгоднее.|2
+下車|げしゃ|(poyezddan) tushish|высадка|次の駅で[下車]する。|Keyingi bekatda tushaman.|Выхожу на следующей станции.|2
+航空券|こうくうけん|samolyot chiptasi|авиабилет|ネットで[航空券]を予約した。|Internetda samolyot chiptasini band qildim.|Я забронировал авиабилет в интернете.|2
+高速バス|こうそくバス|shaharlararo tez avtobus|скоростной автобус|[高速バス]で東京へ行く。|Tokioga tez avtobusda boraman.|Еду в Токио на скоростном автобусе.|2
+交通機関|こうつうきかん|transport vositalari (〜機関: tizim)|транспорт|雪で[交通機関]が止まった。|Qordan transport to'xtadi.|Из-за снега остановился транспорт.|2
+指定|してい|belgilash, ko'rsatish|указание, назначение|[指定]の場所に集まってください。|Belgilangan joyda to'planing.|Соберитесь в указанном месте.|2
+乗車|じょうしゃ|(poyezdga) chiqish|посадка (в транспорт)|並んでご[乗車]ください。|Navbat bilan chiqing.|Садитесь в порядке очереди.|2
+税関|ぜいかん|bojxona|таможня|空港の[税関]を通る。|Aeroport bojxonasidan o'taman.|Прохожу таможню в аэропорту.|2
+発つ|たつ|yo'lga chiqmoq|отбыть, отправиться|明日の朝、東京を[発つ]。|Ertaga ertalab Tokiodan jo'nayman.|Завтра утром выезжаю из Токио.|2
+団体競技|だんたいきょうぎ|jamoaviy sport (団体〜: jamoa)|командный вид спорта|サッカーは[団体競技]だ。|Futbol — jamoaviy sport.|Футбол — командный вид спорта.|2
+団体旅行|だんたいりょこう|guruh sayohati|групповая поездка|[団体旅行]は安くて楽だ。|Guruh sayohati arzon va oson.|Групповой тур дешёвый и удобный.|2
+定員|ていいん|belgilangan o'rin soni|лимит мест|このバスの[定員]は五十人だ。|Bu avtobus ellik kishilik.|Вместимость автобуса пятьдесят человек.|2
+停車|ていしゃ|(transport) to'xtashi|остановка (транспорта)|急行はこの駅に[停車]しません。|Tezyurar poyezd bu bekatda to'xtamaydi.|Экспресс на этой станции не останавливается.|2
+出迎える|でむかえる|kutib olmoq|встречать|空港で友人を[出迎えた]。|Aeroportda do'stimni kutib oldim.|Я встретил друга в аэропорту.|2
+都心|としん|shahar markazi|центр столицы|[都心]は家賃が高い。|Shahar markazida ijara qimmat.|В центре города высокая аренда.|2
+日程|にってい|kun tartibi, jadval|расписание по дням|旅行の[日程]が決まった。|Sayohat kunlari belgilandi.|Определено расписание поездки.|2
+売店|ばいてん|kiosk, do'koncha|киоск|駅の[売店]で水を買う。|Bekat do'konchasidan suv olaman.|Покупаю воду в станционном киоске.|2
+パスポート|パスポート|pasport|паспорт|空港で[パスポート]を見せる。|Aeroportda pasport ko'rsataman.|Показываю паспорт в аэропорту.|3
+広場|ひろば|maydon|площадь|駅前の[広場]で待ち合わせる。|Bekat oldidagi maydonda uchrashamiz.|Встречаемся на площади у станции.|2
+踏切|ふみきり|temir yo'l kesishmasi|железнодорожный переезд|[踏切]で電車を待つ。|Kesishmada poyezd o'tishini kutaman.|Жду поезд на переезде.|2
+プラン|プラン|reja|план|旅行の[プラン]を立てる。|Sayohat rejasini tuzaman.|Составляю план поездки.|2
+別荘|べっそう|dala hovli|дача|夏は山の[別荘]で過ごす。|Yozni tog'dagi dala hovlida o'tkazamiz.|Лето проводим на даче в горах.|2
+ホーム|ホーム|perron|платформа|[ホーム]で電車を待つ。|Perronda poyezd kutaman.|Жду поезд на платформе.|3
+待ち合わせる|まちあわせる|kelishib uchrashmoq|встретиться по договорённости|駅で友達と[待ち合わせる]。|Do'stim bilan bekatda uchrashaman.|Встречаюсь с другом на станции.|2
+回る|まわる|aylanmoq|вращаться, обходить|月は地球の周りを[回る]。|Oy Yer atrofida aylanadi.|Луна вращается вокруг Земли.|3
+名所|めいしょ|diqqatga sazovor joy|достопримечательность|京都の[名所]を回る。|Kiotoning diqqatga sazovor joylarini aylanaman.|Объезжаю достопримечательности Киото.|2
+巡る|めぐる|aylanib chiqmoq|объезжать, обходить|温泉を[巡る]旅に出た。|Issiq buloqlarni aylanish sayohatiga chiqdim.|Я отправился в тур по горячим источникам.|2
+免税店|めんぜいてん|bojsiz do'kon|магазин дьюти-фри|空港の[免税店]で香水を買った。|Aeroportdagi bojsiz do'kondan atir oldim.|Я купил духи в дьюти-фри.|2
+モノレール|モノレール|monorels|монорельс|空港まで[モノレール]で行く。|Aeroportgacha monorelsda boraman.|Еду в аэропорт на монорельсе.|2
+ラッシュアワー|ラッシュアワー|tig'iz vaqt|час пик|[ラッシュアワー]を避けて出かける。|Tig'iz vaqtdan qochib chiqaman.|Выезжаю, избегая часа пик.|2
 # Uy va kundalik hayot
 家賃|やちん|ijara haqi|арендная плата|東京は[家賃]がとても高い。|Tokioda ijara haqi juda qimmat.|В Токио очень высокая арендная плата.|3
 引っ越す|ひっこす|ko'chmoq (uyni)|переезжать|来週、新しいアパートに[引っ越す]。|Kelasi hafta yangi kvartiraga ko'chaman.|На следующей неделе я переезжаю в новую квартиру.|4
@@ -1461,6 +1853,41 @@ const RAW = `
 ぶらぶら|ぶらぶら|bekor sayr qilib|слоняясь, гуляя|暇潰しに街を[ぶらぶら]した。|Vaqt o'tkazish uchun shaharda sayr qildim.|Я слонялся по городу, чтобы убить время.|1
 処分|しょぶん|yo'q qilish, chiqarib tashlash|избавление, утилизация|古いコートを[処分した]。|Eski paltoni tashlab yubordim.|Я избавился от старого пальто.|1
 余暇|よか|bo'sh vaqt|досуг|ユリコは[余暇]に花を生ける。|Yuriko bo'sh vaqtida gul bezaydi.|Юрико на досуге занимается икебаной.|1
+暴れる|あばれる|to'polon qilmoq, quturmoq|буянить, бушевать|酔った客が店で[暴れた]。|Mast mijoz do'konda to'polon qildi.|Пьяный клиент буянил в магазине.|2
+編む|あむ|to'qimoq|вязать, плести|母がセーターを[編んで]くれた。|Onam menga sviter to'qib berdi.|Мама связала мне свитер.|2
+おんぶ|おんぶ|orqasiga opichlash|нести на спине|父は子供を[おんぶ]した。|Ota bolani opichlab oldi.|Отец понёс ребёнка на спине.|2
+加熱|かねつ|qizdirish|нагревание|よく[加熱]して食べてください。|Yaxshi qizdirib yeng.|Перед едой хорошо прогрейте.|2
+かび|かび|mog'or|плесень|パンに[かび]が生えた。|Non mog'orlab qoldi.|Хлеб заплесневел.|2
+構う|かまう|e'tibor bermoq, parvo qilmoq|обращать внимание, заботиться|私に[構わないで]ください。|Menga e'tibor bermang.|Не обращайте на меня внимания.|2
+柄|がら|gul, naqsh (matoda)|узор, рисунок (ткани)|花の[柄]のスカートを買った。|Gulli yubka sotib oldim.|Я купила юбку с цветочным узором.|2
+着せる|きせる|kiydirmoq|одевать (кого-то)|子供にコートを[着せた]。|Bolaga palto kiydirdim.|Я надел на ребёнка пальто.|2
+毛糸|けいと|jun ip|шерстяная пряжа|[毛糸]で帽子を編む。|Jun ipdan qalpoq to'qiyman.|Вяжу шапку из шерсти.|2
+焦がす|こがす|kuydirib qo'ymoq|подпалить, пережечь|魚を[焦がして]しまった。|Baliqni kuydirib qo'ydim.|Я пережарил рыбу до черноты.|2
+こぼす|こぼす|to'kib yubormoq|пролить, рассыпать|コーヒーを[こぼした]。|Qahvani to'kib yubordim.|Я пролил кофе.|2
+こぼれる|こぼれる|to'kilmoq|проливаться|涙が[こぼれた]。|Ko'z yoshim to'kildi.|Слёзы полились.|2
+献立|こんだて|taomnoma, menyu|меню (план блюд)|夕食の[献立]を考える。|Kechki ovqatga nima pishirishni o'ylayman.|Обдумываю меню ужина.|2
+しま模様|しまもよう|yo'l-yo'l naqsh|полосатый узор|[しま模様]のシャツを着る。|Yo'l-yo'l ko'ylak kiyaman.|Ношу полосатую рубашку.|2
+しわ|しわ|ajin; g'ijim|морщина; складка|シャツの[しわ]を伸ばす。|Ko'ylakning g'ijimini tekislayman.|Разглаживаю складки на рубашке.|2
+炊事|すいじ|oshxona ishi|приготовление пищи|夫が[炊事]を担当する。|Oshxona ishi erimning zimmasida.|За готовку отвечает муж.|2
+栓|せん|tiqin|пробка, затычка|ワインの[栓]を抜く。|Vino tiqinini ochaman.|Откупориваю вино.|2
+ぞうきん|ぞうきん|pol yoki stol artadigan latta|тряпка (для уборки)|[ぞうきん]で床をふく。|Latta bilan pol artaman.|Протираю пол тряпкой.|2
+倉庫|そうこ|ombor|склад|荷物を[倉庫]にしまう。|Yukni omborga qo'yaman.|Убираю груз на склад.|2
+炊く|たく|(guruch) pishirmoq|варить (рис)|毎朝ご飯を[炊く]。|Har tong guruch pishiraman.|Каждое утро варю рис.|2
+だっこ|だっこ|qo'lga olib ko'tarish|взять на руки|赤ちゃんを[だっこ]する。|Chaqaloqni qo'lga olaman.|Беру малыша на руки.|2
+縮む|ちぢむ|kirishmoq, qisqarmoq|сжиматься, садиться (о ткани)|洗ったらセーターが[縮んだ]。|Yuvsam, sviter kirishib qoldi.|После стирки свитер сел.|2
+つるす|つるす|osmoq, osib qo'ymoq|подвесить|窓に風鈴を[つるす]。|Derazaga qo'ng'iroqcha osaman.|Подвешиваю колокольчик на окно.|2
+溶かす|とかす|eritmoq|растопить, растворить|バターを[溶かして]混ぜる。|Sariyog'ni eritib aralashtiraman.|Растапливаю масло и смешиваю.|2
+どける|どける|chetga olib qo'ymoq|убрать в сторону|その荷物を[どけて]ください。|O'sha yukni chetga oling.|Уберите этот багаж в сторону.|2
+なでる|なでる|silamoq|гладить (рукой)|猫の頭を[なでる]。|Mushukning boshini silayman.|Глажу кошку по голове.|2
+熱する|ねっする|qizdirmoq|нагревать|フライパンを[熱して]油を入れる。|Tovani qizdirib yog' solaman.|Нагреваю сковороду и лью масло.|2
+ふきん|ふきん|idish artadigan sochiq|кухонное полотенце|[ふきん]で皿をふく。|Sochiq bilan likop artaman.|Вытираю тарелки полотенцем.|2
+ふく|ふく|artmoq|вытирать|テーブルを[ふいて]ください。|Stolni arting.|Вытрите стол.|3
+ほうき|ほうき|supurgi|метла|[ほうき]で庭を掃く。|Hovlini supuraman.|Подметаю двор метлой.|2
+水玉模様|みずたまもよう|nuqta-nuqta naqsh (〜模様: naqsh)|узор в горошек|[水玉模様]の傘を買った。|Nuqta-nuqta gulli soyabon oldim.|Я купил зонт в горошек.|2
+蒸す|むす|bug'da pishirmoq; dim bo'lmoq|готовить на пару|野菜を[蒸して]食べる。|Sabzavotni bug'da pishirib yeyman.|Ем овощи, приготовленные на пару.|2
+ゆでる|ゆでる|suvda qaynatib pishirmoq|варить в воде|卵を十分[ゆでる]。|Tuxumni o'n daqiqa qaynataman.|Варю яйцо десять минут.|2
+仕上がる|しあがる|bitmoq, tayyor bo'lmoq|быть законченным|レポートが[仕上がった]。|Hisobot bitdi.|Отчёт готов.|2
+模様|もよう|naqsh, gul|узор|きれいな[模様]の皿を買った。|Chiroyli naqshli likop oldim.|Я купил тарелку с красивым узором.|2
 # Muhim fe'llar
 比べる|くらべる|solishtirmoq|сравнивать|二つの商品を[比べて]みた。|Ikkita mahsulotni solishtirib ko'rdim.|Я сравнил два товара.|4
 続ける|つづける|davom ettirmoq|продолжать|毎日少しずつ[続ける]ことが大切だ。|Har kuni oz-ozdan davom ettirish muhim.|Важно продолжать каждый день понемногу.|4
@@ -1700,6 +2127,108 @@ const RAW = `
 塞ぐ|ふさぐ|to'smoq, berkitmoq|преграждать, закрывать|嵐の後、道路は倒れた木で[塞がれた]。|Bo'rondan keyin yo'lni yiqilgan daraxtlar to'sib qoldi.|После бури дорогу преградили упавшие деревья.|2
 見上げる|みあげる|yuqoriga qaramoq|смотреть вверх|彼女はその高い木を[見上げました]。|U baland daraxtga qaradi.|Она посмотрела вверх на то высокое дерево.|2
 揃える|そろえる|to'plab tayyorlamoq, tekislamoq|собирать полностью, выравнивать|インコを飼うために必要なものを[揃えましょう]。|To'tiqush boqish uchun kerakli narsalarni yig'aylik.|Давайте подготовим всё нужное для содержания попугайчика.|3
+遊び回る|あそびまわる|o'ynab yurmoq, sang'imoq|гулять, развлекаться повсюду|夏休みは毎日[遊び回って]いた。|Yozgi ta'tilda har kuni o'ynab yurdim.|На летних каникулах я каждый день гулял.|2
+温め直す|あたためなおす|qayta isitmoq|разогреть заново|スープを[温め直しましょう]。|Sho'rvani qayta isitaylik.|Давайте разогреем суп.|2
+あてはめる|あてはめる|(qoidaga) moslab qo'llamoq|применить (к случаю), подставить|自分の場合に[あてはめて]考える。|O'z holimga solib ko'raman.|Примеряю это на свой случай.|2
+歩き出す|あるきだす|yura boshlamoq|пойти, зашагать|赤ちゃんが急に[歩き出した]。|Chaqaloq birdan yura boshladi.|Малыш вдруг пошёл.|2
+歩き回る|あるきまわる|kezib yurmoq|расхаживать, бродить|一日中、町を[歩き回った]。|Kun bo'yi shaharni kezib yurdim.|Я весь день бродил по городу.|2
+言い合う|いいあう|aytishmoq, tortishmoq|спорить, обмениваться мнениями|意見を[言い合う]のは大切だ。|Bir-biriga fikr bildirish muhim.|Важно обмениваться мнениями.|2
+言い出す|いいだす|birinchi bo'lib aytmoq|заговорить первым, предложить|誰が[言い出した]の？|Buni birinchi bo'lib kim aytdi?|Кто это первый предложил?|2
+痛み出す|いたみだす|og'riy boshlamoq|заболеть (начать болеть)|急におなかが[痛み出した]。|Birdan qornim og'riy boshladi.|Вдруг заболел живот.|2
+色違い|いろちがい|rangi boshqacha xili|другая расцветка|これの[色違い]はありますか。|Buning boshqa rangi bormi?|Есть такой же другого цвета?|2
+色遣い|いろづかい|rang tanlash, rang ishlatish|использование цвета|この絵は[色遣い]が美しい。|Bu rasmda ranglar chiroyli ishlatilgan.|В этой картине прекрасно использован цвет.|2
+受け持つ|うけもつ|mas'uliyatini olmoq, rahbar bo'lmoq|вести, отвечать за|三年生のクラスを[受け持って]いる。|Uchinchi sinfga rahbarlik qilaman.|Я веду третий класс.|2
+歌い出す|うたいだす|kuylay boshlamoq|запеть|みんなが急に[歌い出した]。|Hamma birdan kuylay boshladi.|Все вдруг запели.|2
+打ち合わせる|うちあわせる|oldindan kelishib olmoq|договариваться заранее|日程を電話で[打ち合わせた]。|Kunlarni telefonda kelishib oldik.|Мы согласовали график по телефону.|2
+訴えかける|うったえかける|murojaat qilmoq, qalbiga yetib bormoq|взывать, обращаться|この歌は心に[訴えかけて]くる。|Bu qo'shiq qalbga yetib boradi.|Эта песня взывает к сердцу.|2
+追い越す|おいこす|quvib o'tmoq|обогнать|トラックがバスを[追い越した]。|Yuk mashinasi avtobusni quvib o'tdi.|Грузовик обогнал автобус.|2
+追い出す|おいだす|haydab chiqarmoq|выгнать|猫を部屋から[追い出した]。|Mushukni xonadan haydab chiqardim.|Я выгнал кошку из комнаты.|2
+追い付く|おいつく|yetib olmoq|догнать|走って友達に[追い付いた]。|Yugurib do'stimga yetib oldim.|Я бегом догнал друга.|2
+怒り出す|おこりだす|birdan jahli chiqmoq|рассердиться вдруг|父が突然[怒り出した]。|Otam birdan jahl qila boshladi.|Отец вдруг рассердился.|2
+抑える|おさえる|tiymoq, bosib turmoq|сдерживать, подавлять|怒りを[抑えて]話した。|Jahlimni bosib gapirdim.|Я говорил, сдерживая гнев.|2
+解決済み|かいけつずみ|hal qilingan (〜済み: ... bo'lgan)|уже решённый|その問題は[解決済み]です。|Bu muammo hal qilingan.|Эта проблема уже решена.|2
+顔つき|かおつき|yuz ifodasi, bashara|выражение лица, черты|真剣な[顔つき]で話した。|Jiddiy yuz bilan gapirdi.|Он говорил с серьёзным лицом.|2
+書き直す|かきなおす|qayta yozmoq|переписать|作文を[書き直した]。|Inshoni qayta yozdim.|Я переписал сочинение.|2
+駆け込む|かけこむ|yugurib kirmoq|вбежать|閉まる直前に電車に[駆け込んだ]。|Eshik yopilishidan oldin poyezdga yugurib kirdim.|Я вбежал в поезд перед самым закрытием.|2
+貸し出す|かしだす|ijaraga bermoq, vaqtincha bermoq|выдавать (напрокат)|図書館は本を[貸し出す]。|Kutubxona kitob beradi.|Библиотека выдаёт книги.|2
+家族連れ|かぞくづれ|oilasi bilan kelganlar (〜連れ: ... bilan)|люди с семьёй|公園は[家族連れ]でにぎやかだ。|Bog' oilasi bilan kelganlardan gavjum.|В парке многолюдно от семей.|2
+傾く|かたむく|qiyshaymoq, og'moq|наклоняться|地震で家が[傾いた]。|Zilziladan uy qiyshayib qoldi.|От землетрясения дом накренился.|2
+金遣い|かねづかい|pul sarflash odati (〜遣い: ishlatish)|манера тратить деньги|兄は[金遣い]が荒い。|Akam pulni sovuradi.|Брат сорит деньгами.|2
+体つき|からだつき|qaddi-qomat|телосложение|彼はがっしりした[体つき]だ。|Uning qomati baquvvat.|У него крепкое телосложение.|2
+川沿い|かわぞい|daryo bo'yi (〜沿い: ... bo'ylab)|вдоль реки|[川沿い]の道を散歩する。|Daryo bo'yidagi yo'lda sayr qilaman.|Гуляю по дороге вдоль реки.|2
+考え直す|かんがえなおす|qayta o'ylab ko'rmoq|передумать, обдумать заново|もう一度[考え直して]ください。|Yana bir bor o'ylab ko'ring.|Подумайте ещё раз.|2
+崩す|くずす|buzmoq; (sog'liqni) yo'qotmoq; (pulni) maydalamoq|разрушить; подорвать; разменять|体調を[崩して]休んだ。|Sog'lig'im buzilib, dam oldim.|Я приболел и взял выходной.|2
+組み合わせる|くみあわせる|birlashtirmoq, moslab qo'shmoq|сочетать, комбинировать|二つの色を[組み合わせる]。|Ikki rangni birlashtiraman.|Сочетаю два цвета.|2
+暮らしぶり|くらしぶり|yashash tarzi (〜ぶり: tarz)|образ жизни|田舎の[暮らしぶり]を紹介する。|Qishloqdagi yashash tarzini ko'rsatamiz.|Рассказываем о деревенском образе жизни.|2
+計算違い|けいさんちがい|hisobda adashish (〜違い: xato)|ошибка в расчётах|[計算違い]でお金が足りない。|Hisobda adashib, pul yetmay qoldi.|Из-за ошибки в расчётах не хватает денег.|2
+言葉遣い|ことばづかい|gapirish odobi|манера речи|[言葉遣い]に気をつけなさい。|Gapingga ehtiyot bo'l.|Следи за своей речью.|2
+子供連れ|こどもづれ|bola bilan kelgan kishi|с ребёнком, с детьми|[子供連れ]の客が多い。|Bolasi bilan kelgan mijoz ko'p.|Много клиентов с детьми.|2
+殺し合う|ころしあう|bir-birini o'ldirmoq|убивать друг друга|人間が[殺し合う]戦争は悲しい。|Odamlar bir-birini o'ldiradigan urush — fojia.|Война, где люди убивают друг друга, — трагедия.|2
+探し回る|さがしまわる|hamma yoqdan qidirmoq|искать повсюду|鍵を[探し回った]。|Kalitni hamma yoqdan qidirdim.|Я повсюду искал ключ.|2
+差し引く|さしひく|chegirib tashlamoq|вычесть|給料から税金を[差し引く]。|Maoshdan soliq ushlab qolinadi.|Из зарплаты вычитают налоги.|2
+縛る|しばる|bog'lamoq|связывать|新聞をひもで[縛る]。|Gazetalarni ip bilan bog'layman.|Связываю газеты верёвкой.|2
+染み込む|しみこむ|shimilmoq|впитаться|味が肉に[染み込んで]いる。|Ta'm go'shtga singib ketgan.|Мясо пропиталось вкусом.|2
+染みる|しみる|shimilmoq; achishtirmoq|просачиваться; щипать|薬が傷に[染みる]。|Dori yarani achishtiryapti.|Лекарство щиплет рану.|2
+使用済み|しようずみ|ishlatib bo'lingan|использованный|[使用済み]の切手を集める。|Ishlatilgan markalarni yig'aman.|Собираю гашёные марки.|2
+信じ込む|しんじこむ|qattiq ishonib qolmoq|уверовать|彼は噂を[信じ込んで]いる。|U mish-mishga qattiq ishonib olgan.|Он искренне верит слухам.|2
+炊き上がる|たきあがる|(guruch) pishib bo'lmoq (〜上がる: bitmoq)|свариться (о рисе)|ご飯が[炊き上がった]。|Guruch pishdi.|Рис сварился.|2
+助け合う|たすけあう|bir-biriga yordam bermoq (〜合う: o'zaro)|помогать друг другу|困った時は[助け合おう]。|Qiyin paytda bir-birimizga yordam beraylik.|В беде давайте помогать друг другу.|2
+建て直す|たてなおす|qayta qurmoq (〜直す: qayta)|перестроить|古い家を[建て直した]。|Eski uyni buzib qayta qurdik.|Мы перестроили старый дом.|2
+黙り込む|だまりこむ|jim bo'lib qolmoq (〜込む: butunlay)|замолчать|彼は急に[黙り込んだ]。|U birdan jim bo'lib qoldi.|Он вдруг замолчал.|2
+つぶす|つぶす|ezmoq|раздавить|空き缶を足で[つぶす]。|Bo'sh bankani oyoq bilan ezaman.|Сминаю пустую банку ногой.|2
+詰め込む|つめこむ|tiqib joylamoq|втиснуть, набить|かばんに服を[詰め込んだ]。|Sumkaga kiyim tiqdim.|Я набил сумку одеждой.|2
+連れ出す|つれだす|tashqariga olib chiqmoq|вывести (на улицу)|祖母を散歩に[連れ出した]。|Buvimni sayrga olib chiqdim.|Я вывел бабушку на прогулку.|2
+出来上がる|できあがる|tayyor bo'lmoq|быть готовым|料理が[出来上がった]。|Ovqat tayyor bo'ldi.|Блюдо готово.|2
+出来立て|できたて|yangi tayyorlangan, issiqqina|свежеприготовленный|[出来立て]のパンはおいしい。|Yangi yopilgan non mazali.|Свежеиспечённый хлеб вкусный.|2
+問いかける|といかける|savol bilan murojaat qilmoq|обратиться с вопросом|先生が学生に[問いかけた]。|O'qituvchi talabalarga savol berdi.|Преподаватель обратился к студентам с вопросом.|2
+登録済み|とうろくずみ|ro'yxatdan o'tgan|уже зарегистрирован|この番号は[登録済み]です。|Bu raqam ro'yxatdan o'tgan.|Этот номер уже зарегистрирован.|2
+通りかかる|とおりかかる|yonidan o'tib qolmoq|проходить мимо|店の前を[通りかかった]。|Do'kon oldidan o'tib qoldim.|Я проходил мимо магазина.|2
+溶く|とく|suvda aralashtirmoq, eritmoq|развести (в жидкости)|小麦粉を水で[溶く]。|Unni suvda qoraman.|Развожу муку водой.|2
+飛び回る|とびまわる|uchib yurmoq; tinmay kezmoq|летать; носиться|社長は世界中を[飛び回って]いる。|Direktor dunyoni kezib yuribdi.|Директор летает по всему миру.|2
+捕らえる|とらえる|tutmoq, ushlamoq|поймать|警察が犯人を[捕らえた]。|Politsiya jinoyatchini tutdi.|Полиция поймала преступника.|2
+とらえる|とらえる|anglamoq; rom etmoq|уловить, ухватить|話の要点を[とらえる]。|Gapning mag'zini ilg'ayman.|Улавливаю суть разговора.|2
+取り入れる|とりいれる|joriy qilmoq, qabul qilmoq|внедрить, перенять|新しい方法を[取り入れた]。|Yangi usulni joriy qildik.|Мы внедрили новый метод.|2
+取り替える|とりかえる|almashtirmoq|заменить|電池を[取り替えて]ください。|Batareyani almashtiring.|Замените батарейку.|2
+とれたて|とれたて|yangi uzilgan, yangi tutilgan|свежесобранный|[とれたて]の野菜を売っている。|Yangi uzilgan sabzavot sotilyapti.|Продают свежесобранные овощи.|2
+泣き出す|なきだす|yig'lab yubormoq|заплакать|子供が急に[泣き出した]。|Bola birdan yig'lab yubordi.|Ребёнок вдруг заплакал.|2
+逃げ回る|にげまわる|qochib yurmoq|бегать, скрываться|犯人は全国を[逃げ回った]。|Jinoyatchi butun mamlakat bo'ylab qochib yurdi.|Преступник скрывался по всей стране.|2
+にらむ|にらむ|o'qrayib qaramoq|сверлить взглядом|先生に[にらまれた]。|O'qituvchi menga o'qraydi.|Учитель сердито на меня посмотрел.|2
+抜き出す|ぬきだす|tanlab ajratib olmoq|выписать, извлечь|文から大切な言葉を[抜き出す]。|Gapdan muhim so'zlarni ajratib olaman.|Выписываю из текста важные слова.|2
+眠り込む|ねむりこむ|qattiq uxlab qolmoq|крепко заснуть|電車で[眠り込んで]しまった。|Poyezdda qattiq uxlab qolibman.|Я крепко заснул в поезде.|2
+走り回る|はしりまわる|yugurib yurmoq|бегать туда-сюда|犬が庭を[走り回る]。|It hovlida yugurib yuribdi.|Собака носится по двору.|2
+話しかける|はなしかける|gap qotmoq (〜かける: ...ga yo'naltirmoq)|заговорить (с кем-то)|知らない人に[話しかけられた]。|Notanish odam menga gap qotdi.|Со мной заговорил незнакомец.|2
+話し込む|はなしこむ|gapga berilib ketmoq|заговориться|友達と夜中まで[話し込んだ]。|Do'stim bilan yarim kechagacha gaplashib qoldik.|Мы с другом заговорились до полуночи.|2
+話し出す|はなしだす|gapira boshlamoq|начать говорить|彼女は静かに[話し出した]。|U sekin gapira boshladi.|Она тихо заговорила.|2
+話しぶり|はなしぶり|gapirish ohangi|манера говорить|彼の[話しぶり]では本当らしい。|Gapirishidan rostga o'xshaydi.|Судя по его тону, это правда.|2
+跳ねる|はねる|sakramoq|прыгать, подскакивать|ウサギがぴょんと[跳ねた]。|Quyon hop etib sakradi.|Кролик подпрыгнул.|2
+はねる|はねる|(mashina) urib ketmoq|сбить (машиной)|車が自転車を[はねた]。|Mashina velosipedni urib ketdi.|Машина сбила велосипед.|2
+はまる|はまる|joyiga tushmoq; mukkasidan ketmoq|подходить по размеру; увлечься|最近ゲームに[はまって]いる。|Keyingi paytda o'yinga mukkamdan ketganman.|В последнее время я увлёкся играми.|2
+引き受ける|ひきうける|zimmasiga olmoq|взять на себя|大事な仕事を[引き受けた]。|Muhim ishni zimmamga oldim.|Я взял на себя важную работу.|2
+引き止める|ひきとめる|ketishiga qo'ymaslik|удерживать|帰ろうとする客を[引き止めた]。|Ketmoqchi bo'lgan mehmonni olib qoldim.|Я удержал гостя, собравшегося уходить.|2
+引き取る|ひきとる|qabul qilib olmoq; asrab olmoq|забрать; взять на попечение|捨て犬を[引き取った]。|Tashlandiq itni asrab oldim.|Я взял к себе брошенную собаку.|2
+引っかかる|ひっかかる|ilinib qolmoq|зацепиться|シャツが木の枝に[引っかかった]。|Ko'ylagim shoxga ilinib qoldi.|Рубашка зацепилась за ветку.|2
+引っかける|ひっかける|ildirmoq|зацепить, повесить|くぎに服を[引っかけた]。|Kiyimimni mixga ildirib oldim.|Я зацепился одеждой за гвоздь.|2
+人違い|ひとちがい|birovga o'xshatib yuborish|обознаться|すみません、[人違い]でした。|Kechirasiz, adashtirib yuboribman.|Извините, я обознался.|2
+膨らむ|ふくらむ|shishmoq, bo'rtmoq|надуваться, набухать|パンが[膨らんだ]。|Non ko'tarildi.|Хлеб поднялся.|2
+ふさがる|ふさがる|to'silmoq, band bo'lmoq|быть закрытым, занятым|両手が[ふさがって]いる。|Ikki qo'lim band.|Обе руки заняты.|2
+混ぜ込む|まぜこむ|aralashtirib yubormoq|вмешать, примешать|生地に野菜を[混ぜ込む]。|Xamirga sabzavot qo'shib qoraman.|Вмешиваю овощи в тесто.|2
+見かける|みかける|ko'zi tushmoq|увидеть мельком|駅で先生を[見かけた]。|Bekatda o'qituvchimga ko'zim tushdi.|Я случайно увидел учителя на станции.|2
+見つめる|みつめる|tikilib qaramoq|пристально смотреть|母は私の顔を[見つめた]。|Onam yuzimga tikildi.|Мама пристально посмотрела мне в лицо.|2
+見つめ合う|みつめあう|bir-biriga tikilmoq|смотреть друг на друга|二人は静かに[見つめ合った]。|Ikkovi jimgina bir-biriga tikildi.|Они молча смотрели друг на друга.|2
+見直す|みなおす|qayta ko'rib chiqmoq|пересмотреть|計画を[見直す]必要がある。|Rejani qayta ko'rib chiqish kerak.|Нужно пересмотреть план.|2
+見習う|みならう|ibrat olmoq|брать пример|お姉さんを[見習いなさい]。|Opangdan ibrat ol.|Бери пример с сестры.|2
+見慣れる|みなれる|ko'zi o'rganmoq|привыкнуть (видеть)|[見慣れた]景色も今日で最後だ。|Ko'zim o'rgangan manzarani bugun oxirgi bor ko'ryapman.|Сегодня я в последний раз вижу привычный пейзаж.|2
+見回る|みまわる|aylanib nazorat qilmoq|обходить, патрулировать|警備員が夜、建物を[見回る]。|Qo'riqchi kechasi binoni aylanib chiqadi.|Охранник ночью обходит здание.|2
+持ち込む|もちこむ|olib kirmoq|пронести с собой|館内に飲み物を[持ち込まないで]ください。|Bino ichiga ichimlik olib kirmang.|Не проносите напитки в помещение.|2
+持ち出す|もちだす|olib chiqmoq|вынести|資料を外に[持ち出す]な。|Hujjatni tashqariga olib chiqma.|Не выноси документы.|2
+焼き立て|やきたて|yangi yopilgan, issiq (〜立て: endigina)|свежеиспечённый|[焼き立て]のパンを買った。|Yangi yopilgan non oldim.|Я купил свежеиспечённый хлеб.|2
+焼き上がる|やきあがる|pishib tayyor bo'lmoq|испечься|ケーキが[焼き上がった]。|Tort pishdi.|Торт испёкся.|2
+休み明け|やすみあけ|dam olishdan keyingi kun (〜明け: ...dan keyin)|после выходных|[休み明け]は仕事が多い。|Dam olishdan keyin ish ko'p bo'ladi.|После выходных много работы.|2
+読み直す|よみなおす|qayta o'qimoq|перечитать|手紙を三回[読み直した]。|Xatni uch marta qayta o'qidim.|Я трижды перечитал письмо.|2
+笑いかける|わらいかける|kulib qaramoq|улыбнуться (кому-то)|赤ちゃんが私に[笑いかけた]。|Chaqaloq menga qarab kuldi.|Малыш улыбнулся мне.|2
+乗り遅れる|のりおくれる|(poyezdga) kechikmoq|опоздать (на поезд)|最終電車に[乗り遅れた]。|Oxirgi poyezdga kechikdim.|Я опоздал на последний поезд.|2
+乗り越える|のりこえる|yengib o'tmoq|преодолеть|困難を[乗り越えた]。|Qiyinchilikni yengib o'tdik.|Мы преодолели трудности.|2
+乗り越す|のりこす|bekatdan o'tib ketmoq|проехать свою остановку|寝ていて駅を[乗り越した]。|Uxlab, bekatimdan o'tib ketibman.|Я уснул и проехал свою станцию.|2
 # Ravishlar
 必ず|かならず|albatta, shubhasiz|обязательно|明日は[必ず]来てください。|Ertaga albatta keling.|Завтра обязательно приходите.|4
 なるべく|なるべく|iloji boricha|по возможности|[なるべく]早く返事をください。|Iloji boricha tezroq javob bering.|Ответьте, пожалуйста, как можно скорее.|4
@@ -1807,6 +2336,113 @@ const RAW = `
 のんびり|のんびり|bemalol, xotirjam|неторопливо, расслабленно|日曜日は[のんびり]しています。|Yakshanba kuni bemalol dam olaman.|По воскресеньям я отдыхаю не спеша.|3
 うっかり|うっかり|bexosdan, unutib|по рассеянности|[うっかり]それを忘れるところだったわ。|Sal bo'lmasa esimdan chiqibdi.|Я чуть по рассеянности об этом не забыла.|3
 どっと|どっと|gurillab, birdan|разом, хлынув|学童たちは[どっと]笑った。|O'quvchilar gurillab kulib yubordi.|Школьники разом рассмеялись.|2
+相次いで|あいついで|ketma-ket, birin-ketin|один за другим|地震が[相次いで]起きた。|Birin-ketin zilzila bo'ldi.|Землетрясения произошли одно за другим.|2
+あいにく|あいにく|afsuski, baxtga qarshi|к сожалению, как назло|[あいにく]の雨で花見は中止だ。|Baxtga qarshi yomg'ir yog'ib, gul sayli bekor bo'ldi.|Как назло, пошёл дождь, и любование сакурой отменили.|2
+あいまい|あいまい|noaniq, mujmal|неясный, расплывчатый|[あいまい]な返事をしないでください。|Mujmal javob bermang.|Не отвечайте расплывчато.|2
+あくまで|あくまで|oxirigacha; faqat (…, xolos)|до конца; всего лишь|これは[あくまで]私の意見です。|Bu faqat mening shaxsiy fikrim, xolos.|Это всего лишь моё личное мнение.|2
+あたかも|あたかも|go'yo, xuddi|как будто, словно|[あたかも]自分が見たように話す。|Go'yo o'zi ko'rgandek gapiradi.|Рассказывает, словно сам видел.|2
+厚かましい|あつかましい|surbet, andishasiz|наглый, бесцеремонный|[厚かましい]お願いですが、手伝ってください。|Andishasizlik bo'lsa ham iltimos qilaman, yordam bering.|Простите за наглость, но помогите, пожалуйста.|2
+危うい|あやうい|xavf ostida, qil ustida|опасный, под угрозой|チームの優勝が[危うい]。|Jamoaning g'olibligi qil ustida turibdi.|Победа команды под угрозой.|2
+改めて|あらためて|qaytadan, boshqa safar|заново, в другой раз|また[改めて]お電話します。|Keyinroq qayta qo'ng'iroq qilaman.|Я перезвоню вам позже.|2
+あらゆる|あらゆる|har qanday, barcha|всевозможный, всякий|[あらゆる]方法を試した。|Barcha usulni sinab ko'rdim.|Я испробовал всевозможные способы.|2
+あれこれ|あれこれ|u-bu, har xil|то да сё, и так и этак|[あれこれ]考えすぎないで。|U-bu narsani ko'p o'ylayverma.|Не думай слишком много о том о сём.|2
+安易|あんい|yengil-yelpi, oson yo'l|лёгкий, необдуманный|[安易]に引き受けてはいけない。|O'ylamay zimmaga olib bo'lmaydi.|Нельзя браться необдуманно.|2
+案外|あんがい|kutilganidan ko'ra, kutilmaganda|неожиданно, вопреки ожиданиям|試験は[案外]やさしかった。|Imtihon kutganimdan oson chiqdi.|Экзамен оказался неожиданно лёгким.|2
+案の定|あんのじょう|kutilganidek, aytganday|как и ожидалось|[案の定]、彼は遅刻した。|Kutilganidek, u kechikib keldi.|Как и ожидалось, он опоздал.|2
+いきなり|いきなり|birdaniga, to'satdan|вдруг, внезапно|[いきなり]犬が飛び出してきた。|To'satdan it sakrab chiqdi.|Внезапно выскочила собака.|2
+いくら|いくら|qancha; qancha ... ham|сколько; сколько бы ни|[いくら]探しても見つからない。|Qancha qidirsam ham topilmayapti.|Сколько ни ищу, не могу найти.|3
+いくらか|いくらか|bir oz, birmuncha|несколько, немного|薬を飲んだら[いくらか]楽になった。|Dori ichgach, bir oz yengillashdim.|После лекарства мне стало немного легче.|2
+いずれ|いずれ|ertami-kechmi, bir kun|рано или поздно, когда-нибудь|[いずれ]分かる日が来る。|Ertami-kechmi tushunadigan kuning keladi.|Рано или поздно ты поймёшь.|2
+依然|いぜん|hamon, avvalgidek|по-прежнему|問題は[依然]として残っている。|Muammo hamon hal bo'lmagan.|Проблема по-прежнему остаётся.|2
+一応|いちおう|har ehtimolga qarshi, nomiga|на всякий случай, в общем-то|[一応]、確認しておきます。|Har ehtimolga qarshi tekshirib qo'yaman.|На всякий случай проверю.|2
+一段と|いちだんと|yanada, ancha|ещё больше, заметно|今日は[一段と]寒い。|Bugun yanada sovuq.|Сегодня ещё холоднее.|2
+いつの間に|いつのまに|qachon ulgurib|когда только успел|[いつの間に]こんな時間になったの？|Qachon bu vaqt bo'lib qoldi?|Когда это успело стать так поздно?|2
+今に|いまに|hali, tez orada|скоро, вот увидишь|[今に]後悔するよ。|Hali pushaymon bo'lasan.|Ещё пожалеешь.|2
+いよいよ|いよいよ|nihoyat, mana endi|наконец-то, вот-вот|[いよいよ]明日は結婚式だ。|Nihoyat, ertaga to'y.|Ну вот, завтра наконец свадьба.|2
+内気|うちき|tortinchoq, uyatchan|застенчивый|妹は[内気]で、あまり話さない。|Singlim tortinchoq, kam gapiradi.|Сестра застенчивая и мало говорит.|2
+うんと|うんと|juda ko'p, rosa|очень много, как следует|[うんと]食べて大きくなれ。|Rosa ko'p yeb, katta bo'l.|Ешь побольше и расти большой.|2
+大げさ|おおげさ|bo'rttirilgan, lofli|преувеличенный|彼はいつも[大げさ]に話す。|U doim bo'rttirib gapiradi.|Он всегда рассказывает с преувеличением.|2
+オーバー|オーバー|oshib ketish; bo'rttirish|превышение; преувеличение|予算を[オーバー]してしまった。|Byudjetdan oshib ketdik.|Мы превысили бюджет.|2
+お互いに|おたがいに|bir-biriga, o'zaro|взаимно, друг друга|[お互いに]助け合おう。|Bir-birimizga yordam beraylik.|Давайте помогать друг другу.|3
+思いがけない|おもいがけない|kutilmagan|неожиданный|[思いがけない]手紙が届いた。|Kutilmagan xat keldi.|Пришло неожиданное письмо.|2
+思い切って|おもいきって|jur'at qilib, dangal|решившись, набравшись смелости|[思い切って]彼女に告白した。|Jur'at qilib, unga sevgimni izhor qildim.|Набравшись смелости, я признался ей.|2
+思い切り|おもいきり|kuch boricha, maza qilib|изо всех сил, вволю|[思い切り]走った。|Kuchim boricha yugurdim.|Я бежал изо всех сил.|2
+思いのほか|おもいのほか|kutilganidan ko'ra|сверх ожидания|仕事は[思いのほか]早く終わった。|Ish kutilganidan tez tugadi.|Работа закончилась раньше, чем думали.|2
+およそ|およそ|taxminan|приблизительно|駅まで[およそ]十分です。|Bekatgacha taxminan o'n daqiqa.|До станции примерно десять минут.|2
+かえって|かえって|aksincha, battar|наоборот, скорее|薬を飲んだら[かえって]悪くなった。|Dori ichsam, aksincha battar bo'ldim.|От лекарства стало, наоборот, хуже.|2
+活発|かっぱつ|faol, harakatchan|активный, живой|娘は[活発]な子です。|Qizim harakatchan bola.|Моя дочь — живой ребёнок.|2
+決まって|きまって|har safar, albatta|всегда, неизменно|日曜は[決まって]雨だ。|Yakshanba kuni har safar yomg'ir yog'adi.|По воскресеньям неизменно дождь.|2
+結構|けっこう|ancha, durustgina|довольно, весьма|この店は[結構]おいしい。|Bu yerning ovqati ancha mazali.|Здесь довольно вкусно.|3
+強引|ごういん|zo'ravon, majburlab|напористый, силой|[強引]に誘われた。|Meni zo'rlab taklif qilishdi.|Меня настойчиво затащили.|2
+再三|さいさん|qayta-qayta|неоднократно|[再三]注意したが、直らない。|Qayta-qayta ogohlantirdim, tuzalmadi.|Я неоднократно предупреждал, но без толку.|2
+差し支えない|さしつかえない|zarari yo'q, mumkin|можно, не помешает|[差し支えなければ]理由を教えてください。|Malol kelmasa, sababini ayting.|Если не возражаете, назовите причину.|2
+早速|さっそく|darrov, o'sha zahoti|сразу же|[早速]返事を書いた。|Darrov javob yozdim.|Я сразу же написал ответ.|2
+至急|しきゅう|zudlik bilan|срочно|[至急]連絡してください。|Zudlik bilan bog'laning.|Срочно свяжитесь со мной.|2
+しきりに|しきりに|tez-tez, tinmay|то и дело, настойчиво|犬が[しきりに]ほえている。|It tinmay hurayapti.|Собака то и дело лает.|2
+次第に|しだいに|asta-sekin, tobora|постепенно|空が[次第に]明るくなった。|Osmon asta-sekin yorishdi.|Небо постепенно посветлело.|2
+しばしば|しばしば|tez-tez|часто|彼は[しばしば]学校を休む。|U tez-tez darsga kelmaydi.|Он часто пропускает школу.|2
+シャイ|シャイ|uyatchan|застенчивый|弟は[シャイ]で人前に出ない。|Ukam uyatchan, odamlar oldiga chiqmaydi.|Брат застенчив и избегает публики.|2
+若干|じゃっかん|bir oz, sal|немного, несколько|予定が[若干]変わりました。|Reja sal o'zgardi.|План немного изменился.|2
+終始|しゅうし|boshidan oxirigacha|от начала до конца|会議は[終始]静かだった。|Majlis boshidan oxirigacha jim o'tdi.|Совещание от начала до конца прошло тихо.|2
+従来|じゅうらい|avvalgi, shu paytgacha|прежний, до сих пор|[従来]の方法では時間がかかる。|Avvalgi usul ko'p vaqt oladi.|Прежний способ занимает много времени.|2
+ずうずうしい|ずうずうしい|surbet|нахальный|列に割り込むなんて[ずうずうしい]。|Navbatga suqilish — surbetlik.|Лезть без очереди — нахальство.|2
+スムーズ|スムーズ|silliq, muammosiz|гладкий, беспроблемный|交渉は[スムーズ]に進んだ。|Muzokara silliq o'tdi.|Переговоры прошли гладко.|2
+せいぜい|せいぜい|ko'pi bilan|самое большее|参加者は[せいぜい]十人だ。|Qatnashchilar ko'pi bilan o'n kishi.|Участников самое большее десять.|2
+相互に|そうごに|o'zaro|взаимно|[相互に]理解することが大切だ。|O'zaro tushunish muhim.|Важно взаимно понимать друг друга.|2
+続々|ぞくぞく|ketma-ket|один за другим|客が[続々]と入ってきた。|Mijozlar ketma-ket kirib keldi.|Посетители входили один за другим.|2
+そのうち|そのうち|yaqin orada, hali|вскоре, как-нибудь|[そのうち]会いましょう。|Yaqin orada uchrashaylik.|Как-нибудь встретимся.|2
+ただの|ただの|oddiy, shunchaki|просто, обычный|それは[ただの]噂だ。|Bu shunchaki mish-mish.|Это просто слух.|2
+たちまち|たちまち|bir zumda|мигом, тотчас|チケットは[たちまち]売り切れた。|Chiptalar bir zumda sotilib ketdi.|Билеты мигом раскупили.|2
+たった|たった|bor-yo'g'i|всего лишь|財布には[たった]百円しかない。|Hamyonimda bor-yo'g'i yuz iyena bor.|В кошельке всего сто иен.|2
+たとえ|たとえ|hatto (…sa ham)|даже если|[たとえ]反対されても行く。|Hatto qarshi bo'lishsa ham boraman.|Даже если будут против, я поеду.|2
+たびたび|たびたび|tez-tez, qayta-qayta|часто, не раз|[たびたび]すみません。|Qayta-qayta bezovta qilganim uchun uzr.|Извините, что снова беспокою.|2
+近く|ちかく|yaqin orada; yaqinida|вскоре; поблизости|[近く]新しい店ができる。|Yaqin orada yangi do'kon ochiladi.|Вскоре откроется новый магазин.|3
+近々|ちかぢか|yaqin kunlarda|на днях, скоро|[近々]引っ越す予定です。|Yaqin kunlarda ko'chmoqchiman.|На днях собираюсь переехать.|2
+ちっとも|ちっとも|hech, sira|нисколько|この本は[ちっとも]おもしろくない。|Bu kitob sira qiziq emas.|Эта книга нисколько не интересна.|2
+ちょうど|ちょうど|rosa, ayni|ровно, как раз|今、[ちょうど]十二時だ。|Hozir rosa soat o'n ikki.|Сейчас ровно двенадцать.|4
+とうとう|とうとう|nihoyat, oxir-oqibat|в конце концов|彼は[とうとう]来なかった。|U oxir-oqibat kelmadi.|Он так и не пришёл.|3
+当分|とうぶん|hozircha, bir muddat|на какое-то время|[当分]休ませてください。|Bir muddat dam olishimga ruxsat bering.|Разрешите мне какое-то время отдохнуть.|2
+どうも|どうも|nimagadir, chamasi|как-то, похоже|[どうも]体の調子が悪い。|Nimagadir mazam yo'q.|Что-то мне нездоровится.|2
+とっくに|とっくに|allaqachon|давным-давно|彼は[とっくに]帰ったよ。|U allaqachon ketgan.|Он давным-давно ушёл.|2
+とても|とても|(inkor bilan) hech ham, zinhor|(с отрицанием) никак|こんな量は[とても]食べられない。|Bunchasini hech yeb bo'lmaydi.|Столько мне никак не съесть.|4
+とりあえず|とりあえず|hozircha, avvalo|пока что, для начала|[とりあえず]ビールをください。|Hozircha pivo bering.|Для начала пиво, пожалуйста.|2
+なお|なお|yanada; hanuz|ещё более; всё ещё|薬を飲めば[なお]いい。|Dori ichsangiz, yanada yaxshi.|Если выпить лекарство — ещё лучше.|2
+なおさら|なおさら|ayniqsa, battar|тем более|だめと言われると[なおさら]見たい。|Mumkin emas deyishsa, battar ko'rgim keladi.|Когда говорят «нельзя», хочется ещё больше.|2
+中でも|なかでも|ayniqsa, orasida|в особенности|果物の[中でも]桃が好きだ。|Mevalar orasida ayniqsa shaftolini yaxshi ko'raman.|Из фруктов особенно люблю персики.|2
+なかなか|なかなか|ancha; (inkor bilan) sira|довольно; никак (с отрицанием)|バスが[なかなか]来ない。|Avtobus sira kelmayapti.|Автобус всё никак не идёт.|3
+長年|ながねん|uzoq yillar|долгие годы|[長年]の夢がかなった。|Ko'p yillik orzum ushaldi.|Сбылась многолетняя мечта.|2
+何より|なにより|hammadan ham|прежде всего, лучше всего|健康が[何より]大切だ。|Sog'liq hammadan muhim.|Здоровье важнее всего.|2
+にわかに|にわかに|birdan|внезапно|空が[にわかに]暗くなった。|Osmon birdan qoraydi.|Небо внезапно потемнело.|2
+恥ずかしがり|はずかしがり|uyatchan (odam)|стеснительный|娘は[恥ずかしがり]で、すぐ隠れる。|Qizim uyatchan, darrov yashirinadi.|Дочь стеснительная и сразу прячется.|2
+はるか|はるか|ancha uzoq; ancha|далеко; намного|[はるか]遠くに山が見える。|Ancha uzoqda tog' ko'rinadi.|Далеко-далеко видны горы.|2
+ひとまず|ひとまず|hozircha, avvaliga|пока, для начала|[ひとまず]休憩しよう。|Hozircha dam olaylik.|Давайте пока передохнём.|2
+ひょっとしたら|ひょっとしたら|balki, ehtimol|может быть|[ひょっとしたら]間に合うかも。|Balki ulgurarmiz.|Может, и успеем.|2
+ひょっとすると|ひょっとすると|mabodo, balki|возможно, чего доброго|[ひょっとすると]彼は知らないのだろう。|Balki u bilmasa kerak.|Возможно, он не знает.|2
+ふと|ふと|beixtiyor, birdan|вдруг, случайно|[ふと]昔のことを思い出した。|Birdan eski kunlar esimga tushdi.|Мне вдруг вспомнилось прошлое.|2
+ほうぼう|ほうぼう|har tomonda|повсюду|[ほうぼう]探したが見つからない。|Har tomondan qidirdim, topilmadi.|Искал повсюду, но не нашёл.|2
+ほんの|ほんの|atigi, ozgina|всего лишь|[ほんの]少しだけ残っている。|Atigi ozgina qoldi.|Осталось совсем чуть-чуть.|2
+まさか|まさか|nahotki|неужели|[まさか]彼が犯人だとは。|Nahotki u jinoyatchi bo'lsa.|Неужели преступник — он?|2
+まさに|まさに|aynan|именно|これは[まさに]私が欲しかった物だ。|Bu aynan men xohlagan narsa.|Это именно то, что я хотел.|2
+まして|まして|u yoqda tursin; ayniqsa|тем более, не говоря о|大人も難しいのに、[まして]子供には無理だ。|Kattalarga ham qiyin, bolalarni aytmasa ham bo'ladi.|И взрослым трудно, а детям тем более.|2
+万が一|まんがいち|mabodo|в крайнем случае, не дай бог|[万が一]のために保険に入る。|Har ehtimolga qarshi sug'urta qilaman.|На всякий случай страхуюсь.|2
+みっともない|みっともない|uyat, xunuk|неприличный, стыдный|人前で泣くなんて[みっともない]。|Odamlar oldida yig'lash uyat.|Плакать на людях — стыдно.|2
+めっきり|めっきり|sezilarli darajada|заметно|[めっきり]寒くなった。|Sezilarli sovib qoldi.|Заметно похолодало.|2
+めったに|めったに|(inkor bilan) kamdan-kam|редко (с отрицанием)|父は[めったに]怒らない。|Otam kamdan-kam jahl qiladi.|Отец редко сердится.|2
+もしかしたら|もしかしたら|balki, ehtimol|может быть|[もしかしたら]雪が降るかもしれない。|Balki qor yog'ar.|Может быть, пойдёт снег.|3
+もしかすると|もしかすると|ehtimol|возможно|[もしかすると]明日は休みかもしれない。|Ehtimol, ertaga dam olish kunidir.|Возможно, завтра выходной.|2
+もはや|もはや|endi (allaqachon)|уже, больше не|[もはや]手遅れだ。|Endi kech bo'ldi.|Уже слишком поздно.|2
+厄介|やっかい|mashmashali, bosh og'riq|хлопотный, проблемный|[厄介]な問題が起きた。|Bosh og'riq muammo chiqdi.|Возникла неприятная проблема.|2
+やむをえず|やむをえず|noilojlikdan|вынужденно|雨で[やむをえず]中止した。|Yomg'ir tufayli noiloj bekor qildik.|Из-за дождя вынужденно отменили.|2
+やむをえない|やむをえない|iloji yo'q, majburiy|неизбежный, ничего не поделаешь|遅れても[やむをえない]。|Kechiksa ham, iloji yo'q.|Если опоздает, ничего не поделаешь.|2
+やや|やや|bir oz|немного|今日は[やや]寒い。|Bugun bir oz sovuq.|Сегодня немного холодно.|2
+予想通り|よそうどおり|kutilganidek|как и ожидалось|結果は[予想通り]だった。|Natija kutilganidek chiqdi.|Результат был ожидаемым.|2
+よっぽど|よっぽど|ancha, juda ham|гораздо; сильно|家で食べたほうが[よっぽど]おいしい。|Uyda yegan ancha mazali.|Дома гораздо вкуснее.|2
+よほど|よほど|juda, rosa|весьма, должно быть очень|[よほど]疲れたのだろう。|Rosa charchagan bo'lsa kerak.|Должно быть, он очень устал.|2
+わざわざ|わざわざ|atay, ovora bo'lib|специально (утруждая себя)|[わざわざ]来てくれてありがとう。|Ovora bo'lib kelganing uchun rahmat.|Спасибо, что специально пришёл.|2
+割合|わりあい|ulush, nisbat|доля, соотношение|女性の[割合]が増えた。|Ayollar ulushi oshdi.|Доля женщин выросла.|2
+ぐっと|ぐっと|keskin, ancha|намного, резко|今朝は[ぐっと]寒くなった。|Bugun ertalab keskin sovidi.|Сегодня утром резко похолодало.|2
+まったく|まったく|butunlay; (inkor bilan) umuman|совершенно; совсем не|意味が[まったく]分からない。|Ma'nosini umuman tushunmayapman.|Совершенно не понимаю смысла.|3
+まるで|まるで|xuddi, go'yo|словно, будто|[まるで]夢のようだ。|Xuddi tushdagidek.|Словно во сне.|3
 # Texnologiya va media
 情報|じょうほう|ma'lumot, axborot|информация|インターネットで[情報]を集める。|Internetdan ma'lumot yig'aman.|Я собираю информацию в интернете.|3
 検索|けんさく|qidiruv (internetda)|поиск (в интернете)|分からない言葉をスマホで[検索]した。|Tushunmagan so'zimni telefonda qidirdim.|Я поискал незнакомое слово в телефоне.|0
@@ -1866,6 +2502,68 @@ const RAW = `
 行|ぎょう|qator (matnda)|строка|彼は１０[行]に１０個の間違いをした。|U o'n qatorda o'nta xato qildi.|Он сделал десять ошибок в десяти строках.|2
 印刷|いんさつ|chop etish|печать|この本は英国で[印刷]された。|Bu kitob Angliyada chop etilgan.|Эта книга напечатана в Англии.|3
 通知|つうち|xabarnoma|уведомление|おって[通知]があるまで待て。|Xabar kelguncha kuting.|Ждите до дальнейшего уведомления.|2
+意義深い|いぎぶかい|chuqur ma'noli, ahamiyatli|глубоко значимый|[意義深い]一日になった。|Bu kun juda ahamiyatli bo'ldi.|День получился значимым.|2
+インストール|インストール|(dastur) o'rnatish|установка (программы)|アプリを[インストール]する。|Ilovani o'rnataman.|Устанавливаю приложение.|2
+インタビュー|インタビュー|intervyu, suhbat|интервью|選手に[インタビュー]した。|Sportchidan intervyu oldim.|Я взял интервью у спортсмена.|2
+ウェブサイト|ウェブサイト|veb-sayt|веб-сайт|会社の[ウェブサイト]を見てください。|Kompaniya saytini ko'ring.|Посмотрите веб-сайт компании.|2
+映像|えいぞう|tasvir, video|изображение, видеоряд|ニュースで事故の[映像]を見た。|Yangiliklarda avariya tasvirini ko'rdim.|В новостях я видел кадры аварии.|2
+大まか|おおまか|umumiy, taxminiy|приблизительный, в общих чертах|計画を[大まか]に説明した。|Rejani umumiy tushuntirdim.|Я объяснил план в общих чертах.|2
+主|おも|asosiy|основной, главный|[主]な原因は不注意だ。|Asosiy sabab ehtiyotsizlik.|Основная причина — невнимательность.|2
+音声|おんせい|ovoz, tovush|звук, голос|[音声]が聞こえません。|Ovoz eshitilmayapti.|Звука не слышно.|2
+オンラインショップ|オンラインショップ|onlayn do'kon (オンライン〜: onlayn)|интернет-магазин|[オンラインショップ]で靴を買った。|Onlayn do'kondan poyabzal oldim.|Я купил обувь в интернет-магазине.|2
+起動|きどう|ishga tushirish (kompyuter)|запуск|パソコンの[起動]が遅い。|Kompyuter sekin ishga tushyapti.|Компьютер медленно запускается.|2
+興味深い|きょうみぶかい|qiziqarli, e'tiborga loyiq|интересный, любопытный|[興味深い]話を聞いた。|Qiziqarli gap eshitdim.|Я услышал любопытную историю.|2
+くだらない|くだらない|arzimas, bema'ni|глупый, пустяковый|[くだらない]ことで怒るな。|Arzimas narsaga jahl qilma.|Не злись из-за пустяков.|2
+グラフ|グラフ|grafik, diagramma|график|売上を[グラフ]にする。|Savdoni grafikka solaman.|Представляю продажи в виде графика.|2
+広告費|こうこくひ|reklama xarajati (〜費: xarajat)|расходы на рекламу|[広告費]を減らす。|Reklama xarajatini kamaytiramiz.|Сокращаем расходы на рекламу.|2
+コピー|コピー|nusxa|копия|資料を[コピー]してください。|Hujjatdan nusxa oling.|Скопируйте материалы.|4
+コマーシャル|コマーシャル|televizion reklama|рекламный ролик|テレビの[コマーシャル]で見た。|Televizor reklamasida ko'rdim.|Я видел это в телерекламе.|2
+再インストール|さいインストール|qayta o'rnatish (再〜: qayta)|переустановка|ソフトを[再インストール]した。|Dasturni qayta o'rnatdim.|Я переустановил программу.|2
+再起動|さいきどう|qayta ishga tushirish|перезагрузка|パソコンを[再起動]する。|Kompyuterni qayta ishga tushiraman.|Перезагружаю компьютер.|2
+再放送|さいほうそう|qayta namoyish|повторный показ|ドラマの[再放送]を見る。|Serialning qayta namoyishini ko'raman.|Смотрю повтор сериала.|2
+撮影|さつえい|suratga olish|съёмка|館内での[撮影]は禁止です。|Bino ichida suratga olish taqiqlanadi.|Съёмка в помещении запрещена.|2
+ジャーナリスト|ジャーナリスト|jurnalist|журналист|[ジャーナリスト]として世界を回る。|Jurnalist sifatida dunyoni kezaman.|Езжу по миру как журналист.|2
+縮小|しゅくしょう|kichraytirish|уменьшение|写真を[縮小]して印刷する。|Rasmni kichraytirib chop etaman.|Печатаю фото, уменьшив его.|2
+取材|しゅざい|material yig'ish (jurnalist)|сбор материала, репортаж|記者が事件を[取材]する。|Muxbir voqea bo'yicha material yig'adi.|Журналист собирает материал о происшествии.|2
+受信|じゅしん|qabul qilish (xabar)|приём (сообщения)|メールを[受信]した。|Elektron xat keldi.|Я получил электронное письмо.|2
+消去|しょうきょ|o'chirib tashlash|удаление, стирание|古いデータを[消去]した。|Eski ma'lumotni o'chirdim.|Я удалил старые данные.|2
+衝撃的|しょうげきてき|larzaga soluvchi|шокирующий|[衝撃的]なニュースだった。|Larzaga soladigan yangilik bo'ldi.|Это была шокирующая новость.|2
+ショッキング|ショッキング|dahshatli, larzali|шокирующий|[ショッキング]な映像が流れた。|Dahshatli tasvir ko'rsatildi.|Показали шокирующие кадры.|2
+図|ず|chizma, rasm|рисунок, схема|[図]を見て組み立てる。|Chizmaga qarab yig'aman.|Собираю, глядя на схему.|3
+制作|せいさく|(asar) yaratish|создание (произведения)|テレビ番組を[制作]する。|Teleko'rsatuv tayyorlayman.|Создаю телепередачу.|2
+送受信|そうじゅしん|yuborish va qabul qilish|отправка и приём|メールの[送受信]ができない。|Elektron xat yuborib ham, olib ham bo'lmayapti.|Почта не отправляется и не принимается.|2
+送信|そうしん|yuborish (xabar)|отправка (сообщения)|間違えてメールを[送信]した。|Xatni adashib yuborib qo'ydim.|Я по ошибке отправил письмо.|2
+挿入|そうにゅう|joylashtirish, qo'yish|вставка|文に写真を[挿入]する。|Matnga rasm qo'yaman.|Вставляю фото в текст.|2
+そのまま|そのまま|o'z holicha|как есть, без изменений|[そのまま]で食べられます。|O'zini shundoq yesa bo'ladi.|Можно есть прямо так.|3
+ソフト|ソフト|dastur|программа (софт)|新しい[ソフト]を入れた。|Yangi dastur o'rnatdim.|Я установил новую программу.|2
+タイトル|タイトル|sarlavha, nom|название, заголовок|本の[タイトル]を忘れた。|Kitobning nomini unutdim.|Я забыл название книги.|2
+ダウンロード|ダウンロード|yuklab olish|скачивание|アプリを[ダウンロード]した。|Ilovani yuklab oldim.|Я скачал приложение.|2
+立ち上げる|たちあげる|tashkil etmoq, ishga tushirmoq|основать; запустить|友達と会社を[立ち上げた]。|Do'stim bilan kompaniya tuzdik.|Мы с другом основали компанию.|2
+旅番組|たびばんぐみ|sayohat ko'rsatuvi (〜番組: ko'rsatuv)|передача о путешествиях|日曜に[旅番組]を見る。|Yakshanbada sayohat ko'rsatuvini ko'raman.|По воскресеньям смотрю передачу о путешествиях.|2
+朝刊|ちょうかん|ertalabki gazeta|утренняя газета|父は毎朝[朝刊]を読む。|Otam har tong gazeta o'qiydi.|Отец каждое утро читает утреннюю газету.|2
+著名人|ちょめいじん|taniqli shaxs|знаменитость|式に[著名人]が集まった。|Marosimga taniqli shaxslar yig'ildi.|На церемонии собрались знаменитости.|2
+通信速度|つうしんそくど|aloqa tezligi (通信〜: aloqa)|скорость связи|[通信速度]が遅い。|Aloqa tezligi past.|Медленная скорость связи.|2
+データ|データ|ma'lumot|данные|[データ]を保存してください。|Ma'lumotni saqlang.|Сохраните данные.|2
+添付|てんぷ|ilova qilish|прикрепление (файла)|メールに写真を[添付]する。|Xatga rasm ilova qilaman.|Прикрепляю фото к письму.|2
+ドラマ|ドラマ|serial|сериал, драма|毎晩[ドラマ]を見る。|Har kecha serial ko'raman.|Каждый вечер смотрю сериал.|3
+入手|にゅうしゅ|qo'lga kiritish|приобретение|貴重な情報を[入手]した。|Qimmatli ma'lumotni qo'lga kiritdim.|Я получил ценную информацию.|2
+表|ひょう|jadval|таблица|結果を[表]にまとめる。|Natijani jadvalga solaman.|Свожу результаты в таблицу.|3
+ファイル|ファイル|fayl; papka|файл; папка|[ファイル]を開いてください。|Faylni oching.|Откройте файл.|2
+フォント|フォント|shrift|шрифт|[フォント]を大きくする。|Shriftni kattalashtiraman.|Увеличиваю шрифт.|2
+不適切|ふてきせつ|noo'rin|неуместный|[不適切]な発言を謝った。|Noo'rin gapi uchun uzr so'radi.|Он извинился за неуместное высказывание.|2
+不適当|ふてきとう|mos kelmaydigan|неподходящий|この場所は会議に[不適当]だ。|Bu joy majlisga mos emas.|Это место не подходит для собрания.|2
+プリントアウト|プリントアウト|bosib chiqarish|распечатка|地図を[プリントアウト]する。|Xaritani bosib chiqaraman.|Распечатываю карту.|2
+プログラム|プログラム|dastur|программа|音楽会の[プログラム]をもらう。|Konsert dasturini olaman.|Беру программу концерта.|2
+ホームページ|ホームページ|bosh sahifa, sayt|сайт, главная страница|詳しくは[ホームページ]をご覧ください。|Batafsil saytimizda.|Подробности смотрите на сайте.|2
+本格的|ほんかくてき|haqiqiy, jiddiy|настоящий, полномасштабный|[本格的]なイタリア料理を食べた。|Haqiqiy italyancha ovqat yedim.|Я поел настоящей итальянской еды.|2
+マスコミ|マスコミ|OAV, matbuot|СМИ|事件が[マスコミ]に出た。|Voqea matbuotga chiqdi.|Происшествие попало в СМИ.|2
+見出し|みだし|sarlavha (gazeta)|заголовок|新聞の[見出し]だけ読む。|Gazetaning faqat sarlavhalarini o'qiyman.|Читаю только заголовки газет.|2
+魅力的|みりょくてき|jozibali|привлекательный|彼女の笑顔は[魅力的]だ。|Uning tabassumi jozibali.|У неё привлекательная улыбка.|2
+メール|メール|elektron xat|электронное письмо|後で[メール]を送ります。|Keyin xat yuboraman.|Позже отправлю письмо.|4
+メディア|メディア|OAV, media|медиа|[メディア]の影響は大きい。|Media ta'siri katta.|Влияние медиа велико.|2
+モニター|モニター|monitor|монитор|[モニター]が急に消えた。|Monitor birdan o'chib qoldi.|Монитор вдруг погас.|2
+夕刊|ゆうかん|kechki gazeta|вечерняя газета|[夕刊]に事故の記事が出た。|Kechki gazetada halokat haqida yozildi.|В вечерней газете написали об аварии.|2
+有名人|ゆうめいじん|mashhur odam|знаменитость|町で[有名人]を見た。|Ko'chada mashhur odamni ko'rdim.|Я видел на улице знаменитость.|2
 # Vaqt va miqdor
 全て|すべて|hammasi, barchasi|все, всё|人間は[全て]平等である。|Barcha insonlar tengdir.|Все люди равны.|3
 以前|いぜん|ilgari|раньше, прежде|[以前]ここに古い寺があった。|Ilgari bu yerda eski ibodatxona bor edi.|Раньше здесь был старинный храм.|3
@@ -1997,6 +2695,74 @@ const RAW = `
 余分|よぶん|ortiqcha|лишний, дополнительный|私たちは[余分に]１０ドル必要だ。|Bizga qo'shimcha o'n dollar kerak.|Нам нужно лишних десять долларов.|3
 予め|あらかじめ|oldindan|заранее|休暇の計画を[予め]立てている。|Ta'til rejasini oldindan tuzyapman.|Я заранее планирую отпуск.|1
 長期|ちょうき|uzoq muddat|длительный срок|医者は私に[長期]の休暇を取るように勧めた。|Shifokor menga uzoq ta'til olishni maslahat berdi.|Врач посоветовал мне взять длительный отпуск.|3
+一斉に|いっせいに|birdaniga, baravariga|все разом|鳥が[一斉に]飛び立った。|Qushlar baravariga uchib ketdi.|Птицы разом взлетели.|2
+一定|いってい|ma'lum, o'zgarmas|определённый, постоянный|部屋の温度を[一定]に保つ。|Xona haroratini bir xil saqlaymiz.|Поддерживаем в комнате постоянную температуру.|2
+いつでも|いつでも|istalgan payt|в любое время|[いつでも]遊びに来てください。|Istalgan payt mehmonga keling.|Приходите в гости в любое время.|3
+いつまでも|いつまでも|abadiy, to'xtovsiz|вечно, без конца|[いつまでも]お元気で。|Doim sog'-salomat bo'ling.|Будьте всегда здоровы.|3
+円|えん|aylana; iyena|круг; иена|紙に[円]をかく。|Qog'ozga aylana chizaman.|Рисую на бумаге круг.|3
+大幅|おおはば|keskin, katta miqdorda|значительный, резкий|料金が[大幅]に上がった。|Narx keskin oshdi.|Тариф значительно вырос.|2
+補う|おぎなう|to'ldirmoq, o'rnini qoplamoq|восполнять|サプリで栄養を[補う]。|Qo'shimchalar bilan ozuqani to'ldiraman.|Восполняю питание добавками.|2
+掛け算|かけざん|ko'paytirish amali|умножение|娘は[掛け算]を習っている。|Qizim ko'paytirishni o'rganyapti.|Дочь учит умножение.|2
+掛ける|かける|ilmoq, osmoq; ko'paytirmoq|вешать; умножать|壁に絵を[掛けた]。|Devorga rasm osdim.|Я повесил картину на стену.|4
+風邪気味|かぜぎみ|shamollayotgandek (〜気味: ... alomati bor)|лёгкая простуда|今日は[風邪気味]なので早く寝る。|Shamollayotganga o'xshayman, erta yotaman.|Кажется, простываю, лягу пораньше.|2
+かつて|かつて|bir vaqtlar, ilgari|некогда, когда-то|ここは[かつて]海だった。|Bu yer bir vaqtlar dengiz bo'lgan.|Когда-то здесь было море.|2
+間隔|かんかく|oraliq|интервал, промежуток|バスは十分[間隔]で来る。|Avtobus har o'n daqiqada keladi.|Автобус ходит с интервалом десять минут.|2
+期間中|きかんちゅう|davr mobaynida (〜中: ... davomida)|в течение периода|セールの[期間中]は安い。|Chegirma davrida arzon.|В период распродажи дёшево.|2
+規模|きぼ|ko'lam, miqyos|масштаб|工事の[規模]が大きい。|Qurilishning ko'lami katta.|Масштаб строительства большой.|2
+距離|きょり|masofa|расстояние|家から駅までの[距離]は短い。|Uydan bekatgacha masofa qisqa.|Расстояние от дома до станции небольшое.|2
+経過|けいか|(vaqt) o'tishi, kechishi|течение, ход|手術後の[経過]は順調だ。|Operatsiyadan keyingi ahvol yaxshi kechyapti.|Послеоперационный период идёт хорошо.|2
+下旬|げじゅん|oyning oxirgi o'n kuni|последняя декада месяца|七月の[下旬]に帰国する。|Iyul oxirlarida vatanga qaytaman.|В конце июля возвращаюсь на родину.|2
+月末|げつまつ|oy oxiri|конец месяца|[月末]は仕事が忙しい。|Oy oxirida ish ko'p.|В конце месяца много работы.|2
+最高気温|さいこうきおん|eng yuqori harorat|максимальная температура|今日の[最高気温]は三十五度だ。|Bugun eng yuqori harorat o'ttiz besh daraja.|Сегодня максимум тридцать пять градусов.|2
+最低気温|さいていきおん|eng past harorat|минимальная температура|明日の[最低気温]は零度です。|Ertaga eng past harorat nol daraja.|Завтра минимальная температура ноль градусов.|2
+最大|さいだい|eng katta|наибольший|日本[最大]の湖は琵琶湖だ。|Yaponiyaning eng katta ko'li — Bivako.|Самое большое озеро Японии — Бива.|2
+事前|じぜん|oldindan|заранее|[事前]に予約してください。|Oldindan band qiling.|Забронируйте заранее.|2
+周期|しゅうき|davr, sikl|период, цикл|月は約二十九日の[周期]で満ちる。|Oy taxminan yigirma to'qqiz kunda to'ladi.|Луна проходит цикл примерно за двадцать девять дней.|2
+周辺|しゅうへん|atrof|окрестности|駅の[周辺]は店が多い。|Bekat atrofida do'kon ko'p.|В окрестностях станции много магазинов.|2
+従来通り|じゅうらいどおり|avvalgidek (〜通り: ...dek)|как и прежде|店は[従来通り]営業します。|Do'kon avvalgidek ishlaydi.|Магазин работает как и прежде.|2
+上旬|じょうじゅん|oyning birinchi o'n kuni|первая декада месяца|四月[上旬]に桜が咲く。|Aprel boshida sakura gullaydi.|Сакура цветёт в начале апреля.|2
+初旬|しょじゅん|oy boshi|начало месяца|来月[初旬]に引っ越す。|Kelasi oy boshida ko'chaman.|Переезжаю в начале следующего месяца.|2
+図形|ずけい|geometrik shakl|геометрическая фигура|紙に[図形]をかく。|Qog'ozga shakl chizaman.|Рисую на бумаге фигуру.|2
+ずらりと|ずらりと|qator-qator tizilib|рядами, вереницей|店に商品が[ずらりと]並ぶ。|Do'konda mollar qator tizilgan.|В магазине товары выстроены рядами.|2
+前後|ぜんご|oldi-orqa; atrofida|до и после; около|三十歳[前後]の男性だ。|O'ttiz yoshlar atrofidagi erkak.|Мужчина лет тридцати.|2
+早朝|そうちょう|erta tong|раннее утро|[早朝]に散歩する。|Erta tongda sayr qilaman.|Гуляю ранним утром.|2
+大規模|だいきぼ|yirik ko'lamli (大〜: katta)|крупномасштабный|[大規模]な工事が始まった。|Yirik qurilish boshlandi.|Началось масштабное строительство.|2
+体積|たいせき|hajm|объём|箱の[体積]を計算する。|Qutining hajmini hisoblayman.|Вычисляю объём коробки.|2
+大多数|だいたすう|mutlaq ko'pchilik|подавляющее большинство|[大多数]の人が賛成した。|Mutlaq ko'pchilik rozi bo'ldi.|Подавляющее большинство согласилось.|2
+タイミング|タイミング|qulay payt|момент (подходящий)|話す[タイミング]が悪かった。|Noqulay paytda gapiribman.|Я заговорил в неподходящий момент.|2
+大量|たいりょう|katta miqdor|большое количество|[大量]のごみが出た。|Juda ko'p chiqindi chiqdi.|Образовалось огромное количество мусора.|2
+足し算|たしざん|qo'shish amali|сложение|一年生で[足し算]を習う。|Birinchi sinfda qo'shishni o'rganamiz.|Сложение учат в первом классе.|2
+足す|たす|qo'shmoq|прибавить, добавить|塩を少し[足して]ください。|Ozgina tuz qo'shing.|Добавьте немного соли.|3
+たつ|たつ|(vaqt) o'tmoq|проходить (о времени)|日本に来て三年が[たった]。|Yaponiyaga kelganimga uch yil bo'ldi.|Прошло три года, как я приехал в Японию.|2
+中旬|ちゅうじゅん|oy o'rtasi|вторая декада месяца|五月[中旬]に試験がある。|May o'rtalarida imtihon bor.|В середине мая экзамен.|2
+長方形|ちょうほうけい|to'g'ri to'rtburchak|прямоугольник|[長方形]の机を買った。|To'g'ri to'rtburchak stol oldim.|Я купил прямоугольный стол.|2
+疲れ気味|つかれぎみ|charchagandek|подуставший|最近[疲れ気味]だ。|Keyingi paytda charchab yuribman.|В последнее время я немного устал.|2
+月日|つきひ|kunlar, vaqt|время, дни и месяцы|[月日]がたつのは早い。|Vaqt tez o'tadi.|Время летит быстро.|2
+テクニック|テクニック|mahorat, usul|техника, приём|プロの[テクニック]を学ぶ。|Ustalarning usulini o'rganaman.|Учусь приёмам профессионалов.|2
+所々|ところどころ|u yer-bu yerda|местами|壁が[所々]汚れている。|Devorning u yer-bu yeri kir.|Стена местами грязная.|2
+乏しい|とぼしい|kam, yetarsiz|скудный|この国は資源が[乏しい]。|Bu mamlakatda resurs kam.|Эта страна бедна ресурсами.|2
+トン|トン|tonna|тонна|このトラックは四[トン]積める。|Bu yuk mashinasi to'rt tonna ko'taradi.|Этот грузовик берёт четыре тонны.|2
+並ぶ|ならぶ|saf tortmoq, tizilmoq|стоять в ряд|人が店の前に[並んで]いる。|Do'kon oldida odamlar navbatda turibdi.|Люди стоят в очереди перед магазином.|4
+日中|にっちゅう|kunduzi|днём, в дневное время|[日中]は暑いので出かけない。|Kunduzi issiq bo'lgani uchun chiqmayman.|Днём жарко, поэтому не выхожу.|2
+配置|はいち|joylashtirish|расстановка|机の[配置]を変える。|Stollar joylashuvini o'zgartiraman.|Меняю расстановку столов.|2
+引き算|ひきざん|ayirish amali|вычитание|娘は[引き算]が苦手だ。|Qizim ayirishda qiynaladi.|Дочери трудно даётся вычитание.|2
+引く|ひく|tortmoq; ayirmoq|тянуть; вычитать|十から三を[引く]と七だ。|O'ndan uchni ayirsa yetti.|Из десяти вычесть три будет семь.|4
+日ごろ|ひごろ|kundalik, odatda|обычно, повседневно|[日ごろ]から運動している。|Odatda sport bilan shug'ullanaman.|Я постоянно занимаюсь спортом.|2
+ビタミン|ビタミン|vitamin|витамин|果物は[ビタミン]が多い。|Mevada vitamin ko'p.|Во фруктах много витаминов.|2
+微量|びりょう|juda oz miqdor|микроскопическое количество|水から[微量]の薬品が見つかった。|Suvdan juda oz miqdorda kimyoviy modda topildi.|В воде нашли следы химикатов.|2
+ぶかぶか|ぶかぶか|shalvirab turgan, keng|болтающийся (об одежде)|この靴は[ぶかぶか]だ。|Bu poyabzal katta kelyapti.|Эти ботинки велики и болтаются.|2
+不足分|ふそくぶん|yetmagan qism (〜分: qism)|недостающая часть|[不足分]は私が払います。|Yetmaganini men to'layman.|Недостающее заплачу я.|2
+向かう|むかう|yo'l olmoq|направляться|今、駅に[向かって]います。|Hozir bekatga ketyapman.|Я сейчас еду на станцию.|3
+メンバー|メンバー|a'zo|участник, член|チームの[メンバー]を紹介する。|Jamoa a'zolarini tanishtiraman.|Представляю членов команды.|2
+元|もと|asl holat; sobiq|исходное состояние; бывший|使ったら[元]の場所に戻してください。|Ishlatgach, joyiga qo'ying.|После использования верните на место.|2
+役立つ|やくだつ|asqotmoq|пригодиться|この本は仕事に[役立つ]。|Bu kitob ishda asqotadi.|Эта книга полезна в работе.|3
+夕暮れ時|ゆうぐれどき|shom payti|сумерки|[夕暮れ時]の海は美しい。|Shom paytida dengiz go'zal.|Море в сумерках прекрасно.|2
+予定通り|よていどおり|rejadagidek|по плану|飛行機は[予定通り]着いた。|Samolyot rejadagidek qo'ndi.|Самолёт прибыл по расписанию.|2
+立体|りったい|uch o'lchamli shakl|объёмное тело, 3D|[立体]の模型を作る。|Uch o'lchamli maket yasayman.|Делаю объёмный макет.|2
+立方体|りっぽうたい|kub|куб|さいころは[立方体]だ。|O'yin toshi kub shaklida.|Игральная кость — куб.|2
+割り勘|わりかん|hisobni teng bo'lish|платить поровну|今日は[割り勘]にしよう。|Bugun hisobni teng bo'laylik.|Давай сегодня заплатим поровну.|2
+割り算|わりざん|bo'lish amali|деление|[割り算]は三年生で習う。|Bo'lishni uchinchi sinfda o'rganamiz.|Деление проходят в третьем классе.|2
+スペース|スペース|joy, bo'sh joy|место, пространство|車を止める[スペース]がない。|Mashina qo'yishga joy yo'q.|Нет места, чтобы поставить машину.|2
 # Odamlar va oila
 少年|しょうねん|o'smir bola|мальчик, подросток|その[少年]はうれしくて叫んだ。|O'sha bola xursandligidan qichqirib yubordi.|Мальчик радостно вскрикнул.|3
 人間|にんげん|inson|человек|犬は[人間]よりも速く走れる。|It odamdan tezroq yuguradi.|Собака бегает быстрее, чем человек.|3
@@ -2075,6 +2841,24 @@ const RAW = `
 集団|しゅうだん|guruh, jamoa|группа, коллектив|君はいまやエリート[集団]の一員だ。|Endi sen elita guruhining a'zosisan.|Теперь ты член элитной группы.|3
 人種|じんしゅ|irq|раса|世界にはいろいろな[人種]がいる。|Dunyoda turli irqlar bor.|В мире есть разные расы.|3
 自己|じこ|o'zlik, o'zi|сам, эго|彼は[自己]を没却する男ではない。|U o'zligini yo'qotadigan erkak emas.|Он не из тех, кто теряет себя.|3
+集まり|あつまり|yig'in, to'planish|собрание, встреча|今夜、家族の[集まり]がある。|Bugun kechqurun oilaviy yig'in bor.|Сегодня вечером семейная встреча.|2
+お母様|おかあさま|onangiz (hurmat bilan)|ваша матушка|[お母様]はお元気ですか。|Onangiz sog'mi?|Как здоровье вашей матушки?|3
+お父様|おとうさま|otangiz (hurmat bilan)|ваш батюшка|[お父様]によろしくお伝えください。|Otangizga salom ayting.|Передайте привет вашему отцу.|3
+奥様|おくさま|rafiqangiz (hurmat bilan)|ваша супруга|[奥様]もご一緒にどうぞ。|Rafiqangiz bilan birga keling.|Приходите вместе с супругой.|3
+坊ちゃん|ぼっちゃん|o'g'lingiz (hurmat bilan), boyvachcha|ваш сынок; барчук|かわいい[坊ちゃん]ですね。|O'g'lingiz juda shirin ekan.|Какой у вас милый сынок.|2
+親孝行|おやこうこう|ota-onaga mehribonlik|сыновняя почтительность|旅行に連れて行って[親孝行]した。|Sayohatga olib borib, ota-onamni xursand qildim.|Я порадовал родителей поездкой.|2
+気遣い|きづかい|g'amxo'rlik, e'tibor|забота, внимание|温かい[気遣い]に感謝します。|Mehribon e'tiboringiz uchun rahmat.|Спасибо за тёплую заботу.|2
+後輩|こうはい|quyi kursdosh, kichik hamkasb|младший коллега, младшекурсник|[後輩]に仕事を教える。|Kichik hamkasbimga ish o'rgataman.|Учу работе младшего коллегу.|2
+コミュニケーション|コミュニケーション|muloqot|общение, коммуникация|家族との[コミュニケーション]は大切だ。|Oila bilan muloqot muhim.|Общение с семьёй важно.|2
+子孫|しそん|avlod|потомки|美しい自然を[子孫]に残したい。|Go'zal tabiatni avlodlarga qoldirmoqchimiz.|Хочу сохранить природу для потомков.|2
+実家|じっか|ota-ona uyi|родительский дом|正月に[実家]へ帰る。|Yangi yilda ota-onamning uyiga boraman.|На Новый год еду к родителям.|2
+先輩|せんぱい|yuqori kursdosh, katta hamkasb|старший коллега, старшекурсник|[先輩]にご飯をおごってもらった。|Katta hamkasbim ovqatga taklif qildi.|Старший коллега угостил меня обедом.|3
+祖父母|そふぼ|bobo-buvi|дедушка и бабушка|[祖父母]は田舎に住んでいる。|Bobom bilan buvim qishloqda yashaydi.|Дедушка с бабушкой живут в деревне.|2
+知人|ちじん|tanish|знакомый|[知人]の紹介で就職した。|Tanishim tavsiyasi bilan ishga kirdim.|Я устроился по рекомендации знакомого.|2
+年上|としうえ|yoshi katta|старше (по возрасту)|夫は私より三つ[年上]だ。|Erim mendan uch yosh katta.|Муж старше меня на три года.|2
+年下|としした|yoshi kichik|младше (по возрасту)|[年下]の友達に教わった。|Yoshi kichik do'stimdan o'rgandim.|Я научился у младшего друга.|2
+一人っ子|ひとりっこ|yolg'iz farzand|единственный ребёнок|私は[一人っ子]です。|Men yolg'iz farzandman.|Я единственный ребёнок в семье.|2
+目下|めした|o'zidan kichik, tobe|младший по положению|[目下]の人にも丁寧に話す。|Kichiklarga ham hurmat bilan gapiraman.|Вежливо говорю и с младшими.|2
 # Mavhum tushunchalar
 考え|かんがえ|fikr, o'y|мысль, идея|あなたの[考え]を言ってください。|Fikringizni ayting.|Скажи, пожалуйста, что ты думаешь.|3
 事実|じじつ|fakt|факт|これは証明済みの[事実]だ。|Bu isbotlangan fakt.|Это доказанный факт.|3
@@ -2289,6 +3073,89 @@ const RAW = `
 現象|げんしょう|hodisa|явление|この[現象]に関してはまだ物理的な説明がなされていない。|Bu hodisaning hali fizik izohi yo'q.|Физического объяснения этому явлению пока нет.|3
 祈り|いのり|ibodat, duo|молитва|彼女はひざまずいて神に[祈り]をささげた。|U tiz cho'kib Xudoga ibodat qildi.|Она преклонила колени и помолилась Богу.|1
 見通し|みとおし|istiqbol, prognoz|перспектива, прогноз|その法案は今会期中に成立する[見通し]である。|Qonun loyihasi shu sessiyada qabul qilinishi kutilyapti.|Ожидается, что законопроект примут на этой сессии.|1
+アイデア|アイデア|g'oya, fikr|идея|いい[アイデア]が浮かんだ。|Miyamga yaxshi g'oya keldi.|Мне пришла в голову хорошая идея.|3
+あがる|あがる|hayajonlanib o'zini yo'qotmoq|волноваться, теряться (на сцене)|人の前に立つと[あがって]しまう。|Odamlar oldiga chiqsam, hayajonlanib o'zimni yo'qotib qo'yaman.|Перед людьми я теряюсь от волнения.|2
+温かみ|あたたかみ|iliqlik, mehr|теплота|手紙には[温かみ]がある。|Qo'lda yozilgan xatda iliqlik bor.|В письмах есть теплота.|2
+頭に来る|あたまにくる|g'azabi qaynamoq, jahli chiqmoq|взбеситься, выйти из себя|彼の失礼な態度に[頭に来た]。|Uning qo'pol muomalasidan g'azabim qaynadi.|Его грубость меня взбесила.|2
+頭を冷やす|あたまをひやす|o'zini bosib olmoq|остыть, успокоиться|少し[頭を冷やして]考えなさい。|O'zingni bosib olib, o'ylab ko'r.|Остынь и подумай.|2
+厚み|あつみ|qalinlik|толщина|この板は[厚み]が三センチある。|Bu taxtaning qalinligi uch santimetr.|Толщина этой доски три сантиметра.|2
+甘み|あまみ|shirinlik (ta'm)|сладость (вкус)|このトマトは[甘み]がある。|Bu pomidorda shirinlik bor.|В этом помидоре есть сладость.|2
+怪しむ|あやしむ|shubhalanmoq|подозревать|警察はその男を[怪しんで]いる。|Politsiya o'sha odamdan shubhalanyapti.|Полиция подозревает того мужчину.|2
+ありがたさ|ありがたさ|qadr, ne'mat ekani|ценность (того, за что благодарен)|病気になって健康の[ありがたさ]が分かった。|Kasal bo'lib, sog'liqning qadriga yetdim.|Заболев, я понял, как ценно здоровье.|2
+言い張る|いいはる|gapida turib olmoq|настаивать, твердить|彼は自分が正しいと[言い張った]。|U o'zini haq deb turib oldi.|Он упорно твердил, что прав.|2
+痛む|いたむ|og'rimoq|болеть, ныть|昨日から歯が[痛む]。|Kechadan beri tishim og'riyapti.|Со вчерашнего дня болит зуб.|2
+薄まる|うすまる|suyulmoq, kuchi kamaymoq|разбавляться, ослабевать|氷が解けて味が[薄まった]。|Muz erib, ta'mi suyulib qoldi.|Лёд растаял, и вкус разбавился.|2
+薄める|うすめる|suyultirmoq|разбавлять|ジュースを水で[薄める]。|Sharbatga suv qo'shib suyultiraman.|Разбавляю сок водой.|2
+打ち合わせ|うちあわせ|oldindan kelishuv, ish majlisi|рабочее совещание, обсуждение|三時から[打ち合わせ]がある。|Soat uchda ish majlisi bor.|В три часа рабочее совещание.|2
+打ち消す|うちけす|inkor etmoq, yo'qqa chiqarmoq|опровергать, отрицать|彼は噂を[打ち消した]。|U mish-mishni inkor etdi.|Он опроверг слухи.|2
+うらやむ|うらやむ|havas qilmoq, hasad qilmoq|завидовать|人を[うらやんで]も仕方がない。|Boshqalarga hasad qilishdan foyda yo'q.|Нет смысла завидовать другим.|2
+惜しむ|おしむ|ayamoq; achinmoq|жалеть, скупиться|努力を[惜しまない]。|Kuchini ayamaydi.|Он не жалеет усилий.|2
+落ち込む|おちこむ|tushkunlikka tushmoq|пасть духом, расстроиться|試験に落ちて[落ち込んで]いる。|Imtihondan yiqilib, tushkunlikka tushgan.|Он провалил экзамен и расстроен.|2
+各々|おのおの|har biri|каждый|[各々]の意見を書いてください。|Har biringiz o'z fikringizni yozing.|Пусть каждый напишет своё мнение.|2
+面白み|おもしろみ|qiziq joyi|интересность, изюминка|この話には[面白み]がない。|Bu hikoyaning qiziq joyi yo'q.|В этой истории нет изюминки.|2
+重み|おもみ|og'irlik, salmoq|вес, весомость|彼の言葉には[重み]がある。|Uning so'zida salmoq bor.|В его словах есть вес.|2
+お詫び|おわび|uzr, kechirim|извинение|心から[お詫び]いたします。|Chin dildan uzr so'rayman.|Приношу искренние извинения.|2
+悲しみ|かなしみ|qayg'u (〜み: sifatdan ot)|печаль, горе|[悲しみ]を乗り越えた。|Qayg'uni yengib o'tdi.|Он преодолел горе.|2
+かゆみ|かゆみ|qichishish|зуд|薬を塗ると[かゆみ]が止まった。|Malham surtsam, qichishish to'xtadi.|Намазал мазью, и зуд прошёл.|2
+辛み|からみ|achchiqlik|острота (вкуса)|この大根は[辛み]が強い。|Bu turp juda achchiq.|У этой редьки сильная острота.|2
+きっかけ|きっかけ|sabab, turtki|повод, толчок|旅行が日本語を学ぶ[きっかけ]になった。|Sayohat yapon tilini o'rganishimga turtki bo'ldi.|Поездка стала толчком к изучению японского.|2
+苦情|くじょう|shikoyat|жалоба|隣の人から[苦情]が来た。|Qo'shnidan shikoyat keldi.|От соседа поступила жалоба.|2
+くたびれる|くたびれる|charchamoq, toliqmoq|устать, вымотаться|歩きすぎて[くたびれた]。|Ko'p yurib toliqdim.|Я устал от долгой ходьбы.|2
+くつろぐ|くつろぐ|yayrab dam olmoq|расслабиться|家で[くつろぐ]のが一番だ。|Uyda yayrab dam olishga nima yetsin.|Лучше всего расслабиться дома.|2
+苦しみ|くるしみ|azob|страдание|病気の[苦しみ]は本人にしか分からない。|Kasallik azobini faqat bemorning o'zi biladi.|Муки болезни понятны только самому больному.|2
+くるむ|くるむ|o'ramoq|завернуть|赤ちゃんを毛布で[くるむ]。|Chaqaloqni adyolga o'rayman.|Заворачиваю малыша в одеяло.|2
+クレーム|クレーム|e'tiroz, shikoyat (mijozdan)|претензия|客から[クレーム]が来た。|Mijozdan shikoyat tushdi.|Поступила претензия от клиента.|2
+コントロール|コントロール|nazorat, boshqarish|контроль, управление|感情を[コントロール]する。|Hissiyotimni boshqaraman.|Контролирую эмоции.|2
+寂しさ|さびしさ|yolg'izlik hissi (〜さ: -lik)|одиночество, тоска|一人暮らしの[寂しさ]を感じる。|Yolg'iz yashashning g'amginligini his qilaman.|Чувствую тоску одинокой жизни.|2
+サポート|サポート|qo'llab-quvvatlash|поддержка|家族が私を[サポート]してくれた。|Oilam meni qo'llab-quvvatladi.|Семья меня поддержала.|2
+サンプル|サンプル|namuna|образец|無料の[サンプル]をもらった。|Bepul namuna oldim.|Я получил бесплатный образец.|2
+試供品|しきょうひん|sinov namunasi (bepul)|пробник|化粧品の[試供品]を配る。|Kosmetika namunasi tarqatiladi.|Раздают пробники косметики.|2
+静める|しずめる|tinchlantirmoq|успокоить, утихомирить|先生は教室を[静めた]。|O'qituvchi sinfni tinchlantirdi.|Учитель утихомирил класс.|2
+親しみ|したしみ|yaqinlik, mehr|близость, симпатия|新しい先生に[親しみ]を感じる。|Yangi o'qituvchi menga yaqin tuyuladi.|Чувствую симпатию к новому учителю.|2
+親しむ|したしむ|yaqin bo'lmoq, ko'nikmoq|сблизиться, приобщиться|子供の時から本に[親しんで]きた。|Bolaligimdan kitobga mehr qo'yganman.|С детства дружу с книгами.|2
+ジャンル|ジャンル|janr|жанр|どんな[ジャンル]の音楽が好きですか。|Qanday janrdagi musiqani yoqtirasiz?|Какой жанр музыки вы любите?|2
+スケジュール|スケジュール|jadval, reja|расписание, график|来週の[スケジュール]を確認する。|Kelasi hafta jadvalini tekshiraman.|Проверяю график на следующую неделю.|2
+正確さ|せいかくさ|aniqlik|точность|仕事には[正確さ]が必要だ。|Ishda aniqlik kerak.|В работе нужна точность.|2
+背負う|せおう|orqalamoq, zimmasiga olmoq|нести на спине; взвалить на себя|重い荷物を[背負って]歩く。|Og'ir yukni orqalab yuraman.|Иду с тяжёлым грузом на спине.|2
+それぞれ|それぞれ|har biri o'zicha|каждый по-своему|人には[それぞれ]の考えがある。|Har kimning o'z fikri bor.|У каждого своё мнение.|3
+高める|たかめる|oshirmoq, ko'tarmoq|повышать|技術を[高める]努力をする。|Mahoratni oshirishga harakat qilaman.|Стараюсь повысить мастерство.|2
+楽しみ|たのしみ|zavq, intiqlik bilan kutish|удовольствие, предвкушение|旅行を[楽しみ]にしている。|Sayohatni intiqlik bilan kutyapman.|С нетерпением жду поездки.|3
+使い道|つかいみち|ishlatish yo'li|применение|ボーナスの[使い道]を考える。|Mukofotni nimaga ishlatishni o'ylayman.|Думаю, на что потратить премию.|2
+強まる|つよまる|kuchaymoq|усиливаться|風がだんだん[強まって]きた。|Shamol asta-sekin kuchaydi.|Ветер постепенно усилился.|2
+強み|つよみ|kuchli tomon|сильная сторона|語学が彼の[強み]だ。|Til bilish uning kuchli tomoni.|Знание языков — его сильная сторона.|2
+強める|つよめる|kuchaytirmoq|усиливать|火を[強めて]ください。|Olovni kuchaytiring.|Сделайте огонь сильнее.|2
+でたらめ|でたらめ|bo'lmag'ur, uydirma|чепуха, выдумка|[でたらめ]を言うな。|Bo'lmag'ur gap gapirma.|Не говори чепухи.|2
+転居|てんきょ|ko'chish|переезд|[転居]のお知らせを送る。|Ko'chganim haqida xabar yuboraman.|Рассылаю извещение о переезде.|2
+トレーニング|トレーニング|mashg'ulot|тренировка|毎朝[トレーニング]をしている。|Har tong mashq qilaman.|Каждое утро тренируюсь.|2
+苦み|にがみ|achchiq ta'm (qahvadagidek)|горечь|このコーヒーは[苦み]が強い。|Bu qahva ancha achchiq.|У этого кофе сильная горечь.|2
+早まる|はやまる|ertaga surilmoq (oldinga)|переноситься на раньше|会議の時間が[早まった]。|Majlis vaqti oldinga surildi.|Совещание перенесли на более раннее время.|2
+早める|はやめる|oldinga surmoq|перенести на раньше|出発を一時間[早める]。|Jo'nashni bir soat oldinga suramiz.|Переносим отъезд на час раньше.|2
+速まる|はやまる|tezlashmoq|ускоряться|緊張で呼吸が[速まる]。|Hayajondan nafas tezlashadi.|От волнения учащается дыхание.|2
+速める|はやめる|tezlatmoq|ускорять|足を[速めて]駅へ向かう。|Qadamimni tezlatib bekatga boraman.|Ускоряю шаг и иду к станции.|2
+腹が立つ|はらがたつ|jahli chiqmoq|злиться|彼の言い方に[腹が立った]。|Uning gapirishidan jahlim chiqdi.|Меня разозлил его тон.|2
+引き返す|ひきかえす|orqaga qaytmoq|повернуть назад|雪がひどくて[引き返した]。|Qor qalin bo'lib, orqaga qaytdik.|Из-за снегопада мы повернули назад.|2
+広める|ひろめる|tarqatmoq, yoymoq|распространять|日本文化を世界に[広める]。|Yapon madaniyatini dunyoga yoyamiz.|Распространяем японскую культуру в мире.|2
+深まる|ふかまる|chuqurlashmoq|углубляться|話し合って理解が[深まった]。|Suhbatlashib, bir-birimizni yaxshi tushundik.|После беседы понимание углубилось.|2
+深み|ふかみ|chuqurlik, teranlik|глубина|この小説には[深み]がある。|Bu romanda teranlik bor.|В этом романе есть глубина.|2
+深める|ふかめる|chuqurlashtirmoq|углублять|交流を[深める]。|Aloqani mustahkamlaymiz.|Углубляем связи.|2
+へこむ|へこむ|pachoq bo'lmoq; ruhi tushmoq|вмяться; приуныть|車のドアが[へこんだ]。|Mashina eshigi pachoq bo'ldi.|Дверь машины помялась.|2
+報じる|ほうじる|xabar bermoq (OAV)|сообщать (о СМИ)|新聞が事故を[報じた]。|Gazeta halokat haqida yozdi.|Газета сообщила об аварии.|2
+参る|まいる|bormoq (kamtarona); holi qolmaslik|идти (скромно); измучиться|この暑さには[参った]。|Bu issiqdan holim qolmadi.|Эта жара меня доконала.|2
+負かす|まかす|yengmoq|победить|兄を将棋で[負かした]。|Akamni shogida yengdim.|Я обыграл брата в сёги.|2
+丸める|まるめる|dumaloqlamoq|скатать, смять в шарик|紙を[丸めて]捨てる。|Qog'ozni g'ijimlab tashlayman.|Комкаю бумагу и выбрасываю.|2
+ミーティング|ミーティング|yig'ilish|митинг, совещание|朝九時に[ミーティング]がある。|Ertalab to'qqizda yig'ilish bor.|В девять утра совещание.|2
+メッセージ|メッセージ|xabar|сообщение|[メッセージ]を残してください。|Xabar qoldiring.|Оставьте сообщение.|3
+持ち直す|もちなおす|o'nglanmoq|поправиться, восстановиться|祖父の病状が[持ち直した]。|Bobomning ahvoli o'nglandi.|Состояние дедушки улучшилось.|2
+用途|ようと|ishlatilish maqsadi|назначение, применение|この道具は[用途]が広い。|Bu asbob ko'p ishga yaraydi.|У этого инструмента широкое применение.|2
+弱まる|よわまる|susaymoq|ослабевать|風が[弱まって]きた。|Shamol susaydi.|Ветер ослабевает.|2
+弱み|よわみ|zaif tomon|слабое место|相手に[弱み]を見せるな。|Raqibga zaif tomoningni ko'rsatma.|Не показывай сопернику слабость.|2
+弱める|よわめる|susaytirmoq|ослабить|火を[弱めて]十分煮る。|Olovni pasaytirib, o'n daqiqa qaynataman.|Убавляю огонь и варю десять минут.|2
+リラックス|リラックス|bo'shashib dam olish|расслабление|お風呂で[リラックス]する。|Vannada maza qilib dam olaman.|Расслабляюсь в ванне.|2
+レジャー|レジャー|hordiq, ko'ngilochar mashg'ulot|досуг, отдых|休日は[レジャー]を楽しむ。|Dam olish kuni hordiq chiqaraman.|В выходные наслаждаюсь отдыхом.|2
+涼む|すずむ|salqinlamoq|прохлаждаться|木の下で[涼む]。|Daraxt tagida salqinlayman.|Сижу в прохладе под деревом.|2
+マナー|マナー|odob, muomala qoidasi|манеры|食事の[マナー]を守る。|Dasturxon odobiga rioya qilaman.|Соблюдаю правила поведения за столом.|2
+丸まる|まるまる|g'uj bo'lmoq|свернуться клубком|猫がこたつで[丸まって]いる。|Mushuk g'uj bo'lib yotibdi.|Кошка свернулась клубком.|2
+丸み|まるみ|dumaloqlik|округлость|[丸み]のある机を選んだ。|Burchaklari yumaloq stol tanladim.|Я выбрал стол с округлыми краями.|2
 # Sifatlar
 重要|じゅうよう|muhim|важный|君が行くかどうかは[重要]ではない。|Borish-bormasliging muhim emas.|Неважно, пойдешь ты или нет.|3
 激しい|はげしい|kuchli, shiddatli|сильный, яростный|三日間雨が[激しく]降った。|Uch kun kuchli yomg'ir yog'di.|Три дня дождь лил как из ведра.|3
@@ -2373,6 +3240,36 @@ const RAW = `
 簡潔|かんけつ|qisqa va lo'nda|краткий|言い分を[簡潔に]述べよ。|Fikringni lo'nda ayt.|Изложи свои доводы кратко.|1
 醜い|みにくい|xunuk|уродливый|彼女は[醜い]ドレスを着ていました。|U xunuk ko'ylak kiygan edi.|На ней было уродливое платье.|2
 極端|きょくたん|o'ta, haddan oshgan|крайний, чрезмерный|君の言うことは[極端]じゃないか。|Gaping haddan oshib ketmadimi?|Не слишком ли крайне ты выражаешься?|1
+あきらめる|あきらめる|voz kechmoq, umidni uzmoq|сдаться, отказаться (от мечты)|夢を[あきらめないで]ください。|Orzuyingizdan voz kechmang.|Не отказывайтесь от мечты.|2
+あきれる|あきれる|hayron qolib hafsalasi pir bo'lmoq|поражаться (неприятно), диву даваться|彼の言い訳には[あきれた]。|Uning bahonasiga hayron qoldim, hafsalam pir bo'ldi.|Его оправдания меня просто поразили.|2
+あこがれる|あこがれる|havas qilmoq, orzu qilmoq|восхищаться, мечтать (быть как)|子供の時、歌手に[あこがれて]いた。|Bolaligimda qo'shiqchilarga havas qilardim.|В детстве я мечтал быть певцом.|2
+荒い|あらい|qo'pol, shiddatli|грубый, бурный|今日は波が[荒い]。|Bugun to'lqin shiddatli.|Сегодня волны бурные.|2
+粗い|あらい|yirik, dag'al, nozik emas|крупный, грубый (о фактуре)|目の[粗い]布を使う。|To'qilishi siyrak matodan foydalanaman.|Использую ткань с крупным плетением.|2
+慌ただしい|あわただしい|shoshilinch, tig'iz|суетливый, спешный|年末は[慌ただしい]。|Yil oxiri tig'iz bo'ladi.|Конец года суетливый.|2
+未だに|いまだに|hanuzgacha|до сих пор|[未だに]返事が来ない。|Hanuzgacha javob kelmadi.|До сих пор нет ответа.|2
+今や|いまや|hozirda, endilikda|теперь уже|スマホは[今や]生活に欠かせない。|Endilikda smartfonsiz yashab bo'lmaydi.|Смартфон теперь незаменим в жизни.|2
+裏|うら|orqa tomon, teskari tomon|обратная сторона, изнанка|紙の[裏]に名前を書く。|Qog'ozning orqasiga ismimni yozaman.|Пишу имя на обороте листа.|3
+改築|かいちく|qayta qurish (binoni)|перестройка здания|古い家を[改築]した。|Eski uyni qayta qurdik.|Мы перестроили старый дом.|2
+改良|かいりょう|yaxshilash, takomillashtirish|усовершенствование|米の品種を[改良]する。|Guruch navini yaxshilaymiz.|Улучшаем сорт риса.|2
+形|かたち|shakl|форма|雲の[形]がおもしろい。|Bulutning shakli qiziq.|У облака интересная форма.|3
+勝手|かって|o'zboshimcha|самовольный|[勝手]に人の物を使うな。|Birovning narsasini so'ramay ishlatma.|Не пользуйся чужими вещами без спроса.|2
+気軽|きがる|tortinmay, bemalol|непринуждённый, запросто|[気軽]に質問してください。|Bemalol savol bering.|Спрашивайте запросто.|2
+気まぐれ|きまぐれ|injiq, kayfiyatga qarab|капризный, переменчивый|猫は[気まぐれ]だ。|Mushuk injiq bo'ladi.|Кошки капризны.|2
+気まずい|きまずい|noqulay, xijolatli|неловкий|けんかの後は[気まずい]。|Urishgandan keyin noqulay bo'ladi.|После ссоры неловко.|2
+休業|きゅうぎょう|do'kon yopiqligi, faoliyat to'xtashi|временное закрытие (магазина)|店は本日[休業]です。|Do'kon bugun yopiq.|Магазин сегодня закрыт.|2
+気楽|きらく|bemalol, tashvishsiz|беззаботный, непринуждённый|一人暮らしは[気楽]だ。|Yolg'iz yashash bemalol.|Жить одному беззаботно.|2
+くどい|くどい|ezma; (ta'mi) og'ir|нудный; тяжёлый (о вкусе)|説明が[くどい]。|Tushuntirishi ezma.|Объяснение слишком нудное.|2
+険しい|けわしい|tik; qovog'i soliq|крутой; суровый|山道が[険しく]なった。|Tog' yo'li tiklashdi.|Горная дорога стала крутой.|2
+純粋|じゅんすい|sof, beg'ubor|чистый, искренний|子供の心は[純粋]だ。|Bola qalbi beg'ubor.|Детская душа чиста.|2
+たくましい|たくましい|baquvvat, chidamli|крепкий, стойкий|息子は[たくましく]育った。|O'g'lim baquvvat bo'lib o'sdi.|Сын вырос крепким.|2
+頼もしい|たのもしい|ishonchli, suyansa bo'ladigan|надёжный|彼は[頼もしい]先輩だ。|U suyansa bo'ladigan katta hamkasb.|Он надёжный старший коллега.|2
+適当|てきとう|mos; naridan-beri|подходящий; кое-как|[適当]な答えを選びなさい。|Mos javobni tanlang.|Выберите подходящий ответ.|2
+何しろ|なにしろ|nima bo'lganda ham, axir|как-никак, ведь|[何しろ]忙しくて寝る時間もない。|Axir shunchalik bandmanki, uxlashga vaqt yo'q.|Ведь я так занят, что спать некогда.|2
+何となく|なんとなく|nimagadir, shunchaki|почему-то, как-то|今日は[何となく]元気がない。|Bugun nimagadir kayfiyat yo'q.|Сегодня почему-то нет настроения.|2
+鈍い|にぶい|o'tmas; sust|тупой; медлительный|このナイフは切れ味が[鈍い]。|Bu pichoq o'tmas.|Этот нож тупой.|2
+評論|ひょうろん|tanqidiy maqola|критика, рецензия|映画の[評論]を書く。|Film haqida taqriz yozaman.|Пишу рецензию на фильм.|2
+やかましい|やかましい|shovqinli; injiq, talabchan|шумный; придирчивый|隣の部屋が[やかましい]。|Qo'shni xona juda shovqin.|В соседней комнате шумно.|2
+有力|ゆうりょく|kuchli, nufuzli|влиятельный, вероятный|彼は[有力]な候補だ。|U kuchli nomzod.|Он сильный кандидат.|2
 # San'at va sport
 休暇|きゅうか|ta'til|отпуск, каникулы|[休暇]はいつもあっけなく終わる。|Ta'til doim ko'z ochib yumguncha tugaydi.|Выходные всегда заканчиваются слишком быстро.|3
 読書|どくしょ|kitob o'qish|чтение (книг)|私の祖父は[読書]が大好きだ。|Bobom kitob o'qishni juda yaxshi ko'radi.|Мой дедушка обожает чтение.|3
@@ -2450,6 +3347,36 @@ const RAW = `
 場面|ばめん|sahna, vaziyat|сцена, эпизод|その[場面]は彼の記憶の底に留まっていた。|O'sha manzara xotirasida o'rnashib qolgan edi.|Та сцена осталась в глубине его памяти.|3
 演技|えんぎ|ijro, o'yin (aktyor)|игра (актёрская)|彼の[演技]は完璧だった。|Uning ijrosi benuqson edi.|Его игра была безупречна.|3
 台詞|せりふ|aktyor matni|реплика (актёра)|役者は[台詞]を暗記しなければならない。|Aktyor matnini yod olishi kerak.|Актёр должен выучить свой текст.|2
+編み物|あみもの|to'qish, to'qima ish|вязание|祖母の趣味は[編み物]だ。|Buvimning sevimli mashg'uloti to'qish.|Хобби бабушки — вязание.|2
+粗筋|あらすじ|qisqacha mazmun|краткое содержание|映画の[粗筋]を教えて。|Filmning qisqacha mazmunini aytib ber.|Расскажи краткое содержание фильма.|2
+印象的|いんしょうてき|esda qoladigan, ta'sirli|впечатляющий|彼女の笑顔が[印象的]だった。|Uning tabassumi esimda qoldi.|Её улыбка была запоминающейся.|2
+演劇|えんげき|teatr san'ati, spektakl|театральное искусство, спектакль|大学で[演劇]を学んだ。|Universitetda teatr san'atini o'rgandim.|В университете я изучал театральное искусство.|2
+解説|かいせつ|sharh, izoh|комментарий, разъяснение|専門家がニュースを[解説]する。|Mutaxassis yangilikni sharhlaydi.|Эксперт комментирует новости.|2
+活躍|かつやく|faol ishlab ko'zga ko'rinish|успешная деятельность, блистать|彼は世界で[活躍]する選手だ。|U jahonda tanilgan sportchi.|Он спортсмен, блистающий на мировой арене.|2
+客席|きゃくせき|tomoshabin o'rinlari|зрительские места|[客席]から拍手が起きた。|Tomoshabinlar qarsak chaldi.|Из зала раздались аплодисменты.|2
+曲|きょく|kuy, qo'shiq|мелодия, песня|この[曲]が大好きだ。|Bu qo'shiqni juda yaxshi ko'raman.|Обожаю эту песню.|3
+現代語|げんだいご|hozirgi til|современный язык|古典を[現代語]に訳す。|Klassik asarni hozirgi tilga o'giraman.|Перевожу классику на современный язык.|2
+コーチ|コーチ|murabbiy|тренер|サッカーの[コーチ]になった。|Futbol murabbiyi bo'ldim.|Я стал тренером по футболу.|2
+古典|こてん|mumtoz adabiyot|классика|日本の[古典]を読む。|Yapon mumtoz adabiyotini o'qiyman.|Читаю японскую классику.|2
+古典的|こてんてき|mumtoz, klassik|классический|[古典的]な方法だが、効果がある。|Eski, klassik usul, lekin foydali.|Метод классический, но действенный.|2
+裁縫|さいほう|tikuvchilik|шитьё|祖母は[裁縫]が得意だ。|Buvim tikishga usta.|Бабушка хорошо шьёт.|2
+索引|さくいん|ko'rsatkich, indeks (kitobda)|указатель, индекс|本の[索引]で言葉を探す。|Kitob ko'rsatkichidan so'z qidiraman.|Ищу слово в указателе книги.|2
+出場|しゅつじょう|musobaqada qatnashish|участие (в соревновании)|オリンピックに[出場]したい。|Olimpiadada qatnashmoqchiman.|Хочу участвовать в Олимпиаде.|2
+賞金|しょうきん|mukofot puli|денежный приз|優勝して[賞金]をもらった。|G'olib bo'lib, mukofot puli oldim.|Я победил и получил денежный приз.|2
+勝敗|しょうはい|g'alaba-mag'lubiyat|победа или поражение|[勝敗]は最後まで分からない。|Kim yutishi oxirigacha noma'lum.|Исход неясен до самого конца.|2
+賞品|しょうひん|sovrin|приз|[賞品]は自転車だった。|Sovrin velosiped edi.|Призом был велосипед.|2
+勝負|しょうぶ|bellashuv|состязание, поединок|正々堂々と[勝負]しよう。|Halol bellashaylik.|Давай состязаться честно.|2
+随筆|ずいひつ|esse|эссе|有名な作家の[随筆]を読む。|Mashhur yozuvchining essesini o'qiyman.|Читаю эссе известного писателя.|2
+ステージ|ステージ|sahna|сцена|歌手が[ステージ]に立った。|Xonanda sahnaga chiqdi.|Певец вышел на сцену.|2
+攻める|せめる|hujum qilmoq|атаковать|後半は[攻めて]二点取った。|Ikkinchi bo'limda hujum qilib, ikki ochko oldik.|Во втором тайме мы атаковали и забили дважды.|2
+筆者|ひっしゃ|muallif (matn)|автор (текста)|[筆者]の意見を読み取る。|Muallif fikrini tushunaman.|Понимаю мнение автора.|2
+文芸作品|ぶんげいさくひん|adabiy asar|литературное произведение|多くの[文芸作品]が映画になった。|Ko'p adabiy asar film qilingan.|Многие литературные произведения экранизированы.|2
+ベテラン|ベテラン|tajribali usta|ветеран, опытный специалист|彼は二十年の[ベテラン]だ。|U yigirma yillik tajribali usta.|Он опытный специалист с двадцатилетним стажем.|2
+彫る|ほる|o'ymoq|вырезать, гравировать|木に名前を[彫る]。|Yog'ochga ism o'yaman.|Вырезаю имя на дереве.|2
+満員|まんいん|odamga liq to'la|переполненный людьми|[満員]の電車で通勤する。|Liq to'la poyezdda ishga boraman.|Езжу на работу в переполненной электричке.|2
+目次|もくじ|mundarija|оглавление|まず本の[目次]を見る。|Avval kitob mundarijasini ko'raman.|Сначала смотрю оглавление.|2
+敗れる|やぶれる|yengilmoq|потерпеть поражение|決勝で[敗れた]。|Finalda yengildik.|Мы проиграли в финале.|2
+綿|わた|paxta|вата, хлопок|布団に[綿]が入っている。|Ko'rpaga paxta solingan.|В одеяле вата.|2
 # Ovqat va kiyim
 ドレス|ドレス|ko'ylak (ayollar)|платье|彼女は[ドレス]を花で飾った。|U ko'ylagini gullar bilan bezadi.|Она украсила платье цветами.|3
 昼食|ちゅうしょく|tushlik|обед|今日は[昼食]をとる時間がない。|Bugun tushlik qilishga vaqt yo'q.|Сегодня у меня нет времени на обед.|3
@@ -2518,6 +3445,47 @@ const RAW = `
 食糧|しょくりょう|oziq-ovqat zaxirasi|продовольствие|[食糧]が不足している。|Oziq-ovqat yetishmayapti.|Не хватает продовольствия.|3
 鍋|なべ|qozon; qozonda pishgan taom|кастрюля; набэ|夏に[鍋]なんか食べたくない。|Yozda nabe yegim kelmaydi.|Летом не хочется есть набэ.|3
 身なり|みなり|kiyinish, ust-bosh|внешний вид, одежда|こんな[身なり]で外出するのは気が引ける。|Bu ahvolda ko'chaga chiqishga uyalaman.|Мне неловко выходить в таком виде.|1
+味付け|あじつけ|ta'm berish, ziravor solish|приправа, вкус (блюда)|この料理は[味付け]が濃い。|Bu ovqatga ziravor ko'p solingan.|Это блюдо сильно приправлено.|2
+宴会|えんかい|ziyofat, bazm|банкет, застолье|会社の[宴会]に出る。|Kompaniya ziyofatiga boraman.|Иду на корпоративный банкет.|2
+お盆|おぼん|patnis; Obon (ajdodlarni yodlash) bayrami|поднос; праздник Обон|[お盆]でお茶を運ぶ。|Patnisda choy tashiyman.|Несу чай на подносе.|2
+帰す|かえす|(uyiga) qaytarib yubormoq|отпустить домой|子供たちを早く[帰した]。|Bolalarni erta uyiga jo'natdik.|Детей рано отпустили домой.|2
+かぐ|かぐ|hidlamoq|нюхать|犬が靴のにおいを[かいで]いる。|It poyabzalni hidlayapti.|Собака нюхает обувь.|2
+かじる|かじる|tishlamoq, kemirmoq|грызть, откусывать|りんごを[かじった]。|Olmani tishladim.|Я откусил яблоко.|2
+歓迎会|かんげいかい|kutib olish ziyofati|приветственная вечеринка|新入社員の[歓迎会]を開く。|Yangi xodimlar uchun ziyofat beramiz.|Устраиваем вечеринку для новых сотрудников.|2
+行列|ぎょうれつ|navbat, qator|очередь|店の前に[行列]ができている。|Do'kon oldida navbat turibdi.|Перед магазином очередь.|2
+原産|げんさん|asl vatani (o'simlik)|происхождение (растений)|トマトは南米[原産]だ。|Pomidorning asl vatani Janubiy Amerika.|Томаты родом из Южной Америки.|2
+こしょう|こしょう|murch|перец (молотый)|スープに[こしょう]を入れる。|Sho'rvaga murch solaman.|Добавляю в суп перец.|2
+刺身|さしみ|sashimi, xom baliq|сасими|新鮮な[刺身]を食べた。|Yangi uzilgan baliqdan sashimi yedim.|Я поел свежего сасими.|3
+さめる|さめる|sovimoq (ovqat)|остывать|スープが[さめない]うちにどうぞ。|Sho'rva sovumasidan iching.|Ешьте суп, пока не остыл.|2
+塩辛い|しおからい|sho'r|солёный|この漬物は[塩辛い]。|Bu tuzlama juda sho'r.|Эти соленья слишком солёные.|2
+しつこい|しつこい|yopishqoq, shilqim; (ta'mi) og'ir|назойливый; тяжёлый (о еде)|[しつこい]セールスの電話が来る。|Shilqim savdo qo'ng'iroqlari bo'ladi.|Звонят назойливые продавцы.|2
+しゃぶる|しゃぶる|so'rmoq|сосать|赤ちゃんが指を[しゃぶって]いる。|Chaqaloq barmog'ini so'ryapti.|Малыш сосёт палец.|2
+消化|しょうか|hazm qilish|переваривание|うどんは[消化]がいい。|Udon oson hazm bo'ladi.|Удон легко усваивается.|2
+しょう油|しょうゆ|soya sousi|соевый соус|刺身に[しょう油]をつける。|Sashimini soya sousiga botiraman.|Макаю сасими в соевый соус.|3
+しょっぱい|しょっぱい|sho'r (so'zlashuvda)|солёный (разг.)|このスープは[しょっぱい]。|Bu sho'rva sho'r ekan.|Этот суп пересолен.|2
+新年会|しんねんかい|yangi yil ziyofati|новогодняя вечеринка|会社の[新年会]に出る。|Kompaniyaning yangi yil ziyofatiga boraman.|Иду на корпоративный новогодний вечер.|2
+酢|す|sirka|уксус|サラダに[酢]をかける。|Salatga sirka quyaman.|Заправляю салат уксусом.|2
+ぜいたく|ぜいたく|hashamat, isrof|роскошь|[ぜいたく]な食事をした。|To'kin ovqat yedik.|Мы роскошно поели.|2
+送別会|そうべつかい|xayrlashuv ziyofati|прощальная вечеринка|課長の[送別会]を開いた。|Bo'lim boshlig'iga xayrlashuv ziyofati berdik.|Мы устроили прощальный вечер начальнику.|2
+調味料|ちょうみりょう|ziravorlar|приправа|塩は基本の[調味料]だ。|Tuz asosiy ziravor.|Соль — основная приправа.|2
+追加|ついか|qo'shimcha|дополнение|料理を[追加]で注文した。|Qo'shimcha ovqat buyurdim.|Я дозаказал блюда.|2
+つまむ|つまむ|chimchilab olmoq|взять щепоткой|お菓子を[つまんで]食べた。|Shirinlikdan chimdib yedim.|Я взял и съел сладость.|2
+天然|てんねん|tabiiy|природный, натуральный|[天然]の魚は高い。|Tabiiy sharoitdagi baliq qimmat.|Дикая рыба дорогая.|2
+日本産|にほんさん|Yaponiyada yetishtirilgan (〜産: ...dan)|японского производства (о продуктах)|[日本産]の牛肉は高い。|Yapon mol go'shti qimmat.|Японская говядина дорогая.|2
+保存料|ほぞんりょう|konservant|консервант|[保存料]の入っていない食品だ。|Konservantsiz mahsulot.|Продукт без консервантов.|2
+飯|めし|ovqat (erkakcha, dag'al)|еда (грубовато)|[飯]を食いに行こう。|Yur, ovqat yeymiz.|Пошли поедим.|2
+めまい|めまい|bosh aylanishi|головокружение|急に立つと[めまい]がする。|Birdan tursam, boshim aylanadi.|Когда резко встаю, кружится голова.|2
+もたれる|もたれる|suyanmoq; oshqozonga og'ir botmoq|прислониться; лежать тяжестью|壁に[もたれて]立つ。|Devorga suyanib turaman.|Стою, прислонившись к стене.|2
+湯飲み|ゆのみ|piyola (yaponcha choy uchun)|чашка для чая|[湯飲み]にお茶を入れる。|Piyolaga choy quyaman.|Наливаю чай в чашку.|2
+酔い|よい|mastlik|опьянение|風に当たって[酔い]をさます。|Shabadada mastlikni tarqataman.|Трезвею на ветру.|2
+洋食|ようしょく|yevropacha ovqat|европейская кухня|今夜は[洋食]にしよう。|Bugun yevropacha ovqat yeylik.|Сегодня вечером поедим европейское.|2
+洋風|ようふう|yevropacha uslub|в западном стиле|[洋風]の家に住みたい。|Yevropacha uyda yashagim bor.|Хочу жить в доме западного стиля.|2
+和風|わふう|yaponcha uslub|в японском стиле|[和風]のドレッシングが好きだ。|Yaponcha sousni yoqtiraman.|Люблю заправку в японском стиле.|2
+酔っ払い|よっぱらい|mast odam|пьяница|駅に[酔っ払い]がいた。|Bekatda mast odam bor edi.|На станции был пьяный.|2
+和食|わしょく|yapon taomi|японская кухня|朝は[和食]を食べる。|Ertalab yapon taomi yeyman.|По утрам ем японскую еду.|2
+さます|さます|sovitmoq|остудить|お茶を少し[さまして]飲む。|Choyni bir oz sovitib ichaman.|Пью чай, немного остудив.|2
+好き嫌い|すききらい|tanlab yeyish; yoqtirish-yoqtirmaslik|разборчивость (в еде), вкусы|[好き嫌い]しないで食べなさい。|Tanlamasdan ye.|Ешь, не привередничай.|2
+酸っぱい|すっぱい|nordon|кислый|このレモンは[酸っぱい]。|Bu limon nordon.|Этот лимон кислый.|3
 # Joy va buyumlar
 都市|とし|shahar|город|ニューヨークは巨大な[都市]だ。|Nyu-York ulkan shahar.|Нью-Йорк - огромный город.|3
 地域|ちいき|hudud|район, регион|この[地域]は雨が続くでしょう。|Bu hududda yomg'ir davom etadi.|Дожди продолжатся в этой области.|3
@@ -2591,6 +3559,275 @@ const RAW = `
 紐|ひも|ip, bog'ich|верёвка, шнурок|彼女は洗濯物を[紐]にかけた。|U kirni arqonga osdi.|Она повесила бельё на верёвку.|3
 場|ば|joy, sharoit|место, обстановка|このネクタイはこのような[場]にふさわしくありません。|Bu galstuk bunday joyga mos emas.|Этот галстук не подходит к такой обстановке.|3
 端|はし|chet, uch|край, конец|こっちの[端]を持っててくれる？|Bu uchidan ushlab tura olasanmi?|Подержишь за этот конец?|3
+# Iboralar
+足を運ぶ|あしをはこぶ|o'zi borib kelmoq, qadam ranjida qilmoq|наведаться лично, сходить|何度も役所に[足を運んだ]。|Mahkamaga necha marta qatnadim.|Я много раз лично ходил в мэрию.|2
+足を引っ張る|あしをひっぱる|xalaqit bermoq, orqaga tortmoq|тянуть назад, мешать (команде)|私のミスでチームの[足を引っ張った]。|Xatoim bilan jamoani orqaga tortdim.|Своей ошибкой я подвёл команду.|2
+足を延ばす|あしをのばす|yo'l-yo'lakay uzoqroqqa ham o'tmoq|заодно съездить подальше|京都から奈良まで[足を延ばした]。|Kiotodan Naragacha ham o'tib keldik.|Из Киото мы заодно съездили в Нару.|2
+頭が上がらない|あたまがあがらない|oldida bosh ko'tara olmaslik (qarzdorlikdan)|быть в долгу, не сметь возразить|父は母に[頭が上がらない]。|Otam onamning oldida bosh ko'tara olmaydi.|Отец не смеет перечить матери.|2
+頭が痛い|あたまがいたい|boshi og'rimoq, tashvishlanmoq|болеть (о голове); ломать голову|借金のことを考えると[頭が痛い]。|Qarzni o'ylasam, boshim og'riydi.|Как подумаю о долге, голова болит.|2
+頭が固い|あたまがかたい|o'jar, fikri qotib qolgan|твердолобый, негибкий|部長は[頭が固くて]話が通じない。|Boshliqning fikri qotib qolgan, gap uqtirib bo'lmaydi.|Начальник твердолобый, ему ничего не объяснишь.|2
+頭を下げる|あたまをさげる|bosh egmoq, uzr so'ramoq|склонить голову, извиниться|[頭を下げて]頼んだ。|Bosh egib iltimos qildim.|Я попросил, склонив голову.|2
+息が合う|いきがあう|bir-birini tushunib, hamohang ishlamoq|действовать слаженно|二人は[息が合って]いる。|Ular ikkovi hamohang ishlaydi.|Эти двое действуют слаженно.|2
+息が切れる|いきがきれる|nafasi qaytmoq, hansiramoq|запыхаться|階段を上ると[息が切れる]。|Zinadan chiqsam, nafasim qaytadi.|Поднимаясь по лестнице, я запыхиваюсь.|2
+息が長い|いきがながい|uzoq davom etadigan|долговременный, долго живущий|この番組は[息が長い]。|Bu ko'rsatuv uzoq yillardan beri davom etadi.|Эта передача долго живёт в эфире.|2
+腕が上がる|うでがあがる|mahorati oshmoq|улучшаться (о мастерстве)|最近、料理の[腕が上がった]ね。|Keyingi paytda oshpazlik mahorating oshibdi.|В последнее время ты стал лучше готовить.|2
+腕がいい|うでがいい|qo'li gul, mohir|умелый, мастеровитый|あの大工は[腕がいい]。|Anavi duradgorning qo'li gul.|Тот плотник — умелый мастер.|2
+腕を上げる|うでをあげる|mahoratini oshirmoq|повысить мастерство|毎日練習して[腕を上げた]。|Har kuni mashq qilib, mahoratini oshirdi.|Ежедневно тренируясь, он повысил мастерство.|2
+顔が広い|かおがひろい|tanish-bilishi ko'p|иметь широкие связи|彼は業界で[顔が広い]。|Uning bu sohada tanish-bilishi ko'p.|У него широкие связи в отрасли.|2
+肩を落とす|かたをおとす|hafsalasi pir bo'lib yelkasi tushmoq|сникнуть, опустить плечи|試合に負けて[肩を落とした]。|O'yinda yutqazib, yelkasi tushib ketdi.|Проиграв матч, он сник.|2
+気が合う|きがあう|fe'li mos kelmoq|сходиться характерами|彼とはとても[気が合う]。|U bilan fe'limiz juda mos.|Мы с ним отлично ладим.|2
+気が多い|きがおおい|bir narsada turmaydigan, ko'ngli ko'p|непостоянный в увлечениях|姉は[気が多くて]、趣味がよく変わる。|Opamning ko'ngli ko'p, qiziqishi tez-tez o'zgaradi.|Сестра непостоянна, хобби часто меняются.|2
+気が重い|きがおもい|ko'ngli g'ash, istaksiz|тяжело на душе|明日の面接を思うと[気が重い]。|Ertangi suhbatni o'ylasam, ko'nglim g'ash.|При мысли о завтрашнем собеседовании тяжело на душе.|2
+気が利く|きがきく|farosatli, topqir|сообразительный, внимательный|お茶を出すなんて[気が利く]ね。|Choy olib kelibsan, farosating bor ekan.|Чай принёс — какой ты внимательный.|2
+気が進まない|きがすすまない|ko'ngli chopmaslik|не хотеться, душа не лежит|パーティーに行くのは[気が進まない]。|Bazmga borishga ko'nglim chopmayapti.|Мне не хочется идти на вечеринку.|2
+気が済む|きがすむ|ko'ngli joyiga tushmoq|успокоиться, удовлетвориться|自分で確かめないと[気が済まない]。|O'zim tekshirmasam, ko'nglim joyiga tushmaydi.|Не успокоюсь, пока сам не проверю.|2
+気が小さい|きがちいさい|yuraksiz, jur'atsiz|робкий, малодушный|私は[気が小さくて]、文句が言えない。|Yuraksizman, e'tiroz bildirolmayman.|Я робкий и не могу жаловаться.|2
+気が散る|きがちる|diqqati bo'linmoq|отвлекаться|テレビの音で[気が散る]。|Televizor ovozidan diqqatim bo'linyapti.|Звук телевизора меня отвлекает.|2
+気が早い|きがはやい|shoshqaloq|торопыга, забегающий вперёд|もう来年の準備？[気が早い]ね。|Kelasi yilga tayyorgarlikmi? Shoshqaloq ekansan.|Уже готовишься к следующему году? Рано торопишься.|2
+気が短い|きがみじかい|jahli tez, sabrsiz|вспыльчивый, нетерпеливый|祖父は[気が短い]。|Bobomning jahli tez.|Дедушка вспыльчивый.|2
+気が向く|きがむく|ko'ngli tortmoq, xohlab qolmoq|захотеться, быть в настроении|[気が向いたら]来てください。|Ko'nglingiz tortsa, keling.|Приходите, если будет настроение.|2
+気に掛かる|きにかかる|ko'ngildan ketmaslik, tashvishga solmoq|беспокоить, не выходить из головы|母の病気が[気に掛かる]。|Onamning kasalligi ko'nglimdan ketmayapti.|Меня беспокоит болезнь матери.|2
+気に食わない|きにくわない|yoqmaslik, g'ashiga tegmoq|не нравиться, быть не по душе|彼の態度が[気に食わない]。|Uning muomalasi g'ashimga tegadi.|Мне не по душе его поведение.|2
+気にする|きにする|ko'ngliga olmoq, parvo qilmoq|переживать, принимать к сердцу|失敗を[気にするな]。|Xatoni ko'nglingga olma.|Не переживай из-за неудачи.|3
+気を落とす|きをおとす|tushkunlikka tushmoq|падать духом|そんなに[気を落とさないで]。|Buncha tushkunlikka tushma.|Не падай так духом.|2
+気を遣う|きをつかう|izzat-ikrom qilmoq, andisha qilmoq|проявлять внимание, стесняться|私に[気を遣わないで]ください。|Men uchun ovora bo'lmang.|Не беспокойтесь обо мне.|2
+気を取られる|きをとられる|chalg'ib qolmoq|отвлечься|スマホに[気を取られて]転んだ。|Telefonga chalg'ib yiqildim.|Отвлёкся на телефон и упал.|2
+口がうまい|くちがうまい|gapga usta, tilyog'lama|сладкоречивый|あの店員は[口がうまい]。|Anavi sotuvchi gapga usta.|У того продавца язык подвешен.|2
+口が重い|くちがおもい|kamgap|неразговорчивый|父は[口が重い]。|Otam kamgap.|Отец неразговорчив.|2
+口に出す|くちにだす|ovoz chiqarib aytmoq|высказать вслух|思ったことを[口に出して]言う。|O'ylaganimni ochiq aytaman.|Говорю вслух то, что думаю.|2
+口を出す|くちをだす|gapga aralashmoq|вмешиваться (в разговор)|人の話に[口を出すな]。|Birovning gapiga aralashma.|Не вмешивайся в чужой разговор.|2
+首にする|くびにする|ishdan haydamoq|уволить|社長は彼を[首にした]。|Direktor uni ishdan haydadi.|Директор его уволил.|2
+首になる|くびになる|ishdan haydalmoq|быть уволенным|遅刻が多くて[首になった]。|Ko'p kechikib, ishdan haydaldi.|Его уволили за частые опоздания.|2
+心が狭い|こころがせまい|ichi tor|мелочный, нетерпимый|許せないなんて[心が狭い]よ。|Kechirolmasang, iching tor ekan.|Не можешь простить — значит, мелочный.|2
+心が広い|こころがひろい|bag'ri keng|великодушный|彼女は[心が広い]。|Uning bag'ri keng.|Она великодушна.|2
+心を痛める|こころをいためる|yuragi ezilmoq|болеть душой, скорбеть|事故の知らせに[心を痛めた]。|Halokat xabaridan yuragim ezildi.|Весть об аварии ранила мне сердце.|2
+心を込める|こころをこめる|chin dildan qilmoq|вкладывать душу|[心を込めて]料理を作る。|Mehr bilan ovqat pishiraman.|Готовлю с душой.|2
+力を入れる|ちからをいれる|kuch bermoq, e'tibor qaratmoq|уделять силы|この学校は英語に[力を入れて]いる。|Bu maktab ingliz tiliga katta e'tibor beradi.|Эта школа делает упор на английский.|2
+手が空く|てがあく|qo'li bo'shamoq|освободиться|[手が空いたら]手伝って。|Qo'ling bo'shasa, yordam ber.|Освободишься — помоги.|2
+手が掛かる|てがかかる|ko'p mehnat talab qilmoq|требовать много хлопот|小さい子は[手が掛かる]。|Yosh bolaga ko'p qarash kerak.|С маленьким ребёнком много хлопот.|2
+手が足りない|てがたりない|ishchi qo'l yetishmaslik|не хватает рук|忙しくて[手が足りない]。|Ish ko'p, qo'l yetishmayapti.|Работы много, рук не хватает.|2
+手が出ない|てがでない|qurbi yetmaslik|не по карману, не по силам|高すぎて[手が出ない]。|Juda qimmat, qurbim yetmaydi.|Слишком дорого, мне не по карману.|2
+手が離せない|てがはなせない|ishdan bosh ko'tara olmaslik|не мочь оторваться от дела|今、[手が離せない]んです。|Hozir ishdan bosh ko'tara olmayman.|Я сейчас не могу оторваться.|2
+手につかない|てにつかない|ishga qo'li bormaslik|всё валится из рук|心配で仕事が[手につかない]。|Xavotirdan ishga qo'lim bormayapti.|От волнения работа валится из рук.|2
+手を貸す|てをかす|yordam qo'lini cho'zmoq|помочь|ちょっと[手を貸して]ください。|Bir oz yordam bering.|Помогите немного, пожалуйста.|2
+手を借りる|てをかりる|yordam olmoq|прибегнуть к помощи|近所の人の[手を借りた]。|Qo'shnilar yordamini oldim.|Я обратился за помощью к соседям.|2
+手を組む|てをくむ|birga ishlamoq, hamkorlik qilmoq|объединиться|二つの会社が[手を組んだ]。|Ikki kompaniya hamkorlik qildi.|Две компании объединили усилия.|2
+手を出す|てをだす|qo'l urmoq, aralashmoq|ввязаться, взяться|兄は株に[手を出した]。|Akam aksiya savdosiga qo'l urdi.|Брат ввязался в игру на бирже.|2
+手をつける|てをつける|ishni boshlamoq|приступить|まだ宿題に[手をつけて]いない。|Hali uy vazifasini boshlaganim yo'q.|Я ещё не приступал к домашней работе.|2
+鼻が高い|はながたかい|boshi osmonda, faxrlanmoq|гордиться|息子が合格して[鼻が高い]。|O'g'lim imtihondan o'tdi, boshim osmonda.|Сын поступил, и я горжусь.|2
+鼻で笑う|はなでわらう|kalaka qilib kulmoq|презрительно усмехнуться|私の案を[鼻で笑った]。|Taklifimni kalaka qildi.|Он посмеялся над моим предложением.|2
+腹が決まる|はらがきまる|qat'iy qarorga kelmoq|решиться|やっと[腹が決まった]。|Nihoyat, qat'iy qarorga keldim.|Наконец я решился.|2
+腹を決める|はらをきめる|ahd qilmoq|твёрдо решить|会社を辞めようと[腹を決めた]。|Ishdan ketishga ahd qildim.|Я твёрдо решил уйти из компании.|2
+腹を立てる|はらをたてる|jahl qilmoq|рассердиться|父は弟に[腹を立てて]いる。|Otam ukamdan jahli chiqqan.|Отец сердится на брата.|2
+骨が折れる|ほねがおれる|juda qiyin, mashaqqatli|быть трудным, стоить труда|この翻訳は[骨が折れる]。|Bu tarjima juda mashaqqatli.|Этот перевод требует большого труда.|2
+身が入る|みがはいる|berilib ishlamoq|увлечься, сосредоточиться|勉強に[身が入らない]。|O'qishga ko'nglim chopmayapti.|Не могу сосредоточиться на учёбе.|2
+身につける|みにつける|egallamoq; taqmoq|усвоить; надеть|外国語を[身につける]。|Chet tilini egallayman.|Овладеваю иностранным языком.|2
+耳が痛い|みみがいたい|haq gap achchiq tegmoq|неприятно слышать (правду)|母の注意は[耳が痛い]。|Onamning tanbehi menga og'ir botadi.|Мамины замечания неприятны, но справедливы.|2
+耳が早い|みみがはやい|xabarni tez eshitadigan|узнаёт всё первым|もう知っているの？[耳が早い]ね。|Bilib ulguribsanmi? Qulog'ing ding ekan.|Уже знаешь? Быстро до тебя доходит.|2
+耳にする|みみにする|eshitib qolmoq|услышать краем уха|悪い噂を[耳にした]。|Yomon mish-mish eshitib qoldim.|До меня дошёл дурной слух.|2
+耳を貸す|みみをかす|quloq solmoq|выслушать, прислушаться|彼は誰の意見にも[耳を貸さない]。|U hech kimning fikriga quloq solmaydi.|Он ни к чьему мнению не прислушивается.|2
+虫の居所が悪い|むしのいどころがわるい|kayfiyati yo'q, arzimasga jahli chiqadi|встать не с той ноги|今日の父は[虫の居所が悪い]。|Bugun otamning kayfiyati yo'q.|Отец сегодня не в духе.|2
+胸が一杯になる|むねがいっぱいになる|yuragi to'lib ketmoq|переполниться чувствами|別れの時、[胸が一杯になった]。|Xayrlashuvda yuragim to'lib ketdi.|При прощании меня переполнили чувства.|2
+胸を打つ|むねをうつ|yurakka ta'sir qilmoq|тронуть сердце|彼の話は人々の[胸を打った]。|Uning hikoyasi odamlarni ta'sirlantirdi.|Его рассказ тронул людей.|2
+胸を張る|むねをはる|ko'kragini kerib, g'urur bilan|гордо расправить плечи|[胸を張って]帰ってきなさい。|Boshingni baland tutib qayt.|Возвращайся с гордо поднятой головой.|2
+胸に納める|むねにおさめる|ichida saqlamoq|хранить в душе|この話は[胸に納めて]おく。|Bu gapni ichimda saqlayman.|Сохраню этот разговор в тайне.|2
+目がない|めがない|o'lib qolgudek yaxshi ko'rmoq|быть без ума от, обожать|私は甘い物に[目がない]。|Shirinlikni o'lib qolgudek yaxshi ko'raman.|Я обожаю сладкое.|2
+目に浮かぶ|めにうかぶ|ko'z oldiga kelmoq|встать перед глазами|故郷の景色が[目に浮かぶ]。|Vatan manzarasi ko'z oldimga keladi.|Перед глазами встаёт родной пейзаж.|2
+目に付く|めにつく|ko'zga tashlanmoq|бросаться в глаза|駅で赤い看板が[目に付いた]。|Bekatda qizil lavha ko'zimga tashlandi.|На станции мне бросилась в глаза красная вывеска.|2
+目を付ける|めをつける|ko'z tikmoq, nishonga olmoq|положить глаз, приметить|前から[目を付けて]いた靴を買った。|Ko'pdan ko'z tikib yurgan poyabzalimni oldim.|Я купил обувь, на которую давно положил глаз.|2
+目を通す|めをとおす|ko'zdan kechirmoq|просмотреть|会議の前に資料に[目を通す]。|Majlisdan oldin hujjatni ko'zdan kechiraman.|Просматриваю материалы перед совещанием.|2
+顔を貸す|かおをかす|bir oz yonimga kel (gap bor)|уделить минуту (выйти поговорить)|ちょっと[顔を貸して]くれ。|Bir oz yonimga kel, gap bor.|Отойдём на минутку, есть разговор.|2
+顔を出す|かおをだす|ko'rinib o'tmoq, bir kirib o'tmoq|показаться, заглянуть|パーティーに少しだけ[顔を出した]。|Bazmga bir kirib o'tdim.|Я ненадолго заглянул на вечеринку.|2
+口が堅い|くちがかたい|sir saqlaydigan|умеющий хранить секреты|彼女は[口が堅い]から話せる。|U sir saqlaydi, bemalol aytsa bo'ladi.|Она умеет хранить секреты, ей можно рассказать.|2
+口が軽い|くちがかるい|og'zi bo'sh|болтливый, не держит секретов|弟は[口が軽い]。|Ukamning og'zi bo'sh.|Брат не умеет держать язык за зубами.|2
+口が滑る|くちがすべる|og'zidan chiqib ketmoq|проговориться|つい[口が滑って]秘密を話した。|Beixtiyor og'zimdan sir chiqib ketdi.|Я нечаянно проговорился.|2
+口に合う|くちにあう|ta'bga yoqmoq|прийтись по вкусу|日本の料理は[口に合いますか]。|Yapon taomi ta'bingizga yoqadimi?|Вам по вкусу японская еда?|2
+口にする|くちにする|og'ziga olmoq, tilga olmoq|взять в рот; упомянуть|朝から何も[口にして]いない。|Ertalabdan beri og'zimga hech narsa olmadim.|С утра у меня ни крошки во рту не было.|2
+# So'z yasalishi
+アドレス帳|アドレスちょう|manzillar daftari|адресная книга|[アドレス帳]に番号を登録した。|Raqamni manzillar daftariga kiritdim.|Я занёс номер в адресную книгу.|2
+安全性|あんぜんせい|xavfsizlik (darajasi)|безопасность|車の[安全性]を調べる。|Mashinaning xavfsizligini tekshiramiz.|Проверяем безопасность автомобиля.|2
+異業種|いぎょうしゅ|boshqa soha|другая отрасль|[異業種]に転職した。|Boshqa sohaga ishga o'tdim.|Я перешёл работать в другую отрасль.|2
+異民族|いみんぞく|boshqa millat|другой народ, инородцы|[異民族]の文化を尊重する。|Boshqa millat madaniyatini hurmat qilamiz.|Уважаем культуру других народов.|2
+医療用|いりょうよう|tibbiy maqsaddagi (〜用: ... uchun)|медицинского назначения|[医療用]のマスクを買った。|Tibbiy niqob sotib oldim.|Я купил медицинскую маску.|2
+宇宙飛行士|うちゅうひこうし|kosmonavt|космонавт|将来は[宇宙飛行士]になりたい。|Kelajakda kosmonavt bo'lmoqchiman.|В будущем хочу стать космонавтом.|2
+温暖化|おんだんか|iqlimning isishi (〜化: ...lanish)|глобальное потепление|地球の[温暖化]が進んでいる。|Yer iqlimi isib bormoqda.|Глобальное потепление продолжается.|2
+会員証|かいいんしょう|a'zolik kartasi (〜証: guvohnoma)|членский билет|入口で[会員証]を見せる。|Kirishda a'zolik kartasini ko'rsataman.|На входе показываю членский билет.|2
+会計士|かいけいし|buxgalter, auditor (〜士: malakali mutaxassis)|бухгалтер, аудитор|[会計士]の試験を受ける。|Buxgalterlik imtihonini topshiraman.|Сдаю экзамен на бухгалтера.|2
+外交官|がいこうかん|diplomat (〜官: davlat xodimi)|дипломат|彼女は[外交官]として働いている。|U diplomat bo'lib ishlaydi.|Она работает дипломатом.|2
+海水浴場|かいすいよくじょう|dengiz cho'milish joyi (〜場: joy)|морской пляж|[海水浴場]は人でいっぱいだ。|Plyaj odamga to'la.|Морской пляж полон людей.|2
+改訂版|かいていばん|qayta ishlangan nashr (〜版: nashr)|переработанное издание|辞書の[改訂版]が出た。|Lug'atning qayta ishlangan nashri chiqdi.|Вышло переработанное издание словаря.|2
+科学者|かがくしゃ|olim (〜者: shaxs)|учёный|[科学者]が新しい星を発見した。|Olim yangi yulduz kashf etdi.|Учёный открыл новую звезду.|2
+看護師|かんごし|hamshira (〜師: mutaxassis)|медсестра, медбрат|[看護師]が熱を測ってくれた。|Hamshira haroratimni o'lchadi.|Медсестра измерила мне температуру.|3
+危機感|ききかん|xavf hissi (〜感: his)|чувство опасности|会社の将来に[危機感]を持つ。|Kompaniya kelajagidan xavotirdaman.|Чувствую тревогу за будущее компании.|2
+危険性|きけんせい|xavflilik (〜性: xususiyat)|опасность, риск|この薬には[危険性]がある。|Bu dorining xavfi bor.|В этом лекарстве есть риск.|2
+寄付金|きふきん|xayriya puli (〜金: pul)|пожертвование|[寄付金]を集めて学校を建てた。|Xayriya puli yig'ib maktab qurdik.|На пожертвования построили школу.|2
+急上昇|きゅうじょうしょう|keskin ko'tarilish (急〜: keskin)|резкий рост|人気が[急上昇]している。|Mashhurligi keskin oshyapti.|Популярность резко растёт.|2
+旧姓|きゅうせい|turmushgacha bo'lgan familiya (旧〜: eski)|девичья фамилия|仕事では[旧姓]を使っている。|Ishda avvalgi familiyamni ishlataman.|На работе я пользуюсь девичьей фамилией.|2
+急ブレーキ|きゅうブレーキ|keskin tormoz|резкое торможение|バスが[急ブレーキ]をかけた。|Avtobus keskin tormoz berdi.|Автобус резко затормозил.|2
+競技場|きょうぎじょう|stadion|стадион|新しい[競技場]が完成した。|Yangi stadion bitdi.|Построен новый стадион.|2
+競争率|きょうそうりつ|raqobat darajasi (〜率: foiz)|конкурс (уровень)|その大学は[競争率]が高い。|U universitetda raqobat kuchli.|В тот университет высокий конкурс.|2
+許可証|きょかしょう|ruxsatnoma|пропуск, разрешение|[許可証]がないと入れません。|Ruxsatnomasiz kirib bo'lmaydi.|Без пропуска нельзя войти.|2
+金属製|きんぞくせい|metalldan yasalgan (〜製: ...dan)|металлический|[金属製]の箱に入れる。|Metall qutiga solaman.|Кладу в металлическую коробку.|2
+緊張感|きんちょうかん|taranglik hissi|напряжённость|試合には[緊張感]があった。|O'yinda taranglik bor edi.|В матче чувствовалось напряжение.|2
+具体性|ぐたいせい|aniqlik|конкретность|この案には[具体性]がない。|Bu taklifda aniqlik yo'q.|В этом предложении нет конкретности.|2
+具体的|ぐたいてき|aniq, konkret|конкретный|[具体的]に説明してください。|Aniq misol bilan tushuntiring.|Объясните конкретно.|2
+警備員|けいびいん|qo'riqchi (〜員: xodim)|охранник|入口に[警備員]が立っている。|Kirishda qo'riqchi turibdi.|У входа стоит охранник.|2
+血圧計|けつあつけい|qon bosimi o'lchagich (〜計: o'lchagich)|тонометр|[血圧計]で毎朝測る。|Har tong bosimimni o'lchayman.|Каждое утро измеряю давление тонометром.|2
+現時点|げんじてん|hozirgi payt (現〜: hozirgi)|настоящий момент|[現時点]では何も言えない。|Hozircha hech narsa deya olmayman.|На данный момент ничего не могу сказать.|2
+建設業|けんせつぎょう|qurilish sohasi (〜業: soha)|строительная отрасль|父は[建設業]で働いている。|Otam qurilish sohasida ishlaydi.|Отец работает в строительстве.|2
+建築家|けんちくか|me'mor (〜家: ijodkor)|архитектор|有名な[建築家]が設計した。|Mashhur me'mor loyihalagan.|Спроектировал известный архитектор.|2
+建築士|けんちくし|litsenziyali me'mor|дипломированный архитектор|[建築士]の資格を取りたい。|Me'morlik litsenziyasini olmoqchiman.|Хочу получить лицензию архитектора.|2
+限定版|げんていばん|cheklangan nashr|ограниченное издание|[限定版]のCDを手に入れた。|Cheklangan nashrdagi diskni qo'lga kiritdim.|Я достал диск ограниченного выпуска.|2
+好印象|こういんしょう|yaxshi taassurot (好〜: yaxshi)|хорошее впечатление|面接で[好印象]を与えた。|Suhbatda yaxshi taassurot qoldirdi.|На собеседовании он произвёл хорошее впечатление.|2
+高学歴|こうがくれき|oliy ma'lumotli (高〜: yuqori)|высокий уровень образования|[高学歴]でも仕事がない人がいる。|Oliy ma'lumotli bo'lsa ham ishsizlar bor.|Есть безработные и с высоким образованием.|2
+好奇心|こうきしん|qiziquvchanlik (〜心: ko'ngil)|любопытство|子供は[好奇心]が強い。|Bolalar juda qiziquvchan.|Дети очень любопытны.|2
+高機能|こうきのう|ko'p imkoniyatli|многофункциональный|[高機能]なカメラを買った。|Imkoniyati ko'p kamera oldim.|Я купил многофункциональную камеру.|2
+高血圧|こうけつあつ|qon bosimi yuqoriligi|высокое давление|父は[高血圧]で薬を飲んでいる。|Otam bosimi yuqoriligi uchun dori ichadi.|Отец пьёт лекарства от высокого давления.|2
+降水量|こうすいりょう|yog'ingarchilik miqdori (〜量: miqdor)|количество осадков|六月は[降水量]が多い。|Iyunda yog'ingarchilik ko'p.|В июне много осадков.|2
+高性能|こうせいのう|yuqori unumli|высокопроизводительный|[高性能]のパソコンが欲しい。|Kuchli kompyuter olgim bor.|Хочу мощный компьютер.|2
+光熱費|こうねつひ|elektr-gaz to'lovi|плата за свет и газ|冬は[光熱費]が高い。|Qishda elektr va gaz to'lovi qimmat.|Зимой плата за свет и газ высокая.|2
+高齢化|こうれいか|aholining qarishi|старение населения|日本では[高齢化]が進んでいる。|Yaponiyada aholi qarib boryapti.|В Японии население стареет.|2
+今世紀|こんせいき|shu asr (今〜: shu)|нынешний век|[今世紀]最大の発見だ。|Bu asrning eng katta kashfiyoti.|Это величайшее открытие века.|2
+今年度|こんねんど|shu o'quv (moliya) yili|текущий учебный (финансовый) год|[今年度]の予算が決まった。|Shu yilgi byudjet tasdiqlandi.|Утверждён бюджет на текущий год.|2
+最前列|さいぜんれつ|eng oldingi qator (最〜: eng)|первый ряд|[最前列]でライブを見た。|Konsertni eng oldingi qatordan ko'rdim.|Я смотрел концерт из первого ряда.|2
+裁判官|さいばんかん|sudya|судья|[裁判官]が判決を述べた。|Sudya hukmni o'qidi.|Судья огласил приговор.|2
+裁判所|さいばんしょ|sud binosi (〜所: joy)|здание суда|[裁判所]に呼ばれた。|Meni sudga chaqirishdi.|Меня вызвали в суд.|2
+最優先|さいゆうせん|birinchi navbatdagi|высший приоритет|安全を[最優先]にする。|Xavfsizlikni birinchi o'ringa qo'yamiz.|Безопасность — высший приоритет.|2
+撮影所|さつえいじょ|kinostudiya|киностудия|映画の[撮影所]を見学した。|Kinostudiyani tomosha qildik.|Мы посетили киностудию.|2
+失業率|しつぎょうりつ|ishsizlik darajasi|уровень безработицы|[失業率]が下がった。|Ishsizlik darajasi pasaydi.|Уровень безработицы снизился.|2
+実用化|じつようか|amaliyotga joriy etish|практическое внедрение|新技術が[実用化]された。|Yangi texnologiya amaliyotga joriy etildi.|Новую технологию внедрили в практику.|2
+収穫量|しゅうかくりょう|hosil miqdori|урожай (объём)|今年は米の[収穫量]が多い。|Bu yil guruch hosili ko'p.|В этом году большой урожай риса.|2
+住宅街|じゅうたくがい|turar joy mavzesi (〜街: ko'cha, mavze)|жилой район|静かな[住宅街]に住んでいる。|Tinch mavzeda yashayman.|Живу в тихом жилом районе.|2
+充電器|じゅうでんき|quvvatlagich (〜器: asbob)|зарядное устройство|スマホの[充電器]を忘れた。|Telefon quvvatlagichini unutdim.|Я забыл зарядку для телефона.|2
+重労働|じゅうろうどう|og'ir mehnat (重〜: og'ir)|тяжёлый труд|引っ越しは[重労働]だ。|Ko'chish og'ir mehnat.|Переезд — тяжёлый труд.|2
+宿泊料|しゅくはくりょう|tunash haqi (〜料: haq)|плата за проживание|[宿泊料]は一泊一万円です。|Bir kecha tunash o'n ming iyena.|Проживание стоит десять тысяч иен за ночь.|2
+主原料|しゅげんりょう|asosiy xomashyo (主〜: asosiy)|основное сырьё|豆腐の[主原料]は大豆だ。|Tofuning asosiy xomashyosi soya.|Основное сырьё для тофу — соя.|2
+主産地|しゅさんち|asosiy yetishtiriladigan joy|основной район производства|青森はりんごの[主産地]だ。|Aomori — olmaning asosiy makoni.|Аомори — главный район выращивания яблок.|2
+主成分|しゅせいぶん|asosiy tarkib|основной компонент|この薬の[主成分]は何ですか。|Bu dorining asosiy tarkibi nima?|Каков основной компонент этого лекарства?|2
+消火器|しょうかき|o't o'chirgich|огнетушитель|廊下に[消火器]がある。|Yo'lakda o't o'chirgich bor.|В коридоре есть огнетушитель.|2
+商店街|しょうてんがい|savdo ko'chasi|торговая улица|駅前の[商店街]で買い物する。|Bekat oldidagi savdo ko'chasidan xarid qilaman.|Делаю покупки на торговой улице у станции.|2
+消防士|しょうぼうし|o't o'chiruvchi|пожарный|[消防士]が子供を助けた。|O't o'chiruvchi bolani qutqardi.|Пожарный спас ребёнка.|2
+消防署|しょうぼうしょ|o't o'chirish bo'limi (〜署: bo'lim)|пожарная часть|近くに[消防署]がある。|Yaqinda o't o'chirish bo'limi bor.|Рядом есть пожарная часть.|2
+少量|しょうりょう|oz miqdor (少〜: oz)|небольшое количество|[少量]の塩を加える。|Ozgina tuz qo'shaman.|Добавляю небольшое количество соли.|2
+諸事情|しょじじょう|turli sabablar (諸〜: turli)|различные обстоятельства|[諸事情]により中止します。|Turli sabablarga ko'ra bekor qilamiz.|Отменяем по ряду обстоятельств.|2
+進学率|しんがくりつ|o'qishga kirish foizi|доля поступающих|大学[進学率]が上がった。|Universitetga kirish foizi oshdi.|Доля поступающих в вузы выросла.|2
+新学期|しんがっき|yangi o'quv semestri (新〜: yangi)|новый семестр|四月に[新学期]が始まる。|Aprelda yangi semestr boshlanadi.|В апреле начинается новый семестр.|2
+新商品|しんしょうひん|yangi mahsulot|новинка (товар)|[新商品]が今日発売される。|Yangi mahsulot bugun sotuvga chiqadi.|Новинка поступает в продажу сегодня.|2
+新製品|しんせいひん|yangi ishlab chiqarilgan mahsulot|новое изделие|会社が[新製品]を発表した。|Kompaniya yangi mahsulotini taqdim etdi.|Компания представила новое изделие.|2
+新年度|しんねんど|yangi o'quv (moliya) yili|новый учебный (финансовый) год|日本の[新年度]は四月からだ。|Yaponiyada yangi o'quv yili apreldan boshlanadi.|Новый учебный год в Японии начинается с апреля.|2
+信用度|しんようど|ishonchlilik darajasi (〜度: daraja)|степень доверия|この情報は[信用度]が低い。|Bu ma'lumotning ishonchliligi past.|У этой информации низкая достоверность.|2
+生産量|せいさんりょう|ishlab chiqarish hajmi|объём производства|車の[生産量]が世界一だ。|Mashina ishlab chiqarish bo'yicha dunyoda birinchi.|По объёму выпуска машин — первое место в мире.|2
+製造業|せいぞうぎょう|ishlab chiqarish sanoati|обрабатывающая промышленность|[製造業]で働く人が減った。|Ishlab chiqarishda ishlovchilar kamaydi.|Работников в промышленности стало меньше.|2
+正比例|せいひれい|to'g'ri mutanosiblik (正〜: to'g'ri)|прямая пропорциональность|距離は時間に[正比例]する。|Masofa vaqtga to'g'ri mutanosib.|Расстояние прямо пропорционально времени.|2
+税務署|ぜいむしょ|soliq idorasi|налоговая инспекция|[税務署]に書類を出した。|Soliq idorasiga hujjat topshirdim.|Я подал документы в налоговую.|2
+生命力|せいめいりょく|hayotiy kuch (〜力: kuch)|жизненная сила|雑草は[生命力]が強い。|Begona o't yashovchan.|У сорняков сильная жизненная сила.|2
+宣伝費|せんでんひ|targ'ibot xarajati|расходы на рекламу|映画の[宣伝費]は高い。|Film targ'iboti qimmatga tushadi.|Расходы на рекламу фильма высоки.|2
+洗面器|せんめんき|tos|тазик|[洗面器]に水を入れる。|Tosga suv quyaman.|Наливаю воду в тазик.|2
+洗面所|せんめんじょ|yuvinish xonasi|умывальная комната|[洗面所]で手を洗う。|Yuvinish xonasida qo'l yuvaman.|Мою руки в умывальной.|2
+専門家|せんもんか|mutaxassis|специалист, эксперт|[専門家]に相談する。|Mutaxassis bilan maslahatlashaman.|Советуюсь со специалистом.|2
+退職届|たいしょくとどけ|ishdan bo'shash arizasi (〜届: ariza)|заявление об увольнении|会社に[退職届]を出した。|Ishdan bo'shash arizasini berdim.|Я подал заявление об увольнении.|2
+多国籍|たこくせき|ko'p millatli (多〜: ko'p)|многонациональный|[多国籍]の企業で働く。|Ko'p millatli kompaniyada ishlayman.|Работаю в многонациональной компании.|2
+多方面|たほうめん|ko'p soha|разные области|彼女は[多方面]で活躍している。|U ko'p sohada faol.|Она успешна во многих областях.|2
+多用途|たようと|ko'p maqsadli|многоцелевой|[多用途]のナイフが便利だ。|Ko'p maqsadli pichoq qulay.|Многофункциональный нож удобен.|2
+多量|たりょう|ko'p miqdor|большое количество|[多量]の出血があった。|Ko'p qon ketdi.|Была большая потеря крови.|2
+中華風|ちゅうかふう|xitoycha uslub (〜風: uslub)|в китайском стиле|[中華風]のスープを作る。|Xitoycha sho'rva pishiraman.|Готовлю суп по-китайски.|2
+注射器|ちゅうしゃき|shprits|шприц|看護師が[注射器]を準備する。|Hamshira shprits tayyorlaydi.|Медсестра готовит шприц.|2
+超一流|ちょういちりゅう|eng oliy daraja (超〜: o'ta)|экстра-класса|彼は[超一流]の選手だ。|U eng oliy darajadagi sportchi.|Он спортсмен экстра-класса.|2
+超高層ビル|ちょうこうそうビル|osmono'par bino|небоскрёб|駅前に[超高層ビル]が建った。|Bekat oldiga osmono'par bino qurildi.|У станции построили небоскрёб.|2
+挑戦状|ちょうせんじょう|bellashuvga chaqiruv xati (〜状: xat)|вызов (письменный)|相手に[挑戦状]を送る。|Raqibga chaqiruv xati yuboraman.|Посылаю сопернику вызов.|2
+釣り具|つりぐ|baliq ovi anjomlari (〜具: anjom)|рыболовные снасти|[釣り具]を持って海へ行く。|Anjom olib dengizga boraman.|Еду на море со снастями.|2
+低カロリー|ていカロリー|kam kaloriyali (低〜: past)|низкокалорийный|[低カロリー]の食品を選ぶ。|Kam kaloriyali ovqat tanlayman.|Выбираю низкокалорийные продукты.|2
+手品師|てじなし|fokuschi|фокусник|[手品師]が帽子から鳥を出した。|Fokuschi shlyapadan qush chiqardi.|Фокусник достал из шляпы птицу.|2
+手数料|てすうりょう|vositachilik haqi, komissiya|комиссия, сбор|振り込みに[手数料]がかかる。|Pul o'tkazishga komissiya olinadi.|За перевод берут комиссию.|2
+天皇制|てんのうせい|imperatorlik tuzumi (〜制: tuzum)|императорская система|[天皇制]の歴史を調べる。|Imperatorlik tuzumi tarixini o'rganaman.|Изучаю историю императорской системы.|2
+同業者|どうぎょうしゃ|hamkasb (bir sohadagi)|коллега по отрасли|[同業者]と情報を交換する。|Sohadoshlar bilan ma'lumot almashamiz.|Обмениваемся информацией с коллегами по отрасли.|2
+同世代|どうせだい|tengdosh (同〜: bir xil)|одно поколение|[同世代]の友達が多い。|Tengdosh do'stlarim ko'p.|У меня много друзей-ровесников.|2
+同程度|どうていど|bir xil daraja|одинаковая степень|二人の実力は[同程度]だ。|Ikkovining kuchi teng.|Их силы примерно равны.|2
+独立心|どくりつしん|mustaqillik hissi|чувство независимости|妹は[独立心]が強い。|Singlim mustaqil bo'lishga intiladi.|У сестры сильное стремление к независимости.|2
+生演奏|なまえんそう|jonli ijro (生〜: jonli)|живое исполнение|店でピアノの[生演奏]を聞いた。|Kafeda jonli pianino eshitdim.|В кафе я слушал живую игру на пианино.|2
+年賀状|ねんがじょう|yangi yil tabriknomasi|новогодняя открытка|友達に[年賀状]を書く。|Do'stlarimga yangi yil tabrigi yozaman.|Пишу друзьям новогодние открытки.|2
+初公開|はつこうかい|ilk namoyish (初〜: ilk)|первый показ|この絵は日本[初公開]です。|Bu rasm Yaponiyada ilk bor namoyish etilyapti.|Эту картину впервые показывают в Японии.|2
+初出場|はつしゅつじょう|ilk qatnashish|первое участие|[初出場]で優勝した。|Birinchi qatnashishidayoq g'olib bo'ldi.|Он победил при первом же участии.|2
+発電所|はつでんしょ|elektr stansiyasi|электростанция|海の近くに[発電所]がある。|Dengiz yaqinida elektr stansiyasi bor.|У моря есть электростанция.|2
+初舞台|はつぶたい|sahnaga ilk chiqish|дебют на сцене|五歳で[初舞台]を踏んだ。|Besh yoshida sahnaga ilk bor chiqqan.|В пять лет он дебютировал на сцене.|2
+半永久的|はんえいきゅうてき|deyarli abadiy (半〜: yarim)|почти вечный|この素材は[半永久的]に使える。|Bu material deyarli abadiy xizmat qiladi.|Этот материал служит почти вечно.|2
+半世紀|はんせいき|yarim asr|полвека|戦後[半世紀]が過ぎた。|Urushdan keyin yarim asr o'tdi.|После войны прошло полвека.|2
+半そで|はんそで|kalta yeng|короткий рукав|暑いから[半そで]を着る。|Issiq, kalta yengli kiyaman.|Жарко, надену короткий рукав.|2
+半透明|はんとうめい|yarim shaffof|полупрозрачный|[半透明]の袋にごみを入れる。|Chiqindini yarim shaffof xaltaga solaman.|Кладу мусор в полупрозрачный пакет.|2
+反比例|はんぴれい|teskari mutanosiblik (反〜: teskari)|обратная пропорциональность|速さと時間は[反比例]する。|Tezlik va vaqt teskari mutanosib.|Скорость и время обратно пропорциональны.|2
+非公式|ひこうしき|norasmiy (非〜: no-)|неофициальный|[非公式]の会談が行われた。|Norasmiy uchrashuv bo'ldi.|Состоялась неофициальная встреча.|2
+非公開|ひこうかい|yopiq, ommaga ochilmagan|закрытый (для публики)|裁判は[非公開]で行われた。|Sud yopiq o'tdi.|Суд прошёл в закрытом режиме.|2
+筆記具|ひっきぐ|yozuv quroli|письменные принадлежности|試験に[筆記具]を持ってくること。|Imtihonga ruchka-qalam olib keling.|Принесите на экзамен ручки и карандаши.|2
+美容師|びようし|sartarosh (ayollar)|парикмахер|[美容師]に髪を切ってもらう。|Sartaroshga soch oldiraman.|Стригусь у парикмахера.|2
+表面化|ひょうめんか|yuzaga chiqish|выход наружу (о проблеме)|会社の問題が[表面化]した。|Kompaniya muammosi yuzaga chiqdi.|Проблемы компании вышли наружу.|2
+評論家|ひょうろんか|tanqidchi|критик|有名な[評論家]がほめた。|Mashhur tanqidchi maqtadi.|Известный критик похвалил.|2
+不可能|ふかのう|imkonsiz (不〜: -siz, no-)|невозможный|一日で終えるのは[不可能]だ。|Bir kunda tugatish imkonsiz.|Закончить за день невозможно.|2
+不気味|ぶきみ|vahimali|жуткий|森から[不気味]な音がする。|O'rmondan vahimali tovush kelyapti.|Из леса доносится жуткий звук.|2
+普及率|ふきゅうりつ|tarqalish darajasi|степень распространения|スマホの[普及率]は九割を超えた。|Smartfon tarqalishi to'qson foizdan oshdi.|Распространённость смартфонов превысила девяносто процентов.|2
+不器用|ぶきよう|qo'lidan ish kelmaydigan|неуклюжий, неумелый|私は手先が[不器用]だ。|Qo'lim nozik ishga kelishmaydi.|У меня неумелые руки.|2
+副作用|ふくさよう|nojo'ya ta'sir (副〜: yondosh)|побочное действие|この薬は[副作用]が少ない。|Bu dorining nojo'ya ta'siri kam.|У этого лекарства мало побочных действий.|2
+不作法|ぶさほう|odobsizlik|невоспитанность|食事中に[不作法]なことをするな。|Ovqat paytida odobsizlik qilma.|Не веди себя невоспитанно за едой.|2
+変更届|へんこうとどけ|o'zgarish haqida ariza|заявление об изменении|住所の[変更届]を出す。|Manzil o'zgargani haqida ariza beraman.|Подаю заявление о смене адреса.|2
+弁護士|べんごし|advokat|адвокат|[弁護士]に相談した。|Advokat bilan maslahatlashdim.|Я посоветовался с адвокатом.|2
+編集者|へんしゅうしゃ|muharrir|редактор|雑誌の[編集者]になりたい。|Jurnal muharriri bo'lmoqchiman.|Хочу стать редактором журнала.|2
+保育所|ほいくしょ|bolalar bog'chasi|детский сад, ясли|子供を[保育所]に預けて働く。|Bolani bog'chaga berib ishlayman.|Работаю, отдав ребёнка в садик.|2
+保健所|ほけんじょ|sog'liqni saqlash markazi|санитарная служба, центр здоровья|[保健所]が食堂を検査する。|Sog'liqni saqlash markazi oshxonani tekshiradi.|Санслужба проверяет столовую.|2
+保証金|ほしょうきん|kafolat puli|залог|部屋を借りる時、[保証金]を払う。|Uy ijaraga olganda kafolat puli to'lanadi.|При аренде вносят залог.|2
+未完成|みかんせい|tugallanmagan (未〜: hali ...magan)|незаконченный|この絵は[未完成]だ。|Bu rasm tugallanmagan.|Эта картина не закончена.|2
+未発表|みはっぴょう|hali e'lon qilinmagan|неопубликованный|作家の[未発表]の作品が見つかった。|Yozuvchining e'lon qilinmagan asari topildi.|Нашли неопубликованное произведение писателя.|2
+身分証|みぶんしょう|shaxsni tasdiqlovchi hujjat|удостоверение личности|[身分証]を見せてください。|Shaxsingizni tasdiqlovchi hujjatni ko'rsating.|Покажите удостоверение личности.|2
+無気力|むきりょく|lanj, g'ayratsiz|апатичный (без сил)|試験に落ちて[無気力]になった。|Imtihondan yiqilib, hech narsaga xohishim qolmadi.|Провалив экзамен, я впал в апатию.|2
+無許可|むきょか|ruxsatsiz (無〜: -siz)|без разрешения|[無許可]で写真を撮るな。|Ruxsatsiz suratga olma.|Не снимай без разрешения.|2
+無反応|むはんのう|javobsiz, befarq|отсутствие реакции|呼んでも[無反応]だった。|Chaqirsam ham javob bermadi.|Я звал, но реакции не было.|2
+名曲|めいきょく|mashhur kuy (名〜: mashhur)|знаменитая мелодия|これは時代を超えた[名曲]だ。|Bu zamonlar osha yashaydigan kuy.|Это вечная мелодия.|2
+名場面|めいばめん|esda qolarli sahna|знаменитая сцена|映画の[名場面]を思い出す。|Filmning mashhur sahnasini eslayman.|Вспоминаю знаменитую сцену из фильма.|2
+名勝負|めいしょうぶ|unutilmas bellashuv|легендарный поединок|昨日の試合は[名勝負]だった。|Kechagi o'yin unutilmas bo'ldi.|Вчерашний матч был легендарным.|2
+免許証|めんきょしょう|guvohnoma (haydovchilik)|водительские права|[免許証]を家に忘れた。|Haydovchilik guvohnomamni uyda qoldiribman.|Я забыл права дома.|2
+優先度|ゆうせんど|muhimlik darajasi|приоритет|[優先度]の高い仕事から始める。|Eng muhim ishdan boshlayman.|Начинаю с самых приоритетных задач.|2
+湯沸かし器|ゆわかしき|suv isitgich|водонагреватель|[湯沸かし器]が壊れた。|Suv isitgich buzildi.|Сломался водонагреватель.|2
+予防法|よぼうほう|oldini olish usuli (〜法: usul)|способ профилактики|風邪の[予防法]を教えてください。|Shamollashning oldini olish usulini ayting.|Расскажите, как предупредить простуду.|2
+学生証|がくせいしょう|talabalik guvohnomasi|студенческий билет|[学生証]を見せると安くなる。|Talabalik guvohnomasini ko'rsatsangiz arzon bo'ladi.|По студенческому билету дешевле.|2
+各分野|かくぶんや|har bir soha (各〜: har bir)|каждая область|[各分野]の専門家が集まった。|Har sohaning mutaxassislari yig'ildi.|Собрались специалисты разных областей.|2
+小遣い帳|こづかいちょう|cho'ntak puli daftari|тетрадь карманных расходов|娘は[小遣い帳]をつけている。|Qizim cho'ntak puli hisobini yozib boradi.|Дочь ведёт тетрадь карманных расходов.|2
+自営業|じえいぎょう|o'z biznesi, yakka tadbirkorlik|собственное дело, самозанятость|父は[自営業]で、店を持っている。|Otam tadbirkor, o'z do'koni bor.|Отец — предприниматель, у него свой магазин.|2
+年代別|ねんだいべつ|yosh guruhlari bo'yicha (〜別: ... bo'yicha)|по возрастным группам|結果を[年代別]に比べる。|Natijani yosh guruhlari bo'yicha solishtiraman.|Сравниваю результаты по возрастным группам.|2
+真向かい|まむかい|ro'parasi (真〜: ayni)|прямо напротив|駅の[真向かい]にホテルがある。|Bekatning naq ro'parasida mehmonxona bor.|Прямо напротив станции есть отель.|2
+# Taqlid so'zlar
+いらいら|いらいら|asabiylashish, jahl|раздражение, нервничать|渋滞で[いらいら]した。|Tirbandlikdan asabim buzildi.|Пробка меня раздражала.|2
+おっとり|おっとり|og'ir-bosiq, xotirjam|спокойный, неторопливый|彼女は[おっとり]した性格だ。|Uning fe'li og'ir-bosiq.|У неё спокойный характер.|2
+きびきび|きびきび|chaqqon, epchil|проворно, бойко|店員が[きびきび]と働いている。|Sotuvchi chaqqon ishlayapti.|Продавец проворно работает.|2
+くたくた|くたくた|holdan toygan|измотанный|今日は[くたくた]に疲れた。|Bugun charchab holdan toydim.|Сегодня я совсем измотан.|2
+ぐちゃぐちゃ|ぐちゃぐちゃ|ivirsigan, ezilgan|вперемешку, всмятку|引き出しの中が[ぐちゃぐちゃ]だ。|Tortmaning ichi ivirsib yotibdi.|В ящике полный беспорядок.|2
+くよくよ|くよくよ|siqilib, ezilib|переживать, терзаться|小さいことで[くよくよ]するな。|Mayda narsaga siqilma.|Не терзайся из-за мелочей.|2
+こつこつ|こつこつ|sekin-asta, tinmay|упорно, шаг за шагом|毎日[こつこつ]勉強する。|Har kuni tinmay o'qiyman.|Каждый день упорно занимаюсь.|2
+しっとり|しっとり|namchil, mayin|слегка влажный, мягкий|[しっとり]した肌になる。|Teri mayin va namchil bo'ladi.|Кожа становится мягкой и увлажнённой.|2
+しみじみ|しみじみ|chuqur his qilib|глубоко, проникновенно|親のありがたさを[しみじみ]感じる。|Ota-onaning qadrini chuqur his qilaman.|Глубоко ощущаю, как дороги родители.|2
+じめじめ|じめじめ|zax, nam|сыро|梅雨は[じめじめ]して気持ち悪い。|Yomg'ir mavsumi zax bo'lib, yoqimsiz.|В сезон дождей сыро и неприятно.|2
+すんなり|すんなり|osongina, qarshiliksiz|легко, без возражений|提案は[すんなり]通った。|Taklif osongina o'tdi.|Предложение прошло легко.|2
+そわそわ|そわそわ|betoqat, bezovta|беспокойно, ёрзая|発表の前で[そわそわ]している。|Natija oldidan betoqat bo'lib turibdi.|Он нервничает перед объявлением результатов.|2
+つくづく|つくづく|chuqur, chin dildan|глубоко, всерьёз|仕事が[つくづく]いやになった。|Ishdan butunlay ko'nglim qoldi.|Работа мне вконец опротивела.|2
+てきぱき|てきぱき|chaqqon, tez-tez|расторопно|彼女は[てきぱき]と仕事をする。|U ishni chaqqon bajaradi.|Она работает расторопно.|2
+どっさり|どっさり|uyum-uyum, juda ko'p|целая куча|宿題が[どっさり]出た。|Bir dunyo uy vazifasi berildi.|Задали целую кучу уроков.|2
+にやにや|にやにや|tirjayib|ухмыляясь|何を[にやにや]しているの？|Nega tirjayyapsan?|Чего ухмыляешься?|2
+のびのび|のびのび|erkin, yayrab|привольно, свободно|子供は田舎で[のびのび]育った。|Bola qishloqda erkin o'sdi.|Ребёнок рос на деревенском приволье.|2
+のろのろ|のろのろ|sudralib, imillab|еле-еле, медленно|渋滞で車が[のろのろ]進む。|Tirbandlikda mashinalar imillab yuradi.|В пробке машины еле ползут.|2
+はきはき|はきはき|dona-dona, dadil|чётко, бойко|[はきはき]と答えなさい。|Dona-dona qilib javob ber.|Отвечай чётко.|2
+びっしょり|びっしょり|shalabbo|насквозь мокрый|汗で[びっしょり]になった。|Terdan shalabbo bo'ldim.|Я насквозь промок от пота.|2
+びっしり|びっしり|g'ij-g'ij to'la|вплотную, битком|予定が[びっしり]入っている。|Jadvalim g'ij-g'ij to'la.|Расписание забито под завязку.|2
+ひっそり|ひっそり|jimjit|тихо, безлюдно|夜の町は[ひっそり]している。|Tunda shahar jimjit.|Ночью в городе тихо.|2
+ひやひや|ひやひや|yurak hovuchlab|в страхе, на нервах|落ちないかと[ひやひや]した。|Yiqilib tushmasin deb yurak hovuchladim.|Я весь извёлся: не упадёт ли.|2
+ひんやり|ひんやり|salqin, muzdekkina|прохладно|部屋が[ひんやり]して気持ちいい。|Xona salqin, yoqimli.|В комнате приятная прохлада.|2
+へとへと|へとへと|holdan toyib|без сил|一日中働いて[へとへと]だ。|Kun bo'yi ishlab, holdan toydim.|Работал весь день и без сил.|2
+ぽかぽか|ぽかぽか|iliqqina|тепло, приятно греет|今日は[ぽかぽか]と暖かい。|Bugun iliqqina, yoqimli.|Сегодня приятно тепло.|2
+ほやほや|ほやほや|issiqqina, endigina|тёпленький, новоиспечённый|二人は新婚[ほやほや]だ。|Ikkovi endigina turmush qurgan.|Они только-только поженились.|2
+ぼろぼろ|ぼろぼろ|titilib ketgan|изорванный, ветхий|辞書が[ぼろぼろ]になった。|Lug'at titilib ketdi.|Словарь истрепался.|2
+むかむか|むかむか|ko'ngli aynib; g'azabi qaynab|тошнит; злость берёт|食べすぎて胸が[むかむか]する。|Ko'p yeb, ko'nglim ayniyapti.|Я переел, и меня мутит.|2
+めちゃくちゃ|めちゃくちゃ|ostin-ustun; juda ham|полный беспорядок; ужасно|地震で部屋が[めちゃくちゃ]になった。|Zilziladan xona ostin-ustun bo'ldi.|После землетрясения в комнате полный хаос.|2
+くっきり|くっきり|aniq-tiniq (ko'rinish)|отчётливо|今日は富士山が[くっきり]見える。|Bugun Fudzi tog'i aniq ko'rinyapti.|Сегодня Фудзи видна отчётливо.|2
+ぐったり|ぐったり|holsiz, shalpayib|обессиленно|暑さで犬が[ぐったり]している。|Issiqdan it shalpayib yotibdi.|От жары собака лежит без сил.|2
+ずっしり|ずっしり|zil-zambil|увесисто|かばんは[ずっしり]重い。|Sumka zil-zambil og'ir.|Сумка увесистая.|2
+ずばり|ずばり|aniq-ravshan, dangal|прямо, метко|彼は欠点を[ずばり]指摘した。|U kamchilikni dangal aytdi.|Он прямо указал на недостаток.|2
+すれすれ|すれすれ|tegay-tegay deb, zo'rg'a|впритирку, на грани|車が壁[すれすれ]を通った。|Mashina devorga tegay deb o'tdi.|Машина прошла впритирку к стене.|2
 `;
 const WORDS = [];
 { let cat; for (const l of RAW.trim().split('\n')) {

@@ -10,7 +10,7 @@ const TIL = { eng: 'ingliz', dut: 'golland', ger: 'nemis', fre: 'fransuz', por: 
 const segs = t => t.seg && t.seg !== '?' ? t.seg.split('/').map(s => { const [c, r, k] = s.split(':'); return { c, r, k: k || '' }; }) : [];
 
 const TUR = { 漢語: "on o'qilishli so'z", 和語: "sof yaponcha so'z", 外来語: "o'zlashma so'z", 混種語: "aralash so'z", 熟字訓: 'yaxlit o\'qiladigan so\'z', 当て字: 'tovushi uchun yozilgan', 'ひらがな語': 'hiragana bilan yoziladi', '擬音語・擬態語': 'taqlidiy so\'z' };
-const OZGA = new Set(['小切手', '微笑む', '図々しい', '年中', '真っ赤', '真っ青']);
+const OZGA = new Set(['小切手', '微笑む', '図々しい', '年中', '真っ赤', '真っ青', '天皇', '天皇制', '日本列島', '日本産']);
 // so'zning kelib chiqish turi (語種) o'qilish bo'laklaridan aniqlanadi
 function manba(x) {
   const t = TAHLIL.get(x.w), kn = segs(t).filter(s => s.k).map(s => s.k[0]), kt = /[ァ-ヺ]/.test(x.w), al = /[A-Za-zＡ-Ｚ]/.test(x.w);

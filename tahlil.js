@@ -192,20 +192,35 @@ const KANJI_RAW = `
 続|davom etish|ゾク ショク コウ|つづ.く つづ.ける つぐ.ない|13|
 促|shoshirish, undash|ソク|うなが.す|9|i亻足
 要|zarur, muhim|ヨウ|い.る かなめ|9|
+一|bir|イチ イツ|ひと- ひと.つ|1|
+流|oqish|リュウ ル|なが.れる なが.れ なが.す -なが.す|10|
+思|o'ylash|シ|おも.う おもえら.く おぼ.す|9|i田心
+芸|san'at|ゲイ ウン|う.える のり わざ|7|
+能|qobiliyat|ノウ|よ.く あた.う|10|p
+界|dunyo, chegara|カイ||9|f田介かい
+月|oy|ゲツ ガツ|つき|4|p
+研|charxlash; tadqiq|ケン|と.ぐ|9|
+本|asl; kitob|ホン|もと|5|i木一
+金|pul; oltin|キン コン ゴン|かね かな- -がね|8|p
+重|og'ir; ustma-ust|ジュウ チョウ|え おも.い おも.り おも.なう|9|i千里
+役|vazifa, rol|ヤク エキ||7|i彳殳
+利|foyda|リ|き.く|7|i禾刂
+害|ziyon|ガイ||10|
+指|barmoq; ko'rsatish|シ|ゆび さ.す -さ.し|9|
+示|ko'rsatish|ジ シ|しめ.す|5|p
+率|nisbat; boshlab borish|ソツ リツ シュツ|ひき.いる|11|
 契|shartnoma|ケイ|ちぎ.る|9|
 約|va'da|ヤク|つづ.まる つづ.める つづま.やか|9|
 予|oldindan|ヨ シャ|あらかじ.め|4|
 算|hisob|サン|そろ|14|i⺮具
 費|xarajat|ヒ|つい.やす つい.える|12|
 税|soliq|ゼイ||12|
-金|pul; oltin|キン コン ゴン|かね かな- -がね|8|p
 景|manzara|ケイ||12|i日京
 気|ruh, havo, kayfiyat|キ ケ|いき き|6|
 貯|jamg'arish|チョ|た.める たくわ.える|12|f貝宁ちょ
 輸|tashish|ユ シュ||16|
 値|narx, qiymat|チ|ね あたい|10|
 段|pog'ona|ダン タン||9|
-利|foyda|リ|き.く|7|i禾刂
 益|foyda, naf|エキ ヤク|ま.す|10|i水皿
 払|to'lash|フツ ヒツ ホツ|はら.う -はら.い -ばら.い|5|
 借|qarzga olish|シャク|か.りる|10|f亻昔しゃく
@@ -244,7 +259,6 @@ const KANJI_RAW = `
 販|sotish|ハン||11|f貝反はん
 替|almashtirish|タイ|か.える か.え- か.わる|12|
 損|zarar|ソン|そこ.なう そこな.う -そこ.なう そこ.ねる|13|
-害|ziyon|ガイ||10|
 賭|garov tikish|ト|か.ける かけ|15|
 硬|qattiq|コウ|かた.い|12|f石更こう
 貨|yuk, tovar; pul|カ|たから|11|f貝化か
@@ -297,6 +311,29 @@ const KANJI_RAW = `
 沢|botqoqlik; mo'llik|タク|さわ うるお.い うるお.す つや|7|
 額|summa; peshona|ガク|ひたい|18|
 宝|xazina|ホウ|たから|8|i宀玉
+源|manba|ゲン|みなもと|13|f氵原げん
+式|marosim; uslub|シキ||6|
+黒|qora|コク|くろ くろ.ずむ くろ.い|11|
+済|tugash, hal bo'lish|サイ セイ|す.む -ず.み -ずみ す.まない|11|
+危|xavf|キ|あぶ.ない あや.うい あや.ぶむ|6|
+機|mexanizm; fursat|キ|はた|16|i木幾
+減|kamayish|ゲン|へ.る へ.らす|12|f氵咸げん
+荷|yuk|カ|に|10|f艹何か
+製|ishlab chiqarish|セイ||14|i制衣
+田|dala|デン|た|5|p
+耕|yer haydash|コウ|たがや.す|10|
+蓄|jamlash|チク|たくわ.える|13|f艹畜ちく
+預|omonat qo'yish|ヨ|あず.ける あず.かる|13|f頁予よ
+天|osmon|テン|あまつ あめ あま-|4|
+然|shunday holat|ゼン ネン|しか しか.り しか.し さ|12|
+電|elektr|デン||13|
+意|fikr, niyat|イ||13|
+先|oldin, old|セン|さき ま.ず|6|
+農|dehqonchilik|ノウ||13|
+返|qaytarish|ヘン|かえ.す -かえ.す かえ.る -かえ.る|7|i辶反
+子|bola|シ ス ツ|こ -こ ね|3|p
+息|nafas|ソク|いき|10|i自心
+強|kuchli|キョウ ゴウ|つよ.い つよ.まる つよ.める し.いる|11|
 図|chizma, xarita|ズ ト|え はか.る|7|
 建|qurish|ケン コン|た.てる た.て -だ.て た.つ|9|
 築|bino qilish|チク|きず.く|16|
@@ -304,7 +341,6 @@ const KANJI_RAW = `
 法|qonun, usul|ホウ ハッ ホッ|のり|8|i氵去
 柱|ustun|チュウ|はしら|9|
 床|pol; to'shak|ショウ|とこ ゆか|7|
-天|osmon|テン|あまつ あめ あま-|4|
 井|quduq|セイ ショウ|い|4|p
 屋|uy, do'kon|オク|や|9|
 根|ildiz|コン|ね -ね|10|f木艮こん
@@ -319,10 +355,9 @@ const KANJI_RAW = `
 居|turish, bo'lish|キョ コ|い.る -い お.る|8|f户古こ
 間|oraliq|カン ケン|あいだ ま あい|12|i門日
 住|yashash|ジュウ ヂュウ チュウ|す.む す.まう -ず.まい|7|i亻主
-柵|panjara to'siq|サク サン|しがら.む しがらみ とりで やらい|9|
+柵|panjara to'siq|サク サン|しがら.む しがらみ とりで やらい|9|i木冊
 枠|rom, hoshiya||わく|8|
 梯|narvon|テイ タイ|はしご|11|f木弟てい
-子|bola|シ ス ツ|こ -こ ね|3|p
 煙|tutun|エン|けむ.る けむり けむ.い|13|
 突|turtish; to'satdan|トツ カ|つ.く|8|i穴犬
 垣|chetan|エン|かき|9|
@@ -350,7 +385,6 @@ const KANJI_RAW = `
 備|tayyorlab qo'yish|ビ|そな.える そな.わる つぶさ.に|12|
 故|sabab; hodisa; eski|コ|ゆえ ふる.い もと|9|f攵古こ
 障|to'siq|ショウ|さわ.る|14|
-製|ishlab chiqarish|セイ||14|i制衣
 点|nuqta|テン|つ.ける つ.く た.てる さ.す|9|
 操|boshqarish|ソウ サン|みさお あやつ.る|16|f扌喿そう
 燃|yonish|ネン|も.える も.やす も.す|16|f火然ねん
@@ -358,10 +392,8 @@ const KANJI_RAW = `
 度|daraja; marta|ド ト タク|たび -た.い|9|
 圧|bosim|アツ エン オウ|お.す へ.す おさ.える お.さえる|5|
 性|tabiat, jins|セイ ショウ|さが|8|f忄生せい
-能|qobiliyat|ノウ|よ.く あた.う|10|p
 生|hayot, tug'ilish|セイ ショウ|い.きる い.かす い.ける う.まれる|5|
 質|sifat, modda|シツ シチ チ|たち ただ.す もと わりふ|15|f貝斦しつ
-機|mexanizm; fursat|キ|はた|16|i木幾
 械|asbob|カイ|かせ|11|f木戒かい
 石|tosh|セキ シャク コク|いし|5|
 油|moy|ユ ユウ|あぶら|8|f氵由ゆ
@@ -372,7 +404,6 @@ const KANJI_RAW = `
 師|ustoz, usta|シ|いくさ|10|
 炭|ko'mir|タン|すみ|9|
 銀|kumush|ギン|しろがね|14|
-電|elektr|デン||13|
 池|hovuz|チ|いけ|6|
 調|sozlash; tekshirish|チョウ|しら.べる しら.べ ととの.う ととの.える|15|
 整|tartibga solish|セイ|ととの.える ととの.う|16|
@@ -389,7 +420,31 @@ const KANJI_RAW = `
 鉱|ruda|コウ|あらがね|13|
 欠|yetishmaslik|ケツ ケン|か.ける か.く|4|
 陥|cho'kib tushish|カン|おちい.る おとしい.れる|10|
+遺|qoldirish|イ ユイ|のこ.す|15|i辶貴
+伝|yetkazish|デン テン|つた.わる つた.える つた.う つだ.う|6|
+科|fan, bo'lim|カ||9|i禾斗
+学|o'qish, ilm|ガク|まな.ぶ|8|
 感|his|カン||13|
+染|bo'yash|セン|そ.める そ.まる し.みる し.み|9|
+術|usul, san'at|ジュツ|すべ|11|
+的|nishon; -ga oid|テキ|まと|8|
+績|yutuq|セキ||17|i糹責
+菌|mikrob, zamburug'|キン||11|f艹囷きん
+携|olib yurish|ケイ|たずさ.える たずさ.わる|13|
+帯|belbog'; hudud|タイ|お.びる おび|10|
+話|gap|ワ|はな.す はなし|13|i言舌
+賞|mukofot|ショウ|ほ.める|15|
+者|kishi|シャ|もの|8|
+丈|uzunlik; bardam|ジョウ|たけ だけ|3|
+夫|er|フ フウ ブ|おっと それ|4|
+化|-lashish, o'zgarish|カ ケ|ば.ける ば.かす ふ.ける け.する|4|
+信|ishonch|シン||9|
+網|to'r|モウ|あみ|14|f糹罔もう
+長|uzun; boshliq|チョウ|なが.い おさ|8|p
+想|tasavvur|ソウ ソ|おも.う|13|f心相そう
+標|belgi|ヒョウ|しるべ しるし|15|f木票ひょう
+種|urug'; tur|シュ|たね -ぐさ|14|
+良|yaxshi|リョウ|よ.い -よ.い い.い -い.い|7|
 緊|tarang|キン|し.める し.まる|15|
 安|tinch; arzon|アン|やす.い やす.まる やす やす.らか|6|i宀女
 満|to'la|マン バン|み.ちる み.つ み.たす|12|
@@ -436,7 +491,6 @@ const KANJI_RAW = `
 慌|shoshib qolish|コウ|あわ.てる あわ.ただしい|12|f忄荒こう
 嫌|yoqtirmaslik|ケン ゲン|きら.う きら.い いや|13|f女兼けん
 悲|qayg'u|ヒ|かな.しい かな.しむ|12|f心非ひ
-思|o'ylash|シ|おも.う おもえら.く おぼ.す|9|i田心
 毒|zahar|ドク||8|
 熱|issiqlik; ishtiyoq|ネツ|あつ.い|15|
 顔|yuz|ガン|かお|18|
@@ -460,7 +514,6 @@ const KANJI_RAW = `
 惑|adashish|ワク|まど.う|12|
 憂|tashvish|ユウ|うれ.える うれ.い う.い う.き|15|
 鬱|tushkunlik, zichlik|ウツ|うっ.する ふさ.ぐ しげ.る|29|
-意|fikr, niyat|イ||13|
 叶|ro'yobga chiqish|キョウ|かな.える かな.う|5|
 嫉|hasad|シツ|そね.む ねた.む にく.む|13|
 妬|rashk|ト ツ|ねた.む そね.む つも.る ふさ.ぐ|8|
@@ -475,7 +528,6 @@ const KANJI_RAW = `
 懲|jazolab saboq berish|チョウ|こ.りる こ.らす こ.らしめる|18|f心徴ちょう
 細|ingichka|サイ|ほそ.い ほそ.る こま.か こま.かい|11|
 尊|aziz, qadrli|ソン|たっと.い とうと.い たっと.ぶ とうと.ぶ|12|
-危|xavf|キ|あぶ.ない あや.うい あや.ぶむ|6|
 耽|berilib ketish|タン|ふけ.る|10|
 悩|dard chekish|ノウ|なや.む なや.ます なや.ましい なやみ|10|
 孤|yetim, yolg'iz|コ||9|
@@ -485,10 +537,21 @@ const KANJI_RAW = `
 象|shakl; fil|ショウ ゾウ|かたど.る|12|
 鳴|sayrash, jaranglash|メイ|な.く な.る な.らす|14|i口鳥
 憧|intiqlik|ショウ トウ ドウ|あこが.れる|15|f忄童どう
+言|so'z, aytish|ゲン ゴン|い.う こと|7|
+敬|hurmat|ケイ キョウ|うやま.う|12|
+恩|yaxshilik|オン||10|
+語|til, so'z|ゴ|かた.る かた.らう|14|f言吾ご
+姿|qomat|シ|すがた|9|f女次し
+勢|kuch, shiddat|セイ ゼイ|いきお.い はずみ|13|f力埶せい
+徳|fazilat|トク||14|
+慰|tasalli|イ|なぐさ.める なぐさ.む|15|f心尉い
+皮|teri, po'stloq|ヒ|かわ|5|p
+肉|go'sht|ニク|しし|6|p
+結|tugish, bog'lash|ケツ ケチ|むす.ぶ ゆ.う ゆ.わえる|12|
+訳|tarjima; sabab|ヤク|わけ|11|
 直|to'g'ri; darhol|チョク ジキ ジカ|ただ.ちに なお.す -なお.す なお.る|8|
 真|haqiqiy|シン|ま ま- まこと|10|
 極|chek, haddan ortiq|キョク ゴク|きわ.める きわ.まる きわ.まり きわ.み|12|f木亟きょく
-的|nishon; -ga oid|テキ|まと|8|
 頑|qaysar|ガン|かたく.な|13|f頁元がん
 固|qattiq, mustahkam|コ|かた.める かた.まる かた.まり かた.い|8|f囗古こ
 優|ustun; mehribon|ユウ ウ|やさ.しい すぐ.れる まさ.る|17|f亻憂ゆう
@@ -500,7 +563,6 @@ const KANJI_RAW = `
 謙|kamtarlik|ケン|へりくだ.る|17|f言兼けん
 虚|bo'sh|キョ コ|むな.しい うつ.ろ|11|
 慎|ehtiyotkorlik|シン|つつし.む つつ.ましい つつし つつし.み|13|f忄真しん
-重|og'ir; ustma-ust|ジュウ チョウ|え おも.い おも.り おも.なう|9|i千里
 勇|jasorat|ユウ|いさ.む|9|
 馬|ot|バ メ マ|うま ま|10|p
 鹿|bug'u|ロク|しか か|11|p
@@ -520,9 +582,7 @@ const KANJI_RAW = `
 器|idish, asbob|キ|うつわ|15|
 全|butun|ゼン|まった.く すべ.て|6|
 懸|osib qo'yish|ケン ケ|か.ける か.かる|20|
-率|nisbat; boshlab borish|ソツ リツ シュツ|ひき.いる|11|
 勝|g'alaba|ショウ|か.つ -が.ち まさ.る すぐ.れる|12|
-長|uzun; boshliq|チョウ|なが.い おさ|8|p
 偉|buyuk|イ|えら.い|12|f亻韋い
 弱|zaif|ジャク|よわ.い よわ.る よわ.まる よわ.める|10|
 朗|yorqin, quvnoq|ロウ|ほが.らか あき.らか|10|
@@ -532,18 +592,14 @@ const KANJI_RAW = `
 敢|botinish|カン|あ.えて あ.えない あ.えず|12|
 誠|samimiyat|セイ|まこと|13|f言成せい
 礼|odob, ta'zim|レイ ライ||5|
-本|asl; kitob|ホン|もと|5|i木一
 酷|shafqatsiz|コク|ひど.い|14|f酉告こく
 野|dala|ヤ ショ|の の-|11|
 見|ko'rish|ケン|み.る み.える み.せる|7|
 邪|yovuz|ジャ|よこし.ま|8|
 辛|achchiq|シン|から.い つら.い -づら.い かのと|7|p
 抱|quchoqlash|ホウ|だ.く いだ.く かか.える|8|i扌包
-想|tasavvur|ソウ ソ|おも.う|13|f心相そう
 励|dalda berish|レイ|はげ.む はげ.ます|7|
-良|yaxshi|リョウ|よ.い -よ.い い.い -い.い|7|
 識|bilish, farqlash|シキ|し.る しる.す|19|f言戠しき
-者|kishi|シャ|もの|8|
 特|alohida|トク||10|
 嘘|yolg'on|キョ コ|うそ ふ.く|14|f口虚きょ
 儀|marosim|ギ||15|f亻義ぎ
@@ -552,20 +608,23 @@ const KANJI_RAW = `
 死|o'lim|シ|し.ぬ し.に-|6|
 胆|o't pufagi; yurak (jasorat)|タン|きも|9|f⺼旦たん
 柄|sop; fe'l, naqsh|ヘイ|がら え つか|9|f木丙へい
-減|kamayish|ゲン|へ.る へ.らす|12|f氵咸げん
 揮|silkitish, namoyon qilish|キ|ふる.う|12|i扌軍
+威|viqor, qo'rqitish|イ|おど.す おど.し おど.かす|9|
+規|me'yor|キ||11|
+則|qoida|ソク|のっと.る のり すなわち|9|i貝刂
+潔|pokiza|ケツ|いさぎよ.い|15|f氵絜けつ
+領|egalik hududi|リョウ|えり|14|
+乱|tartibsizlik|ラン ロン|みだ.れる みだ.る みだ.す みだ|7|
+暴|zo'ravonlik|ボウ バク|あば.く あば.れる|15|i日共水
 誤|xato|ゴ|あやま.る -あやま.る|14|f言吴ご
 束|bog'lam|ソク|たば たば.ねる つか つか.ねる|7|i木口
 相|o'zaro; ko'rinish|ソウ ショウ|あい-|9|i木目
 談|suhbat|ダン||15|
-信|ishonch|シン||9|
-敬|hurmat|ケイ キョウ|うやま.う|12|
 仲|orada; munosabat|チュウ|なか|6|i亻中
 紹|tanishtirish|ショウ||11|f糹召しょう
 介|o'rtada turish|カイ||4|
 賛|ma'qullash|サン|たす.ける たた.える|15|
 反|qarshi|ハン ホン タン|そ.る そ.らす かえ.す かえ.る|4|i厂又
-伝|yetkazish|デン テン|つた.わる つた.える つた.う つだ.う|6|
 互|bir-biri|ゴ|たが.い かたみ.に|4|
 友|do'st|ユウ|とも|4|
 前|old, oldin|ゼン|まえ -まえ|9|
@@ -577,12 +636,9 @@ const KANJI_RAW = `
 冗|ortiqcha|ジョウ||4|
 騙|aldash|ヘン|かた.る だま.す|19|f馬扁へん
 述|bayon qilish|ジュツ|の.べる|8|
-話|gap|ワ|はな.す はなし|13|i言舌
 叫|baqirish|キョウ|さけ.ぶ|6|
 視|qarash|シ|み.る|11|f見礻し
-招|chorlash|ショウ|まね.く|8|
-一|bir|イチ イツ|ひと- ひと.つ|1|
-言|so'z, aytish|ゲン ゴン|い.う こと|7|
+招|chorlash|ショウ|まね.く|8|i扌召
 喋|valaqlash|チョウ トウ|しゃべ.る ついば.む|12|
 否|yo'q deyish|ヒ|いな いや|7|
 迎|kutib olish|ゲイ|むか.える|7|
@@ -590,16 +646,13 @@ const KANJI_RAW = `
 勧|undash, tavsiya|カン ケン|すす.める|13|
 掛|osish|カイ ケイ|か.ける -か.ける か.け -か.け|11|f扌卦かい
 警|ogohlantirish|ケイ|いまし.める|19|f言敬けい
-語|til, so'z|ゴ|かた.る かた.らう|14|f言吾ご
 親|ota-ona; yaqin|シン|おや おや- した.しい した.しむ|16|
-強|kuchli|キョウ ゴウ|つよ.い つよ.まる つよ.める し.いる|11|
 握|qisib ushlash|アク|にぎ.る|12|
 題|mavzu|ダイ||18|
 批|tanqid|ヒ||7|f扌比ひ
 判|ajratib hukm qilish|ハン バン|わか.る|7|f刂半はん
-預|omonat qo'yish|ヨ|あず.ける あず.かる|13|f頁予よ
 贈|sovg'a qilish|ゾウ ソウ|おく.る|18|f貝曾ぞう
-祝|tabriklash|シュク シュウ|いわ.う|9|
+祝|tabriklash|シュク シュウ|いわ.う|9|i礻兄
 逆|teskari|ギャク ゲキ|さか さか.さ さか.らう|9|
 争|kurash|ソウ|あらそ.う いか.でか|6|
 士|mard, mutaxassis|シ|さむらい|3|
@@ -611,16 +664,13 @@ const KANJI_RAW = `
 回|aylanish; marta|カイ エ|まわ.る -まわ.る -まわ.り まわ.す|6|i囗口
 答|javob|トウ|こた.える こた.え|12|
 肯|rozi bo'lish|コウ|がえんじ.る|8|i止⺼
-先|oldin, old|セン|さき ま.ず|6|
 俺|men (erkakcha)|エン|おれ われ|10|f亻奄えん
 忠|sadoqat|チュウ||8|f心中ちゅう
 説|tushuntirish|セツ ゼイ|と.く|14|
 非|emas; ayb|ヒ|あら.ず|8|
 難|qiyin|ナン|かた.い -がた.い むずか.しい むづか.しい|18|
-訳|tarjima; sabab|ヤク|わけ|11|
 侮|mensimaslik|ブ|あなど.る あなず.る|8|
 辱|haqorat|ジョク|はずかし.める|10|
-指|barmoq; ko'rsatish|シ|ゆび さ.す -さ.し|9|
 摘|chimdib olish|テキ|つ.む|14|
 拒|rad etish|キョ ゴ|こば.む|8|f扌巨きょ
 沈|cho'kish|チン ジン|しず.む しず.める|7|
@@ -634,7 +684,6 @@ const KANJI_RAW = `
 干|quritish|カン|ほ.す ほ.し- -ぼ.し ひ.る|3|p
 罵|so'kish|バ|ののし.る|15|f罒馬ば
 唱|kuylash, aytish|ショウ|とな.える|11|f口昌しょう
-返|qaytarish|ヘン|かえ.す -かえ.す かえ.る -かえ.る|7|i辶反
 慮|mulohaza|リョ|おもんぱく.る おもんぱか.る|15|
 音|tovush|オン イン -ノン|おと ね|9|i立日
 急|shoshilish|キュウ|いそ.ぐ いそ.ぎ せ.く|9|
@@ -648,18 +697,40 @@ const KANJI_RAW = `
 緒|ip uchi; birga|ショ チョ|お いとぐち|14|
 痴|nodon|チ|し.れる おろか|13|f疒知ち
 再|qayta|サイ サ|ふたた.び|6|p
+祈|duo|キ|いの.る|8|
+園|bog'|エン|その|13|f囗袁えん
+児|chaqaloq, bola|ジ ニ ゲイ|こ -こ -っこ|7|
+既|allaqachon|キ|すで.に|10|
+婚|nikoh|コン||11|f女昏こん
+形|shakl|ケイ ギョウ|かた -がた かたち なり|7|
+豪|ulug'vor|ゴウ|えら.い|14|
+華|gul, hasham|カ ケ|はな|10|
+年|yil|ネン|とし|6|
+盛|avj, to'ldirish|セイ ジョウ|も.る さか.る さか.ん|11|f皿成せい
+託|topshirish|タク|かこつ.ける かこ.つ かこ.つける|10|
+国|mamlakat|コク|くに|8|i囗玉
+統|birlashtirib boshqarish|トウ|す.べる|12|
+眠|uxlash|ミン|ねむ.る ねむ.い|10|f目民みん
+墓|qabr|ボ|はか|13|f土莫ぼ
+花|gul|カ ケ|はな|7|i艹化
+婿|kuyov|セイ|むこ|12|
+嫁|kelin|カ|よめ とつ.ぐ い.く ゆ.く|13|f女家か
+闘|kurash|トウ|たたか.う あらそ.う|18|
+仏|Budda|ブツ フツ|ほとけ|4|
+未|hali emas|ミ ビ|いま.だ ま.だ ひつじ|5|i一木
+幼|yosh bola|ヨウ|おさな.い|5|i幺力
+稚|go'dak|チ ジ|いとけない おさない おくて おでる|13|
+獄|qamoq|ゴク||14|i犭言犬
 症|kasallik belgisi|ショウ||10|f疒正しょう
 状|holat; xat|ジョウ||7|
 診|ko'rikdan o'tkazish|シン|み.る|12|
 察|payqash|サツ||14|
 治|davolash; boshqarish|ジ チ|おさ.める おさ.まる なお.る なお.す|8|i氵台
 療|davolash|リョウ||17|f疒尞りょう
-術|usul, san'at|ジュツ|すべ|11|
 健|sog'lom|ケン|すこ.やか|11|i亻建
 康|osoyishta|コウ||11|
 疲|charchoq|ヒ|つか.れる -づか.れ つか.らす|10|f疒皮ひ
 睡|uyqu|スイ|ねむ.る ねむ.い|13|f目垂すい
-眠|uxlash|ミン|ねむ.る ねむ.い|10|f目民みん
 養|boqish|ヨウ リョウ|やしな.う|15|f食羊よう
 防|himoya qilish|ボウ|ふせ.ぐ|7|
 薬|dori|ヤク|くすり|16|
@@ -681,7 +752,6 @@ const KANJI_RAW = `
 傷|yara|ショウ|きず いた.む いた.める|13|
 頬|yuz (lunj)|キョウ|ほお ほほ|15|
 骨|suyak|コツ|ほね|10|
-息|nafas|ソク|いき|10|i自心
 震|titrash|シン|ふる.う ふる.える ふる.わせる ふる.わす|15|f雨辰しん
 臓|ichki a'zo|ゾウ|はらわた|19|
 胃|oshqozon|イ||9|i田⺼
@@ -690,7 +760,6 @@ const KANJI_RAW = `
 食|yeyish|ショク ジキ|く.う く.らう た.べる は.む|9|p
 覚|eslab qolish; sezish|カク|おぼ.える さ.ます さ.める さと.る|12|
 舌|til (a'zo)|ゼツ|した|6|p
-皮|teri, po'stloq|ヒ|かわ|5|p
 舞|raqs|ブ|ま.う -ま.う まい|15|
 咳|yo'tal|カイ ガイ|せ.く しわぶ.く せき しわぶき|9|f口亥かい
 虫|hasharot|チュウ キ|むし|6|
@@ -708,11 +777,9 @@ const KANJI_RAW = `
 環|halqa, atrof|カン|わ|17|
 美|go'zal|ビ ミ|うつく.しい|9|i羊大
 容|sig'dirish; ko'rinish|ヨウ|い.れる|10|
-染|bo'yash|セン|そ.める そ.まる し.みる し.み|9|
 空|osmon; bo'sh|クウ|そら あ.く あ.き あ.ける|8|
 腹|qorin|フク|はら|13|
 敏|chaqqon, sezgir|ビン|さとい|10|
-化|-lashish, o'zgarish|カ ケ|ば.ける ば.かす ふ.ける け.する|4|
 妊|homila ko'tarish|ニン ジン|はら.む みごも.る|7|f女壬にん
 娠|homila|シン||10|f女辰しん
 常|doimiy, odatiy|ジョウ|つね とこ-|11|
@@ -720,7 +787,6 @@ const KANJI_RAW = `
 乳|sut|ニュウ|ちち ち|8|
 老|keksa|ロウ|お.いる ふ.ける|6|p
 護|qo'riqlash|ゴ|まも.る|20|
-菌|mikrob, zamburug'|キン||11|f艹囷きん
 増|ko'payish|ゾウ|ま.す ま.し ふ.える ふ.やす|14|
 唾|so'lak|ダ タ|つば つばき|11|
 左|chap|サ シャ|ひだり|5|
@@ -735,15 +801,18 @@ const KANJI_RAW = `
 亡|o'lish, yo'qolish|ボウ モウ|な.い な.き- ほろ.びる ほろ.ぶ|3|
 飢|ochlik|キ|う.える|10|f飠几き
 筋|mushak, pay|キン|すじ|12|
-肉|go'sht|ニク|しし|6|p
 火|olov|カ|ひ -び ほ-|4|p
 肘|tirsak|チュウ|ひじ|7|
-研|charxlash; tadqiq|ケン|と.ぐ|9|
+青|ko'k; yosh|セイ ショウ|あお あお- あお.い|8|
+衛|qo'riqlash|エイ エ||16|
+寝|yotish|シン|ね.る ね.かす い.ぬ みたまや|13|
+均|teng|キン|なら.す|7|
+寿|uzoq umr|ジュ ス シュウ|ことぶき ことぶ.く ことほ.ぐ|7|
+包|o'rash|ホウ|つつ.む くる.む|5|
 究|oxirigacha o'rganish|キュウ ク|きわ.める|7|f穴九きゅう
 講|ma'ruza|コウ||17|f言冓こう
 義|burch, ma'no|ギ||13|
 奨|rag'batlantirish|ショウ ソウ|すす.める|13|
-学|o'qish, ilm|ガク|まな.ぶ|8|
 習|o'rganish|シュウ ジュ|なら.う なら.い|11|i羽白
 暗|qorong'i|アン|くら.い くら.む くれ.る|13|
 卒|bitirish|ソツ シュツ|そっ.する お.える お.わる ついに|8|
@@ -757,7 +826,6 @@ const KANJI_RAW = `
 教|o'rgatish|キョウ|おし.える おそ.わる|11|
 授|berish, dars berish|ジュ|さず.ける さず.かる|11|f扌受じゅ
 歩|yurish|ホ ブ フ|ある.く あゆ.む|8|
-績|yutuq|セキ||17|i糹責
 留|qolish|リュウ ル|と.める と.まる とど.める とど.まる|10|
 専|faqat bir ishga berilish|セン|もっぱ.ら|9|
 攻|hujum|コウ|せ.める|7|f攵工こう
@@ -766,16 +834,13 @@ const KANJI_RAW = `
 例|misol|レイ|たと.える|8|
 詳|batafsil|ショウ|くわ.しい つまび.らか|13|
 演|ijro|エン||14|
-科|fan, bo'lim|カ||9|i禾斗
 酸|nordon; kislota|サン|す.い|14|
 問|savol|モン|と.う と.い とん|11|f口門もん
-黒|qora|コク|くろ くろ.ずむ くろ.い|11|
 哲|donishmandlik|テツ|さとい あきらか|10|
 級|daraja, sinf|キュウ||9|f糹及きゅう
 寮|yotoqxona|リョウ||15|f宀尞りょう
 育|o'stirish|イク|そだ.つ そだ.ち そだ.てる はぐく.む|8|
 校|maktab|コウ キョウ||10|f木交こう
-年|yil|ネン|とし|6|
 液|suyuqlik|エキ||11|
 史|tarix|シ||5|
 磁|magnit; chinni|ジ||14|
@@ -799,7 +864,12 @@ const KANJI_RAW = `
 諺|maqol|ゲン|ことわざ|16|
 析|bo'laklab tahlil qilish|セキ||8|i木斤
 課|dars; bo'lim|カ||15|f言果か
-則|qoida|ソク|のっと.る のり すなわち|9|i貝刂
+末|oxir|マツ バツ|すえ うら うれ|5|i木一
+試|sinab ko'rish|シ|こころ.みる ため.す|13|
+考|o'ylab ko'rish|コウ|かんが.える かんが.え|6|
+私|men, shaxsiy|シ|わたくし わたし|7|
+徒|shogird; piyoda|ト|いたずら あだ|10|
+筆|mo'yqalam|ヒツ|ふで|12|
 律|qonun, me'yor|リツ リチ レツ||9|
 府|hukumat; viloyat|フ||8|
 選|tanlash|セン|えら.ぶ え.る よ.る|15|
@@ -811,11 +881,8 @@ const KANJI_RAW = `
 因|sabab|イン|よ.る ちな.む|6|
 等|teng, va boshqalar|トウ|ひと.しい など -ら|12|i⺮寺
 慣|ko'nikish|カン|な.れる な.らす|14|f忄貫かん
-統|birlashtirib boshqarish|トウ|す.べる|12|
 禁|taqiq|キン||13|
-領|egalik hududi|リョウ|えり|14|
 敵|dushman|テキ|かたき あだ かな.う|15|f攵啇てき
-国|mamlakat|コク|くに|8|i囗玉
 民|xalq|ミン|たみ|5|
 戦|jang|セン|いくさ たたか.う おのの.く そよ.ぐ|13|
 奪|tortib olish|ダツ|うば.う|14|i大隹寸
@@ -843,10 +910,8 @@ const KANJI_RAW = `
 抵|qarshi turish|テイ||8|f扌氐てい
 仰|yuqoriga qarash|ギョウ コウ|あお.ぐ おお.せ お.っしゃる おっしゃ.る|6|
 災|ofat|サイ|わざわ.い|7|
-規|me'yor|キ||11|
 救|qutqarish|キュウ|すく.う|11|f攵求きゅう
 刑|jazo|ケイ||6|
-式|marosim; uslub|シキ||6|
 降|tushish, yog'ish|コウ ゴ|お.りる お.ろす ふ.る ふ.り|10|
 伏|egilib yotish|フク|ふ.せる ふ.す|6|i亻犬
 差|farq|サ|さ.す さ.し|10|i羊工
@@ -864,7 +929,6 @@ const KANJI_RAW = `
 廃|bekor qilish|ハイ|すた.れる すた.る|12|
 襲|bosqin|シュウ|おそ.う かさ.ね|22|
 策|chora|サク||12|
-暴|zo'ravonlik|ボウ バク|あば.く あば.れる|15|i日共水
 英|a'lo; Angliya|エイ|はなぶさ|8|
 雄|erkak (hayvon); mard|ユウ|お- おす おん|12|
 誉|shon-sharaf|ヨ|ほま.れ ほ.める|13|
@@ -876,7 +940,6 @@ const KANJI_RAW = `
 矢|o'q (kamon)|シ|や|5|p
 族|urug', oila|ゾク||11|
 植|ekish|ショク|う.える う.わる|12|
-乱|tartibsizlik|ラン ロン|みだ.れる みだ.る みだ.す みだ|7|
 閣|qasr; vazirlar|カク||14|f門各かく
 戒|ogohlik|カイ|いまし.める|7|
 征|zabt etish|セイ||8|f彳正せい
@@ -912,16 +975,32 @@ const KANJI_RAW = `
 境|chegara|キョウ ケイ|さかい|14|f土竟きょう
 弾|o'q; sakrash|ダン タン|ひ.く -ひ.き はず.む たま|12|
 旗|bayroq|キ|はた|14|f方其き
-威|viqor, qo'rqitish|イ|おど.す おど.し おど.かす|9|
 紛|chalkashish|フン|まぎ.れる -まぎ.れ まぎ.らす まぎ.らわす|10|f糹分ふん
 祉|farovonlik|シ||8|f礻止し
 廷|saroy, sud|テイ||7|
+遭|uchrab qolish|ソウ|あ.う あ.わせる|14|f辶曹そう
+連|birga olib borish; ketma-ket|レン|つら.なる つら.ねる つ.れる -づ.れ|10|i辶車
+省|vazirlik; tejash|セイ ショウ|かえり.みる はぶ.く|9|f目少しょう
+河|daryo|カ|かわ|8|f氵可か
+川|daryo|セン|かわ|3|
+貴|qimmatli|キ|たっと.い とうと.い たっと.ぶ とうと.ぶ|12|
+憲|asosiy qonun|ケン||16|
+裁|bichish, hukm|サイ|た.つ さば.く|12|i十戈衣
+押|bosish, itarish|オウ|お.す お.し- お.っ- お.さえる|8|
+次|keyingi|ジ シ|つ.ぐ つぎ|6|i冫欠
+脳|miya|ノウ ドウ|のうずる|11|
+庶|oddiy xalq|ショ||11|
+共|birga|キョウ|とも とも.に -ども|6|
+駐|turib qolish (transport)|チュウ||15|
+砂|qum|サ シャ|すな|9|i石少
+被|ustiga olish, ko'rish|ヒ|こうむ.る おお.う かぶ.る かぶ.せる|10|f衤皮ひ
+暮|kun botishi; turmush|ボ|く.れる く.らす|14|f日莫ぼ
+避|chetlab o'tish|ヒ|さ.ける よ.ける|16|f辶辟ひ
+旧|eski|キュウ|ふる.い もと|5|
+与|berish|ヨ|あた.える あずか.る くみ.する ともに|3|
 洪|toshqin|コウ||9|i氵共
 湿|nam|シツ シュウ|しめ.る しめ.す うるお.う うるお.す|12|
-源|manba|ゲン|みなもと|13|f氵原げん
 汚|iflos|オ|けが.す けが.れる けが.らわしい よご.す|6|
-然|shunday holat|ゼン ネン|しか しか.り しか.し さ|12|
-砂|qum|サ シャ|すな|9|i石少
 漠|cho'l; noaniq|バク||13|f氵莫ばく
 枯|qurib qolish|コ|か.れる か.らす|9|i木古
 色|rang|ショク シキ|いろ|6|
@@ -934,7 +1013,6 @@ const KANJI_RAW = `
 飼|hayvon boqish|シ|か.う|13|f飠司し
 光|nur|コウ|ひか.る ひかり|6|
 氷|muz|ヒョウ|こおり ひ こお.る|5|
-種|urug'; tur|シュ|たね -ぐさ|14|
 桜|olcha guli (sakura)|オウ ヨウ|さくら|10|
 牛|sigir|ギュウ|うし|4|p
 宇|olam; tom|ウ||6|f宀于う
@@ -958,7 +1036,6 @@ const KANJI_RAW = `
 巣|in, uya|ソウ|す す.くう|11|
 谷|vodiy|コク|たに きわ.まる|7|
 線|chiziq|セン|すじ|15|f糹泉せん
-農|dehqonchilik|ノウ||13|
 尾|dum|ビ|お|7|i尸毛
 翼|qanot|ヨク|つばさ|17|
 陸|quruqlik|リク ロク|おか|11|
@@ -967,7 +1044,6 @@ const KANJI_RAW = `
 梅|olxo'ri|バイ|うめ|10|f木每ばい
 雨|yomg'ir|ウ|あめ あま- -さめ|8|p
 炎|alanga; yallig'lanish|エン|ほのお|8|i火火
-衛|qo'riqlash|エイ エ||16|
 星|yulduz|セイ ショウ|ほし -ぼし|9|f日生せい
 灰|kul|カイ|はい|6|
 暑|issiq (havo)|ショ|あつ.い|12|
@@ -975,7 +1051,6 @@ const KANJI_RAW = `
 湾|ko'rfaz|ワン|いりえ|12|f氵弯わん
 露|shudring; oshkor|ロ ロウ|つゆ|21|f雨路ろ
 貝|chig'anoq|バイ|かい|7|
-帯|belbog'; hudud|タイ|お.びる おび|10|
 蒔|urug' sepish|シ ジ|う.える ま.く|13|f艹時じ
 殻|po'choq|カク コク バイ|から がら|11|
 麓|tog' etagi|ロク|ふもと|19|f林鹿ろく
@@ -995,7 +1070,6 @@ const KANJI_RAW = `
 淡|och, xira|タン|あわ.い|11|
 晴|ochiq havo|セイ|は.れる は.れ は.れ- -ば.れ|12|f日青せい
 漁|baliq ovi|ギョ リョウ|あさ.る|14|i氵魚
-流|oqish|リュウ ル|なが.れる なが.れ なが.す -なが.す|10|
 域|hudud|イキ||11|f土或いき
 栽|o'tqazish|サイ||10|
 培|o'stirish|バイ|つちか.う|11|
@@ -1012,8 +1086,6 @@ const KANJI_RAW = `
 敗|yengilish|ハイ|やぶ.れる|11|
 畜|chorva|チク||10|
 斜|qiya|シャ|なな.め はす|11|
-花|gul|カ ケ|はな|7|i艹化
-月|oy|ゲツ ガツ|つき|4|p
 沼|botqoq|ショウ|ぬま|8|f氵召しょう
 凶|yomonlik|キョウ||4|
 村|qishloq|ソン|むら|7|
@@ -1024,15 +1096,40 @@ const KANJI_RAW = `
 泥|loy|デイ ナイ デ|どろ なず.む|8|f氵尼に
 暖|iliq (havo)|ダン ノン|あたた.か あたた.かい あたた.まる あたた.める|13|
 岸|qirg'oq|ガン|きし|8|i山厂干
+稲|sholi|トウ テ|いね いな-|14|
+薄|yupqa|ハク|うす.い うす- -うす うす.める|16|f艹溥はく
+沖|ochiq dengiz|チュウ|おき おきつ ちゅう.する わく|7|f氵中ちゅう
+及|yetish|キュウ|およ.ぶ およ.び および およ.ぼす|3|
+粉|un, kukun|フン|デシメートル こ こな|10|f米分ふん
+茎|poya|ケイ キョウ|くき|8|
+盤|taxta, asos|バン||15|
+深|chuqur|シン|ふか.い -ぶか.い ふか.まる ふか.める|11|
+森|qalin o'rmon|シン|もり|12|i木木木
+林|o'rmon|リン|はやし|8|i木木
+滝|sharshara|ロウ ソウ|たき|13|
+二|ikki|ニ ジ|ふた ふた.つ ふたたび|2|i一一
+列|qator|レツ レ||6|
+島|orol|トウ|しま|10|
+鶏|tovuq|ケイ|にわとり とり|19|
+量|miqdor|リョウ|はか.る|12|
+芽|kurtak|ガ|め|8|f艹牙が
+初|ilk|ショ|はじ.め はじ.めて はつ はつ-|7|i衤刀
+繁|qalin, ko'paygan|ハン|しげ.る しげ.く|16|
+殖|ko'payish|ショク|ふ.える ふ.やす|12|
+半|yarim|ハン|なか.ば|5|
+聞|eshitish|ブン モン|き.く き.こえる|14|f耳門もん
+盆|patnis|ボン||9|
+岬|burun (dengizda)|コウ|みさき|8|f山甲こう
+湖|ko'l|コ|みずうみ|12|f氵胡こ
+雌|urg'ochi|シ|め- めす めん|14|f隹此し
+杉|kriptomeriya|サン|すぎ|7|f木彡さん
 渋|taxir; istamay|ジュウ シュウ|しぶ しぶ.い しぶ.る|11|
 往|borish|オウ|い.く いにしえ さき.に ゆ.く|8|f彳王おう
 乗|minish|ジョウ ショウ|の.る -の.り の.せる|9|
 到|yetib kelish|トウ|いた.る|8|f至刂とう
 着|kiyish; yetib kelish|チャク ジャク|き.る き.せる つ.く つ.ける|12|
-荷|yuk|カ|に|10|f艹何か
 雑|aralash, turli|ザツ ゾウ|まじ.える まじ.る|14|
 両|ikkala|リョウ|てる ふたつ|6|
-列|qator|レツ レ||6|
 路|yo'l|ロ ル|-じ みち|13|
 訪|tashrif|ホウ|おとず.れる たず.ねる と.う|11|f言方ほう
 海|dengiz|カイ|うみ|9|
@@ -1042,37 +1139,38 @@ const KANJI_RAW = `
 横|yon|オウ|よこ|15|f木黄おう
 送|jo'natish|ソウ|おく.る|9|
 航|suzish, uchish|コウ||10|f舟亢こう
-駐|turib qolish (transport)|チュウ||15|
 衝|to'qnashish|ショウ|つ.く|15|
 座|o'tirish|ザ|すわ.る|10|
 京|poytaxt|キョウ ケイ キン|みやこ|8|p
 速|tez|ソク|はや.い はや- はや.める すみ.やか|10|f辶束そく
 脱|yechish, chiqish|ダツ|ぬ.ぐ ぬ.げる|11|
-河|daryo|カ|かわ|8|f氵可か
 来|kelish|ライ タイ|く.る きた.る きた.す き.たす|7|
 片|bir tomon; parcha|ヘン|かた- かた|4|
 帰|uyga qaytish|キ|かえ.る かえ.す おく.る とつ.ぐ|10|
 始|boshlash|シ|はじ.める -はじ.める はじ.まる|8|
-徒|shogird; piyoda|ト|いたずら あだ|10|
 探|qidirish|タン|さぐ.る さが.す|11|
 没|cho'kish|ボツ モツ|おぼ.れる しず.む ない|7|
 赴|yo'l olish|フ|おもむ.く|9|
 宿|tunash joyi|シュク|やど やど.る やど.す|11|
+券|chipta|ケン||8|
+競|bellashish|キョウ ケイ|きそ.う せ.る くら.べる|20|
+程|daraja, chama|テイ|ほど -ほど|12|f禾呈てい
+広|keng|コウ|ひろ.い ひろ.まる ひろ.める ひろ.がる|5|
+踏|bosish|トウ|ふ.む ふ.まえる|15|f足沓とう
+荘|hovli, dala uyi|ソウ ショウ チャン|ほうき おごそ.か|9|
+巡|aylanib chiqish|ジュン|めぐ.る めぐ.り|6|
 越|oshib o'tish|エツ オツ|こ.す -こ.す -ご.し こ.える|12|f走戉えつ
 近|yaqin|キン コン|ちか.い|7|f辶斤きん
 具|asbob|グ|そな.える つぶさ.に|8|i目一八
 沸|qaynash|フツ|わ.く わ.かす|8|f氵弗ふつ
-賞|mukofot|ショウ|ほ.める|15|
 守|qo'riqlash, rioya|シュ ス|まも.る まも.り もり -もり|6|i宀寸
 掃|supurish|ソウ シュ|は.く|11|i扌帚
-暮|kun botishi; turmush|ボ|く.れる く.らす|14|f日莫ぼ
 騒|shovqin|ソウ|さわ.ぐ うれい さわ.がしい|18|
 適|mos|テキ|かな.う|14|f辶啇てき
 埃|chang|アイ|ほこり ちり|10|
 布|mato|フ ホ|ぬの し.く きれ|5|
 斎|poklanish; xona|サイ|とき つつし.む ものいみ い.む|11|
 清|toza|セイ ショウ シン|きよ.い きよ.まる きよ.める|11|f氵青せい
-潔|pokiza|ケツ|いさぎよ.い|15|f氵絜けつ
 畳|tatami; taxlash|ジョウ チョウ|たた.む たたみ かさ.なる|12|
 乾|qurish|カン ケン|かわ.く かわ.かす ほ.す ひ.る|11|
 洗|yuvish|セン|あら.う|9|f氵先せん
@@ -1081,7 +1179,6 @@ const KANJI_RAW = `
 枕|yostiq|チン シン|まくら|8|
 散|sochilish|サン|ち.る ち.らす -ち.らす ち.らかす|12|
 昼|kunduz|チュウ|ひる|9|i尺旦
-寝|yotish|シン|ね.る ね.かす い.ぬ みたまや|13|
 朝|ertalab|チョウ|あさ|12|
 坊|bola; rohib|ボウ ボッ||7|
 櫛|taroq|シツ|くし くしけず.る|17|i木節
@@ -1092,13 +1189,20 @@ const KANJI_RAW = `
 番|navbat|バン|つが.い|12|
 拭|artish|ショク シキ|ぬぐ.う ふ.く|9|f扌式しき
 暇|bo'sh vaqt|カ|ひま いとま|13|f日叚か
+編|tahrir; to'qish|ヘン|あ.む -あ.み|15|f糹扁へん
+糸|ip|シ|いと|6|p
+焦|kuyish, shoshilish|ショウ|こ.げる こ.がす こ.がれる あせ.る|12|i隹灬
+様|janob; ko'rinish|ヨウ ショウ|さま さん|14|
+炊|pishirish|スイ|た.く -だ.き|8|
+栓|tiqin|セン||10|
+倉|ombor|ソウ|くら|10|i人户口
+縮|qisqarish|シュク|ちぢ.む ちぢ.まる ちぢ.める ちぢ.れる|17|f糹宿しゅく
+溶|erish|ヨウ|と.ける と.かす と.く|13|f氵容よう
+玉|shar, qimmatbaho tosh|ギョク|たま たま- -だま|5|
 比|taqqoslash|ヒ|くら.べる|4|i匕匕
-避|chetlab o'tish|ヒ|さ.ける よ.ける|16|f辶辟ひ
 含|o'z ichiga olish|ガン|ふく.む ふく.める|7|
 諦|voz kechish|テイ タイ|あきら.める つまびらか まこと|16|f言帝てい
-与|berish|ヨ|あた.える あずか.る くみ.する ともに|3|
 離|uzoqlashish|リ|はな.れる はな.す|19|f隹离り
-示|ko'rsatish|ジ シ|しめ.す|5|p
 掴|changallash|カク|つか.む つか.まえる つか.まる|11|
 隠|yashirish|イン オン|かく.す かく.し かく.れる よ.る|14|
 去|ketish, o'tgan|キョ コ|さ.る -さ.る|5|
@@ -1106,20 +1210,15 @@ const KANJI_RAW = `
 叩|qoqish, urish|コウ|たた.く はた.く すぎ|5|
 伸|cho'zilish|シン|の.びる の.ばす の.べる の.す|7|i亻申
 輝|porlash|キ|かがや.く|15|
-済|tugash, hal bo'lish|サイ セイ|す.む -ず.み -ずみ す.まない|11|
 溺|cho'kish (suvda)|デキ ジョウ ニョウ|いばり おぼ.れる|13|
 繰|takrorlash, o'rash|ソウ|く.る|19|f糹喿そう
-広|keng|コウ|ひろ.い ひろ.まる ひろ.める ひろ.がる|5|
 飛|uchish|ヒ|と.ぶ と.ばす -と.ばす|9|
 抜|sug'urish|バツ ハツ ハイ|ぬ.く -ぬ.く ぬ.き ぬ.ける|7|
-試|sinab ko'rish|シ|こころ.みる ため.す|13|
 詰|tiqish|キツ キチ|つ.める つ.め -づ.め つ.まる|13|f言吉きつ
 戻|orqaga qaytish|レイ|もど.す もど.る|7|
 沿|bo'ylab|エン|そ.う -ぞ.い|8|
 狂|aqldan ozish|キョウ|くる.う くる.おしい くるお.しい|7|
 蹴|tepish|シュク シュウ|け.る|19|i足就
-溶|erish|ヨウ|と.ける と.かす と.く|13|f氵容よう
-省|vazirlik; tejash|セイ ショウ|かえり.みる はぶ.く|9|f目少しょう
 至|yetib borish|シ|いた.る|6|
 覗|mo'ralash|シ|のぞ.く うかが.う|12|
 掻|qashish|ソウ|か.く|11|
@@ -1135,7 +1234,6 @@ const KANJI_RAW = `
 曲|egri; kuy|キョク|ま.がる ま.げる くま|6|p
 砕|maydalash|サイ|くだ.く くだ.ける|9|
 這|emaklash|シャ ゲン|は.う は.い むか.える この|10|
-盛|avj, to'ldirish|セイ ジョウ|も.る さか.る さか.ん|11|f皿成せい
 尽|tugatib sarflash|ジン サン|つ.きる つ.くす つ.かす -づ.く|6|
 捧|ikki qo'llab tutish|ホウ|ささ.げる|11|i扌奉
 控|tiyilish|コウ|ひか.える ひか.え|11|
@@ -1148,40 +1246,47 @@ const KANJI_RAW = `
 鍛|toblash, chiniqtirish|タン|きた.える|17|f釒段たん
 掲|ilib qo'yish|ケイ|かか.げる|11|
 傾|og'ish|ケイ|かたむ.く かたむ.ける かたぶ.く かた.げる|13|f亻頃けい
-押|bosish, itarish|オウ|お.す お.し- お.っ- お.さえる|8|
 垂|osilib turish|スイ|た.れる た.らす た.れ -た.れ|8|p
 繕|yamash|ゼン|つくろ.う|18|f糹善ぜん
 剥|archish|ハク ホク|へ.ぐ へず.る む.く む.ける|10|
 噛|chaynash, tishlash|コウ ゴウ|か.む か.じる|15|
 揺|tebranish|ヨウ|ゆ.れる ゆ.る ゆ.らぐ ゆ.るぐ|12|
 繋|bog'lash, ulash|ケイ|つな.ぐ かか.る か.ける|17|
-結|tugish, bog'lash|ケツ ケチ|むす.ぶ ゆ.う ゆ.わえる|12|
 狙|nishonga olish|ソ ショ|ねら.う ねら.い|8|f犭且そ
-蓄|jamlash|チク|たくわ.える|13|f艹畜ちく
 塞|to'sib qo'yish|ソク サイ|ふさ.ぐ とりで み.ちる|13|
 揃|to'liq bo'lish|セン|そろ.える そろ.う そろ.い き.る|12|
+遊|o'ynash|ユウ ユ|あそ.ぶ あそ.ばす|12|f辶斿ゆう
+歌|qo'shiq|カ|うた うた.う|14|f欠哥か
+抑|bosib turish|ヨク|おさ.える|7|
+駆|chopish|ク|か.ける か.る|14|
+縛|bog'lash|バク|しば.る|16|
+録|yozib olish|ロク|しる.す と.る|16|
+泣|yig'lash|キュウ|な.く|8|
+跳|sakrash|チョウ|は.ねる と.ぶ -と.び|13|f足兆ちょう
+膨|shishish|ボウ|ふく.らむ ふく.れる|16|
+焼|kuydirish, qovurish|ショウ|や.く や.き や.き- -や.き|12|
 徐|asta|ジョ|おもむ.ろに|10|
 偶|tasodif; juft|グウ|たま|11|f亻禺ぐう
 少|oz|ショウ|すく.ない すこ.し|4|
-既|allaqachon|キ|すで.に|10|
 多|ko'p|タ|おお.い まさ.に まさ.る|6|i夕夕
 万|o'n ming|マン バン|よろず|3|
 何|nima|カ|なに なん なに- なん-|7|
-次|keyingi|ジ シ|つ.ぐ つぎ|6|i冫欠
 今|hozir|コン キン|いま|4|
 層|qatlam|ソウ||14|f尸曾そう
 斉|barobar|セイ サイ|そろ.う ひと.しい ひと.しく あたる|8|
 即|darhol|ソク|つ.く つ.ける すなわ.ち|7|
 如|kabi|ジョ ニョ|ごと.し|6|i女口
-共|birga|キョウ|とも とも.に -ども|6|
-及|yetish|キュウ|およ.ぶ およ.び および およ.ぼす|3|
-録|yozib olish|ロク|しる.す と.る|16|
+厚|qalin|コウ|あつ.い あか|9|i厂日子
+易|oson|エキ イ|やさ.しい やす.い|8|
+三|uch|サン ゾウ|み み.つ みっ.つ|3|i一二
+早|erta|ソウ サッ|はや.い はや はや- はや.まる|6|i日十
+若|yosh|ジャク ニャク ニャ|わか.い わか- も.しくわ も.し|8|
+厄|balo|ヤク||4|
 充|to'ldirish|ジュウ|あ.てる み.たす|6|
 版|bosma nashr|ハン||8|f片反はん
 郵|pochta|ユウ||11|
 著|asar yozish; mashhur|チョ チャク|あらわ.す いちじる.しい|11|
 章|bob, belgi|ショウ||11|i音十
-携|olib yurish|ケイ|たずさ.える たずさ.わる|13|
 稿|qo'lyozma|コウ|わら したがき|15|f禾高こう
 普|keng tarqalgan|フ|あまね.く あまねし|12|i並日
 百|yuz (son)|ヒャク ビャク|もも|6|f一白びゃく
@@ -1189,31 +1294,30 @@ const KANJI_RAW = `
 籍|ro'yxat|セキ||20|f⺮耤せき
 船|kema|セン|ふね ふな-|11|
 複|ikki qavat, murakkab|フク||14|
-編|tahrir; to'qish|ヘン|あ.む -あ.み|15|f糹扁へん
 宛|manzilga atalgan|エン|あ.てる -あて -づつ あたか.も|8|
-包|o'rash|ホウ|つつ.む くる.む|5|
 載|ortish; chop etish|サイ|の.せる の.る|13|f車哉さい
 聖|muqaddas|セイ ショウ|ひじり|13|i耳口王
 刷|bosish (nashr)|サツ|す.る -ず.り -ずり は.く|8|i尸巾刂
+映|aks etish|エイ|うつ.る うつ.す は.える -ば.え|9|
+像|tasvir, haykal|ゾウ||14|f亻象ぞう
+撮|suratga olish|サツ|と.る つま.む -ど.り|15|
+挿|suqib qo'yish|ソウ|さ.す はさ.む|10|
+刊|nashr|カン||5|f刂干かん
+添|qo'shib berish|テン|そ.える そ.う|11|f氵忝てん
+魅|maftun qilish|ミ||15|i鬼未
 以|-dan boshlab|イ|もっ.て|5|
 齢|yosh|レイ|よわい とし|17|
 午|tush payti|ゴ|うま|4|
 頃|chamasi|ケイ キョウ|ころ ごろ しばら.く|11|
 最|eng|サイ シュ|もっと.も つま|12|i日取
 紀|asr, yozuv|キ||9|f糹己き
-量|miqdor|リョウ|はか.る|12|
 涯|chek, qirg'oq|ガイ|はて|11|f氵厓がい
-未|hali emas|ミ ビ|いま.だ ま.だ ひつじ|5|i一木
 永|abadiy|エイ|なが.い|5|
-均|teng|キン|なら.す|7|
 久|uzoq vaqt|キュウ ク|ひさ.しい|3|
-半|yarim|ハン|なか.ば|5|
 途|yo'l, yo'l yarmi|ト|みち|10|
 端|chet, uch|タン|はし は はた -ばた|14|f立耑たん
-末|oxir|マツ バツ|すえ うら うれ|5|i木一
 徹|oxirigacha|テツ||15|
 夜|tun|ヤ|よ よる|8|
-連|birga olib borish; ketma-ket|レン|つら.なる つら.ねる つ.れる -づ.れ|10|i辶車
 念|o'y, istak|ネン||8|i今心
 秒|soniya|ビョウ||9|
 他|boshqa|タ|ほか|5|
@@ -1222,38 +1326,33 @@ const KANJI_RAW = `
 較|solishtirish|カク コウ|くら.べる|13|f車交こう
 低|past|テイ|ひく.い ひく.める ひく.まる|7|
 角|burchak; shox|カク|かど つの|7|p
-程|daraja, chama|テイ|ほど -ほど|12|f禾呈てい
-形|shakl|ケイ ギョウ|かた -がた かたち なり|7|
 祭|bayram|サイ|まつ.る まつ.り まつり|11|i⺼寸示
 桁|xona (son); to'sin|コウ|けた|10|f木行こう
 頻|tez-tez|ヒン|しき.りに|17|
-繁|qalin, ko'paygan|ハン|しげ.る しげ.く|16|
-早|erta|ソウ サッ|はや.い はや はや- はや.まる|6|i日十
 僅|arang, ozgina|キン ゴン|わず.か|12|
 旦|tong|タン ダン|あき.らか あきら ただし あさ|5|i日一
 迫|siqib kelish|ハク|せま.る|8|f辶白はく
 莫|ulkan; qilma|バク ボ マク|くれ なか.れ なし|10|
 瞬|ko'z ochib yumguncha|シュン|またた.く まじろ.ぐ|18|f目舜しゅん
 各|har bir|カク|おのおの|6|
+円|doira; iyena|エン|まる.い まる まど まど.か|4|
+幅|en|フク|はば|12|
+隔|oradagi masofa|カク|へだ.てる へだ.たる|13|
+距|oraliq|キョ|へだ.たる けづめ|12|f足巨きょ
+旬|o'n kun|ジュン シュン||6|
+周|aylana, atrof|シュウ|まわ.り|8|
+並|qator turish|ヘイ ホウ|な.み なみ なら.べる なら.ぶ|8|
 母|ona|ボ|はは も|5|
 父|ota|フ|ちち|4|
-姿|qomat|シ|すがた|9|f女次し
 婦|xotin, ayol|フ|よめ|11|i女帚
-様|janob; ko'rinish|ヨウ ショウ|さま さん|14|
-夫|er|フ フウ ブ|おっと それ|4|
 個|alohida; dona|コ カ||10|f亻固こ
 双|juft|ソウ|ふた たぐい ならぶ ふたつ|4|i又又
-婚|nikoh|コン||11|f女昏こん
 姉|opa|シ|あね はは|8|
 妹|singil|マイ|いもうと|8|
-幼|yosh bola|ヨウ|おさな.い|5|i幺力
-青|ko'k; yosh|セイ ショウ|あお あお- あお.い|8|
 戚|qarindosh|ソク セキ|いた.む うれ.える みうち|11|
 誕|tug'ilish|タン||15|
-墓|qabr|ボ|はか|13|f土莫ぼ
-孫|nabira|ソン|まご|10|
+孫|nabira|ソン|まご|10|i子系
 姓|familiya|セイ ショウ||8|f女生せい
-児|chaqaloq, bola|ジ ニ ゲイ|こ -こ -っこ|7|
 童|bola|ドウ|わらべ|12|i立里
 叔|amaki, tog'a|シュク||8|i上小又
 妻|xotin|サイ|つま|8|
@@ -1265,25 +1364,19 @@ const KANJI_RAW = `
 袋|qop|タイ ダイ|ふくろ|11|f衣代たい
 郷|yurt, qishloq|キョウ ゴウ|さと|11|
 己|o'zi|コ キ|おのれ つちのと な|3|p
-考|o'ylab ko'rish|コウ|かんが.える かんが.え|6|
+奥|ichkari|オウ|おく おく.まる くま|12|i宀米大
+輩|toifa odamlar|ハイ|-ばら やから やかい ともがら|15|
 致|qilmoq (kamtarona)|チ|いた.す|10|
-像|tasvir, haykal|ゾウ||14|f亻象ぞう
-標|belgi|ヒョウ|しるべ しるし|15|f木票ひょう
 区|tuman, bo'lak|ク オウ コウ||4|
 謎|jumboq|メイ ベイ|なぞ|16|i言迷
-魅|maftun qilish|ミ||15|i鬼未
 悟|anglab yetish|ゴ|さと.る|10|f忄吾ご
-被|ustiga olish, ko'rish|ヒ|こうむ.る おお.う かぶ.る かぶ.せる|10|f衤皮ひ
 維|ushlab turish|イ||14|
-克|yengish|コク|か.つ|7|
+克|yengish|コク|か.つ|7|i十兄
 般|tur, umum|ハン||10|i舟殳
 魔|iblis, sehr|マ||21|f鬼麻ま
-界|dunyo, chegara|カイ||9|f田介かい
 仮|vaqtincha, yolg'on|カ ケ|かり かり-|6|
 矛|nayza|ム ボウ|ほこ|5|p
 盾|qalqon|ジュン|たて|9|i厂十目
-盤|taxta, asos|バン||15|
-並|qator turish|ヘイ ホウ|な.み なみ なら.べる なら.ぶ|8|
 為|qilish; uchun|イ|ため な.る な.す す.る|9|
 犠|qurbonlik|ギ キ|いけにえ|17|
 牲|qurbonlik hayvoni|セイ||9|f牛生せい
@@ -1296,16 +1389,15 @@ const KANJI_RAW = `
 展|yoyish, ko'rgazma|テン||10|
 択|saralash|タク|えら.ぶ|7|
 順|tartib, bo'ysunish|ジュン||12|
-役|vazifa, rol|ヤク エキ||7|i彳殳
 挑|da'vat|チョウ|いど.む|9|f扌兆ちょう
-祈|duo|キ|いの.る|8|
-易|oson|エキ イ|やさ.しい やす.い|8|
+惜|achinish|セキ|お.しい お.しむ|11|i忄昔
+詫|uzr so'rash|タ|わび わび.しい かこつ わ.びる|13|
+楽|zavq; musiqa|ガク ラク ゴウ|たの.しい たの.しむ この.む|13|
+丸|dumaloq|ガン|まる まる.める まる.い|3|p
+涼|salqin|リョウ|すず.しい すず.む すず.やか うす.い|11|
 奇|ajoyib, g'alati|キ|く.しき あや.しい くし めずら.しい|8|i大可
 妙|nozik, g'alati|ミョウ ビョウ|たえ|7|
-楽|zavq; musiqa|ガク ラク ゴウ|たの.しい たの.しむ この.む|13|
 唯|yagona|ユイ イ|ただ|11|
-深|chuqur|シン|ふか.い -ぶか.い ふか.まる ふか.める|11|
-貴|qimmatli|キ|たっと.い とうと.い たっと.ぶ とうと.ぶ|12|
 濃|quyuq|ノウ|こ.い|16|f氵農のう
 鋭|o'tkir|エイ|するど.い|15|
 穏|osuda|オン|おだ.やか|16|
@@ -1315,17 +1407,17 @@ const KANJI_RAW = `
 滑|sirpanish|カツ コツ|すべ.る なめ.らか|13|f氵骨こつ
 鮮|yangi, yorqin|セン|あざ.やか|17|
 緩|bo'sh, sekin|カン|ゆる.い ゆる.やか ゆる.む ゆる.める|15|
-丈|uzunlik; bardam|ジョウ|たけ だけ|3|
 壮|bahaybat|ソウ|さかん|6|
 稀|nodir|キ ケ|まれ まばら|12|f禾希き
 純|sof|ジュン||10|
 粗|dag'al|ソ|あら.い あら-|11|f米且そ
 簡|sodda|カン ケン|えら.ぶ ふだ|18|f⺮間かん
 醜|xunuk|シュウ|みにく.い しこ|17|
+粋|sof|スイ|いき|10|
+鈍|o'tmas|ドン|にぶ.い にぶ.る にぶ- なま.る|12|
 詩|she'r|シ|うた|13|
-歌|qo'shiq|カ|うた うた.う|14|f欠哥か
 描|chizish|ビョウ|えが.く か.く|11|f扌苗びょう
-館|bino|カン|やかた たて|16|
+館|bino|カン|やかた たて|16|i飠官
 劇|drama|ゲキ||15|
 俳|hayku; aktyor|ハイ||10|
 奏|chalish|ソウ|かな.でる|9|
@@ -1338,17 +1430,17 @@ const KANJI_RAW = `
 審|sinchiklab ko'rish|シン|つまび.らか つぶさ.に|15|
 幕|parda|マク バク|とばり|13|f巾莫まく
 笛|nay|テキ|ふえ|11|i⺮由
-筆|mo'yqalam|ヒツ|ふで|12|
 謡|xalq qo'shig'i|ヨウ|うた.い うた.う|16|
 傑|ajoyib, a'lo|ケツ|すぐ.れる|13|f亻桀けつ
 娯|ko'ngilxushlik|ゴ||10|
 鑑|namuna, baholash|カン|かんが.みる かがみ|23|f釒監かん
 稽|mashq, mulohaza|ケイ|かんが.える とど.める|15|
-芸|san'at|ゲイ ウン|う.える のり わざ|7|
-仏|Budda|ブツ フツ|ほとけ|4|
-駆|chopish|ク|か.ける か.る|14|
-競|bellashish|キョウ ケイ|きそ.う せ.る くら.べる|20|
 詞|so'z|シ|ことば|12|f言司し
+躍|sakrash|ヤク|おど.る|21|
+縫|tikish|ホウ|ぬ.う|16|f糹逢ほう
+随|ergashish|ズイ|まにま.に したが.う|12|
+彫|o'yish|チョウ|ほ.る -ぼ.り|11|
+綿|paxta|メン|わた|14|
 酒|ichimlik (spirtli)|シュ|さけ さか-|10|i氵酉
 皿|likop|ベイ|さら|5|
 瓶|shisha idish|ビン ヘイ|かめ|11|f瓦并へい
@@ -1361,8 +1453,6 @@ const KANJI_RAW = `
 缶|temir banka|カン|かま|6|p
 煮|pishirish|シャ|に.る -に に.える に.やす|12|f灬者しゃ
 杯|qadah|ハイ|さかずき|8|
-縫|tikish|ホウ|ぬ.う|16|f糹逢ほう
-焦|kuyish, shoshilish|ショウ|こ.げる こ.がす こ.がれる あせ.る|12|i隹灬
 丁|mahalla bo'lagi|チョウ テイ チン|ひのと|2|p
 瀬|sayoz oqim|ライ|せ|19|
 騰|ko'tarilib ketish|トウ|あが.る のぼ.る|20|
@@ -1371,27 +1461,147 @@ const KANJI_RAW = `
 飯|ovqat, guruch|ハン|めし|12|f飠反はん
 糧|oziq|リョウ ロウ|かて|18|f米量りょう
 鍋|qozon|カ|なべ|17|f釒咼か
+宴|ziyofat|エン|うたげ|10|
+塩|tuz|エン|しお|13|
+酢|sirka|サク|す|12|f酉乍さく
+湯|issiq suv|トウ|ゆ|12|
+洋|okean|ヨウ||9|f氵羊よう
 街|ko'cha, shahar|ガイ カイ|まち|12|
 穴|teshik|ケツ|あな|5|p
-周|aylana, atrof|シュウ|まわ.り|8|
 籠|savat; qamalish|ロウ ル|かご こ.める こも.る こ.む|22|f⺮龍ろう
-玉|shar, qimmatbaho tosh|ギョク|たま たま- -だま|5|
 範|namuna, doira|ハン||15|
 棒|tayoq|ボウ||12|
 右|o'ng|ウ ユウ|みぎ|5|
 底|tub|テイ|そこ|8|
 央|markaz|オウ||5|
-幅|en|フク|はば|12|
 縁|rishta; chet|エン -ネン|ふち ふち.どる ゆかり よすが|15|
 鐘|qo'ng'iroq|ショウ|かね|20|
 四|to'rt|シ|よ よ.つ よっ.つ よん|5|
 蓋|qopqoq|ガイ カイ コウ|ふた けだ.し おお.う かさ|13|f艹盍こう
-隔|oradagi masofa|カク|へだ.てる へだ.たる|13|
 東|sharq|トウ|ひがし|8|
 西|g'arb|セイ サイ ス|にし|6|p
-円|doira; iyena|エン|まる.い まる まど まど.か|4|
-粉|un, kukun|フン|デシメートル こ こな|10|f米分ふん
 紐|ip, bog'ich|チュウ ジュウ|ひも|10|f糹丑ちゅう
+腕|qo'l, mahorat|ワン|うで|12|
+狭|tor|キョウ コウ|せま.い せば.める せば.まる さ|9|
+鼻|burun|ビ|はな|14|
+耳|quloq|ジ|みみ|6|p
+堅|qattiq, mustahkam|ケン|かた.い -がた.い|12|
+帳|daftar|チョウ|とばり|11|f巾長ちょう
+官|amaldor|カン||8|
+歴|o'tmish|レキ レッキ||14|
+諸|turli|ショ|もろ|15|
+超|oshib o'tish|チョウ|こ.える こ.す|12|
+釣|qarmoq bilan tutish|チョウ|つ.る つ.り つ.り-|11|
+賀|tabrik|ガ||12|i加貝
+副|yordamchi|フク||11|f刂畐ふく
+駅|bekat|エキ||14|
+夏|yoz|カ ガ ゲ|なつ|10|
+漢|xitoy|カン||13|
+九|to'qqiz|キュウ ク|ここの ここの.つ|2|p
+魚|baliq|ギョ|うお さかな -ざかな|11|p
+兄|aka|ケイ キョウ|あに|5|
+係|aloqador|ケイ|かか.る かかり -がかり かか.わる|9|i亻系
+犬|it|ケン|いぬ いぬ-|4|p
+県|prefektura|ケン|か.ける|9|
+五|besh|ゴ|いつ いつ.つ|4|
+氏|urug', janob|シ|うじ -うじ|4|
+寺|ibodatxona|ジ|てら|6|i土寸
+七|yetti|シチ|なな なな.つ なの|2|
+秋|kuz|シュウ|あき とき|9|i禾火
+週|hafta|シュウ||11|i辶周
+十|o'n|ジュウ ジッ ジュッ|とお と そ|2|
+春|bahor|シュン|はる|9|
+千|ming|セン|ち|3|
+男|erkak|ダン ナン|おとこ お|7|i田力
+町|shaharcha|チョウ|まち|7|f田丁ちょう
+鳥|qush|チョウ|とり|11|p
+弟|uka|テイ ダイ デ|おとうと|7|
+冬|qish|トウ|ふゆ|5|
+堂|katta zal|ドウ||11|
+南|janub|ナン ナ|みなみ|9|p
+八|sakkiz|ハチ ハツ|や や.つ やっ.つ よう|2|
+晩|kechqurun|バン||12|
+北|shimol|ホク|きた|5|p
+木|daraxt|ボク モク|き こ-|4|p
+毎|har|マイ|ごと -ごと.に|6|
+曜|hafta kuni|ヨウ||18|
+六|olti|ロク リク|む む.つ むっ.つ むい|4|
+雲|bulut|ウン|くも -ぐも|12|i雨云
+泳|suzish|エイ|およ.ぐ|8|f氵永えい
+億|yuz million|オク||15|
+寒|sovuq|カン|さむ.い|12|
+橋|ko'prik|キョウ|はし|16|f木喬きょう
+黄|sariq|コウ オウ|き こ-|11|p
+港|port|コウ|みなと|12|f氵巷こう
+昨|o'tgan|サク||9|f日乍さく
+草|o't|ソウ|くさ くさ- -ぐさ|9|f艹早そう
+庭|hovli|テイ|にわ|10|
+倍|baravar|バイ||10|
+彼|u (erkak)|ヒ|かれ かの か.の|8|f彳皮ひ
+忙|band|ボウ モウ|いそが.しい せわ.しい おそ.れる うれえるさま|6|i忄亡
+忘|unutish|ボウ|わす.れる|7|f心亡ぼう
+枚|varaq (sanoq)|マイ バイ||8|
+菓|shirinlik|カ||11|
+靴|poyabzal|カ|くつ|13|f革化か
+皆|hamma|カイ|みな みんな|9|
+机|stol|キ|つくえ|6|
+季|fasl|キ||8|i禾子
+喫|iste'mol qilish|キツ|の.む|12|
+御|hurmat belgisi|ギョ ゴ|おん- お- み-|12|
+隅|burchak|グウ|すみ|12|
+君|sen|クン|きみ -ぎみ|7|
+系|tizim|ケイ||7|
+軒|uy (sanoq), bostirma|ケン|のき|10|
+郊|shahar cheti|コウ||9|
+菜|sabzavot|サイ|な|11|f艹采さい
+歳|yosh, yil|サイ セイ|とし とせ よわい|13|
+咲|gullash|ショウ|さ.く -ざき|9|
+冊|kitob (sanoq)|サツ サク|ふみ|5|
+伺|so'rash (kamtarona)|シ|うかが.う|7|f亻司し
+枝|shox|シ|えだ|8|f木支し
+誌|jurnal|シ||14|f言志し
+捨|tashlash|シャ|す.てる|11|
+舟|qayiq|シュウ|ふね ふな- -ぶね|6|p
+拾|terib olish|シュウ ジュウ|ひろ.う|9|i扌合
+柔|yumshoq|ジュウ ニュウ|やわ.らか やわ.らかい やわ やわ.ら|9|i矛木
+準|tayyorgarlik, me'yor|ジュン|じゅん.じる じゅん.ずる なぞら.える のり|13|
+召|chaqirish (hurmat)|ショウ|め.す|5|
+将|sarkarda|ショウ ソウ|まさ.に はた まさ ひきい.る|10|
+精|ruh, sinchkov|セイ ショウ|しら.げる くわ.しい|14|f米青せい
+昔|qadim|セキ シャク|むかし|8|
+浅|sayoz|セン|あさ.い|9|
+窓|deraza|ソウ ス|まど てんまど けむだし|11|
+燥|quruq|ソウ|はしゃ.ぐ|17|f火喿そう
+蔵|omborxona|ゾウ ソウ|くら おさ.める かく.れる|15|
+側|yon tomon|ソク|かわ がわ そば|11|f亻則そく
+濯|kir yuvish|タク|すす.ぐ ゆす.ぐ|17|
+庁|idora|チョウ テイ|やくしょ|5|
+兆|trillion; belgi|チョウ|きざ.す きざ.し|6|p
+珍|noyob|チン|めずら.しい たから|9|
+滴|tomchi|テキ|しずく したた.る|14|f氵啇てき
+塗|surtish, bo'yash|ト|ぬ.る ぬ.り まみ.れる|13|
+灯|chiroq|トウ|ひ ほ- ともしび とも.す|6|f火丁とう
+筒|naycha|トウ|つつ|12|
+銅|mis|ドウ|あかがね|14|f釒同どう
+曇|bulutli|ドン|くも.る|16|i日雲
+軟|yumshoq, egiluvchan|ナン|やわ.らか やわ.らかい|11|
+箱|quti|ソウ|はこ|15|f⺮相そう
+坂|qiyalik|ハン|さか|7|f土反はん
+匹|hayvon (sanoq)|ヒツ|ひき|4|p
+猫|mushuk|ビョウ|ねこ|11|f犭苗びょう
+符|belgi, chipta|フ||11|f⺮付ふ
+封|muhrlash|フウ ホウ||9|
+壁|devor|ヘキ|かべ|16|f土辟へき
+帽|bosh kiyim|ボウ モウ|ずきん おお.う|12|f巾冒ぼう
+貿|savdo|ボウ||12|
+娘|qiz|ジョウ|むすめ こ|10|
+羊|qo'y|ヨウ|ひつじ|6|p
+踊|raqs|ヨウ|おど.る|14|f足甬よう
+翌|keyingi|ヨク||11|
+絡|chirmashish, aloqa|ラク|から.む から.まる|12|
+卵|tuxum|ラン|たまご|7|p
+粒|dona|リュウ|つぶ|11|f米立りゅう
+緑|yashil|リョク ロク|みどり|14|
 `;
 // so'z|turkum|uslub|soha|bo'laklar (bo'lak:o'qilishi:o on, k kun, r jaranglashgan, p, s っ)|zid ma'no|manba til
 const TAHLIL_RAW = `
@@ -1558,6 +1768,29 @@ const TAHLIL_RAW = `
 手続き|n|||手:て:k/続:つづ:k/き||
 促進|n vs vt adj-no|||促:そく:o/進:しん:o||
 要請|n vs vt vi|||要:よう:o/請:せい:o||
+一流企業|n|||一:いち:o/流:りゅう:o/企:き:o/業:ぎょう:o||
+思いつく|v5k vt vi|||思:おも:k/い/つ/く||
+管理職|n|||管:かん:o/理:り:o/職:しょく:o||
+経営方針|n|||経:けい:o/営:えい:o/方:ほう:o/針:しん:o||
+芸能界|n|||芸:げい:o/能:のう:o/界:かい:o||
+月給|n|||月:げっ:os/給:きゅう:o||
+研修|n vs vt|||研:けん:o/修:しゅう:o||
+資本金|n|||資:し:o/本:ほん:o/金:きん:o||
+就職活動|n|||就:しゅう:o/職:しょく:o/活:かつ:o/動:どう:o||
+就任|n vs vi|||就:しゅう:o/任:にん:o||
+重役|n|||重:じゅう:o/役:やく:o||
+対立|n vs vi adj-no|||対:たい:o/立:りつ:o||
+つぶれる|v1 vi|||||
+入社|n vs vi|||入:にゅう:o/社:しゃ:o||
+張り切る|v5r vi|||張:は:k/り/切:き:k/る||
+ボーナス|n|||||
+利害|n|||利:り:o/害:がい:o||
+労働組合|n|||労:ろう:o/働:どう:o/組:くみ:k/合:あい:k||
+労働条件|n|||労:ろう:o/働:どう:o/条:じょう:o/件:けん:o||
+指示|n vs vt|||指:し:o/示:じ:o||
+能率|n|||能:のう:o/率:りつ:o||
+もうかる|v5r vi|||||
+もうける|v1 vt|||||
 契約|n vs vt|||契:けい:o/約:やく:o||
 予算|n vs|||予:よ:o/算:さん:o||
 費用|n|||費:ひ:o/用:よう:o||
@@ -1678,6 +1911,42 @@ const TAHLIL_RAW = `
 営業|n vs vt vi|||営:えい:o/業:ぎょう:o||
 宝|n|||宝:たから:k||
 金庫|n|||金:きん:o/庫:こ:o||
+エネルギー資源|n|||エ/ネ/ル/ギ/ー/資:し:o/源:げん:o||
+納める|v1 vt|||納:おさ:k/め/る||
+株式|n|||株:かぶ:k/式:しき:o||
+黒字|n|||黒:くろ:k/字:じ:o|赤字|
+経済危機|n|||経:けい:o/済:ざい:or/危:き:o/機:き:o||
+決して|adv|||決:けっ:os/し/て||
+削減|n vs vt|||削:さく:o/減:げん:o||
+仕事ぶり|n|||仕:し:o/事:ごと:kr/ぶ/り||
+支払い|n|||支:し:o/払:はら:k/い||
+出荷|n vs vt|||出:しゅっ:os/荷:か:o||
+製作|n vs vt|||製:せい:o/作:さく:o||
+田|n|||田:た:k||
+耕す|v5s vt|||耕:たがや:k/す||
+貯蓄|n vs vt vi|||貯:ちょ:o/蓄:ちく:o||
+定期預金|n|||定:てい:o/期:き:o/預:よ:o/金:きん:o||
+転じる|v1 vt vi|||転:てん:o/じ/る||
+天然資源|n|||天:てん:o/然:ねん:o/資:し:o/源:げん:o||
+電力|n|||電:でん:o/力:りょく:o||
+得意先|n|||得:とく:o/意:い:o/先:さき:k||
+取引先|n|||取:とり:k/引:ひき:k/先:さき:k||
+なんと|adv|||||
+値上がり|n vs vi|||値:ね:k/上:あ:k/が/り|値下がり|
+値上げ|n vs vt|||値:ね:k/上:あ:k/げ|値下げ|
+値下がり|n vs vi|||値:ね:k/下:さ:k/が/り|値上がり|
+農作業|n|||農:のう:o/作:さ:o/業:ぎょう:o||
+不景気|n adj-na|||不:ふ:o/景:けい:o/気:き:o||
+負担|n vs vt|||負:ふ:o/担:たん:o||
+返済|n vs vt|||返:へん:o/済:さい:o||
+預金|n vs vt vi|||預:よ:o/金:きん:o||
+利子|n|||利:り:o/子:し:o||
+利息|n|||利:り:o/息:そく:o||
+ローン|n|||||
+コスト|n|||||
+強いる|v1 vt|||強:し:k/い/る||
+資産|n|||資:し:o/産:さん:o||
+納税|n vs vt vi|||納:のう:o/税:ぜい:o||
 図面|n|||図:ず:o/面:めん:o||
 設計|n vs vt|||設:せっ:os/計:けい:o||
 建築|n vs vt|||建:けん:o/築:ちく:o||
@@ -1768,6 +2037,40 @@ const TAHLIL_RAW = `
 機能|n vs vi|||機:き:o/能:のう:o||
 欠陥|n|||欠:けっ:os/陥:かん:o||
 装置|n vs vt|||装:そう:o/置:ち:o||
+遺伝|n vs vi|||遺:い:o/伝:でん:o||
+遺伝子|n|||遺:い:o/伝:でん:o/子:し:o||
+遺伝子組み換え|n vs|||遺:い:o/伝:でん:o/子:し:o/組:く:k/み/換:か:k/え||
+受け継ぐ|v5g vt|||受:う:k/け/継:つ:k/ぐ||
+科学|n vs vt|||科:か:o/学:がく:o||
+感染|n vs vi||med|感:かん:o/染:せん:o||
+技術的|adj-na|||技:ぎ:o/術:じゅつ:o/的:てき:o||
+業績|n|||業:ぎょう:o/績:せき:o||
+菌|n|||菌:きん:o||
+組み込む|v5m vt|||組:く:k/み/込:こ:k/む||
+携帯電話|n|||携:けい:o/帯:たい:o/電:でん:o/話:わ:o||
+効率|n|||効:こう:o/率:りつ:o||
+受賞|n vs vt vi|||受:じゅ:o/賞:しょう:o||
+消費者|n||bus|消:しょう:o/費:ひ:o/者:しゃ:o||
+丈夫|adj-na|||丈:じょう:o/夫:ぶ:o||
+進化|n vs vi||biol|進:しん:o/化:か:o||
+人工的|adj-na|||人:じん:o/工:こう:o/的:てき:o||
+退化|n vs vi||biol|退:たい:o/化:か:o||
+チェック|n adj-no vs vt vi|||||
+通信網|n|||通:つう:o/信:しん:o/網:もう:o||
+テクノロジー|n|||||
+手間|n|||手:て:k/間:ま:k||
+長持ち|n vs vi|||長:なが:k/持:も:k/ち||
+ニーズ|n|||||
+発想|n vs vt|||発:はっ:os/想:そう:o||
+標本|n|||標:ひょう:o/本:ほん:o||
+品種改良|n adj-no|||品:ひん:o/種:しゅ:o/改:かい:o/良:りょう:o||
+不良品|n|||不:ふ:o/良:りょう:o/品:ひん:o||
+返品|n vs vt vi|||返:へん:o/品:ぴん:op||
+ますます|adv|uk||||
+めざましい|adj-i|||||
+生み出す|v5s vt|||生:う:k/み/出:だ:k/す||
+システム|n|||||
+ノーベル賞|n|||ノ/ー/ベ/ル/賞:しょう:o||
 感動|n vs vi|||感:かん:o/動:どう:o||
 緊張|n vs vi|||緊:きん:o/張:ちょう:o||
 不安|n adj-na|||不:ふ:o/安:あん:o||
@@ -1897,6 +2200,31 @@ const TAHLIL_RAW = `
 恥|n|||恥:はじ:k||
 悲鳴|n|||悲:ひ:o/鳴:めい:o||
 憧れる|v1 vi|||憧:あこが:k/れ/る||
+ありがたい|adj-i|uk||||
+言いつける|v1 vt|||言:い:k/い/つ/け/る||
+敬う|v5u vt|||敬:うやま:k/う||
+うらやましい|adj-i|||||
+エチケット|n|||||fre:étiquette
+恩|n|||恩:おん:o||
+敬意|n|||敬:けい:o/意:い:o||
+敬語|n||ling|敬:けい:o/語:ご:o||
+けなす|v5s vt|uk||||
+作法|n|||作:さ:o/法:ほう:o||
+姿勢|n|||姿:し:o/勢:せい:o||
+道徳|n|||道:どう:o/徳:とく:o||
+道徳的|adj-na|||道:どう:o/徳:とく:o/的:てき:o||
+怒鳴る|v5r vi|||怒:ど:o/鳴:な:k/る||
+慰める|v1 vt|||慰:なぐさ:k/め/る||
+憎い|adj-i|||憎:にく:k/い||
+憎らしい|adj-i|||憎:にく:k/ら/し/い||
+ののしる|v5r vt|||||
+皮肉|n adj-na adj-no|||皮:ひ:o/肉:にく:o||
+ぶつぶつ|n adv adv-to|on-mim||||
+結びつける|v1 vt|||結:むす:k/び/つ/け/る||
+申し訳ない|exp adj-i|||申:もう:k/し/訳:わけ:k/な/い||
+もてる|v1 vi|||||
+理想的|adj-na|||理:り:o/想:そう:o/的:てき:o||
+済まない|adj-i|uk||済:す:k/ま/な/い||
 正直|adj-na n|||正:しょう:o/直:じき:o||
 真面目|adj-na n|ateji||?||
 積極的|adj-na|||積:せっ:os/極:きょく:o/的:てき:o|消極的|
@@ -1984,6 +2312,33 @@ const TAHLIL_RAW = `
 いい加減|adj-na|||い/い/加:か:o/減:げん:o||
 人格|n|||人:じん:o/格:かく:o||
 発揮|n vs vt|||発:はっ:os/揮:き:o||
+飽きっぽい|adj-i|||飽:あ:k/き/っ/ぽ/い||
+威張る|v5r vi|||威:い:o/張:ば:k/る||
+勘|n|||勘:かん:o||
+規則正しい|adj-i|||規:き:o/則:そく:o/正:ただ:k/し/い||
+けち|n adj-na|||||
+しゃれ|n|||||
+消極的|adj-na|||消:しょう:o/極:きょく:o/的:てき:o|積極的|
+心理|n|||心:しん:o/理:り:o||
+心理的|adj-na|||心:しん:o/理:り:o/的:てき:o||
+そそっかしい|adj-i|||||
+頼り|n|||頼:たよ:k/り||
+だらしない|adj-i|||||
+強気|adj-na adj-no n|||強:つよ:k/気:き:o||
+どきどき|adv adv-to vs|on-mim||||
+生意気|adj-na n|||生:なま:k/意:い:o/気:き:o||
+にこにこ|adv adv-to vs|on-mim||||
+のん気|adj-na n|uk||の/ん/気:き:o||
+ひきょう|adj-na n|||||
+不潔|adj-na n|||不:ふ:o/潔:けつ:o||
+ふざける|v1 vi|uk||||
+不真面目|adj-na n|||?||
+見かけ|n|||見:み:k/か/け||
+ユーモア|n|||||
+要領|n|||要:よう:o/領:りょう:o||
+弱気|adj-na adj-no n|||弱:よわ:k/気:き:o||
+乱暴|n adj-na vs vi|||乱:らん:o/暴:ぼう:o||
+礼儀正しい|adj-i|||礼:れい:o/儀:ぎ:o/正:ただ:k/し/い||
 誤解|n vs vt vi|||誤:ご:o/解:かい:o||
 約束|n vs vt|||約:やく:o/束:そく:o||
 相談|n vs vt|||相:そう:o/談:だん:o||
@@ -2134,6 +2489,40 @@ const TAHLIL_RAW = `
 内緒|n adj-no|||内:ない:o/緒:しょ:o||
 愚痴|n|||愚:ぐ:o/痴:ち:o||
 再会|n vs vi|||再:さい:o/会:かい:o||
+祈る|v5r vt|||祈:いの:k/る||
+園児|n|||園:えん:o/児:じ:o||
+解消|n vs vt vi|||解:かい:o/消:しょう:o||
+既婚者|n|||既:き:o/婚:こん:o/者:しゃ:o||
+行事|n|||行:ぎょう:o/事:じ:o||
+形式的|adj-na|||形:けい:o/式:しき:o/的:てき:o||
+豪華|adj-na n|||豪:ごう:o/華:か:o||
+故人|n|||故:こ:o/人:じん:o||
+新年|n adv|||新:しん:o/年:ねん:o||
+ストレス|n|||||
+成人式|n|||成:せい:o/人:じん:o/式:しき:o||
+盛大|adj-na n|||盛:せい:o/大:だい:o||
+託児所|n|||託:たく:o/児:じ:o/所:しょ:o||
+ためる|v1 vt|||||
+できるだけ|exp adv adj-no|uk||||
+天国|n|||天:てん:o/国:ごく:or||
+伝統的|adj-na|||伝:でん:o/統:とう:o/的:てき:o||
+独身者|n|||独:どく:o/身:しん:o/者:しゃ:o||
+眠る|v5r vi|||眠:ねむ:k/る||
+墓参り|n vs vi|||墓:はか:k/参:まい:k/り||
+花婿|n|||花:はな:k/婿:むこ:k||
+花嫁|n|||花:はな:k/嫁:よめ:k||
+華やか|adj-na|||華:はな:k/や/か||
+払い込む|v5m vt|||払:はら:k/い/込:こ:k/む||
+ふさわしい|adj-i|uk||||
+奮闘|n vs vi|||奮:ふん:o/闘:とう:o||
+法事|n|||法:ほう:o/事:じ:o||
+仏|n|||仏:ほとけ:k||
+未婚者|n|||未:み:o/婚:こん:o/者:しゃ:o||
+役目|n|||役:やく:o/目:め:k||
+幼稚園|n|||幼:よう:o/稚:ち:o/園:えん:o||
+地獄|n||Buddh|地:じ:o/獄:ごく:o||
+すくすく|adv adv-to|on-mim||||
+申し込み|n|||申:もう:k/し/込:こ:k/み||
 症状|n|||症:しょう:o/状:じょう:o||
 診察|n vs vt|||診:しん:o/察:さつ:o||
 治療|n vs vt|||治:ち:o/療:りょう:o||
@@ -2250,6 +2639,37 @@ const TAHLIL_RAW = `
 肉体|n|||肉:にく:o/体:たい:o||
 肘|n|||肘:ひじ:k||
 休息|n vs vi adj-no|||休:きゅう:o/息:そく:o||
+青白い|adj-i|||青:あお:k/白:じろ:kr/い||
+あくび|n vs vi|uk||||
+インフルエンザ|n|||||
+ウイルス|n|||||lat:
+衛生的|adj-na|||衛:えい:o/生:せい:o/的:てき:o||
+かみそり|n|uk||||
+くし|n|||||
+くしゃみ|n vs vi|uk||||
+外科|n|||外:げ:o/科:か:o||
+しびれる|v1 vi|uk||||
+しゃがむ|v5m vi|||||
+しゃっくり|n vs vi|uk||||
+消毒|n vs vt|||消:しょう:o/毒:どく:o||
+白髪|n adj-no|||?||
+診断|n vs vt|||診:しん:o/断:だん:o||
+睡眠不足|n|||睡:すい:o/眠:みん:o/不:ぶ:o/足:そく:o||
+せき|n|||||
+そる|v5r vi|||||
+とかす|v5s vt|||||
+内科|n|||内:ない:o/科:か:o||
+ねじる|v5r vt|uk||||
+寝不足|adj-na n|||寝:ね:k/不:ぶ:o/足:そく:o||
+はう|v5u vi|||||
+ひげ|n vs vt|||||
+ひねる|v5r vt|uk||||
+不規則|adj-na n|||不:ふ:o/規:き:o/則:そく:o||
+ブラシ|n|||||
+平均気温|n|||平:へい:o/均:きん:o/気:き:o/温:おん:o||
+平均寿命|n|||平:へい:o/均:きん:o/寿:じゅ:o/命:みょう:o||
+包帯|n vs vt|||包:ほう:o/帯:たい:o||
+もむ|v5m vt|uk||||
 研究|n vs vt|||研:けん:o/究:きゅう:o||
 論文|n|||論:ろん:o/文:ぶん:o||
 知識|n|||知:ち:o/識:しき:o||
@@ -2367,6 +2787,36 @@ const TAHLIL_RAW = `
 望遠鏡|n|||望:ぼう:o/遠:えん:o/鏡:きょう:o||
 定義|n vs vt|||定:てい:o/義:ぎ:o||
 法則|n|||法:ほう:o/則:そく:o||
+演習|n vs vt vi|||演:えん:o/習:しゅう:o||
+学力|n|||学:がく:o/力:りょく:o||
+学会|n|||学:がっ:os/会:かい:o||
+期末試験|n|||期:き:o/末:まつ:o/試:し:o/験:けん:o||
+休講|n vs vi|||休:きゅう:o/講:こう:o||
+教育実習|n|||教:きょう:o/育:いく:o/実:じっ:os/習:しゅう:o||
+教員|n|||教:きょう:o/員:いん:o||
+教師|n|||教:きょう:o/師:し:o||
+講師|n|||講:こう:o/師:し:o||
+国語|n|||国:こく:o/語:ご:o||
+国立大学|n|||国:こく:o/立:りつ:o/大:だい:o/学:がく:o||
+在学中|n adv|||在:ざい:o/学:がく:o/中:ちゅう:o||
+参考書|n|||参:さん:o/考:こう:o/書:しょ:o||
+参考文献|n|||参:さん:o/考:こう:o/文:ぶん:o/献:けん:o||
+自然科学|n|||自:し:o/然:ぜん:o/科:か:o/学:がく:o||
+社会科学|n|||社:しゃ:o/会:かい:o/科:か:o/学:がく:o||
+私立大学|n|||私:し:o/立:りつ:o/大:だい:o/学:がく:o||
+進学|n vs vi|||進:しん:o/学:がく:o||
+人文科学|n|||人:じん:o/文:ぶん:o/科:か:o/学:がく:o||
+生徒|n|||生:せい:o/徒:と:o||
+説|n n-suf|||説:せつ:o||
+ゼミ|n|||||
+妥当|adj-na n vs vi|||妥:だ:o/当:とう:o||
+中間試験|n|||中:ちゅう:o/間:かん:o/試:し:o/験:けん:o||
+筆記試験|n|||筆:ひっ:os/記:き:o/試:し:o/験:けん:o||
+物理学|n|||物:ぶつ:o/理:り:o/学:がく:o||
+文学|n|||文:ぶん:o/学:がく:o||
+文学部|n|||文:ぶん:o/学:がく:o/部:ぶ:o||
+自習|n vs vt vi|||自:じ:o/習:しゅう:o||
+まとめる|v1 vt|uk||||
 法律|n|||法:ほう:o/律:りつ:o||
 政府|n|||政:せい:o/府:ふ:o||
 選挙|n vs vt|||選:せん:o/挙:きょ:o||
@@ -2555,6 +3005,61 @@ const TAHLIL_RAW = `
 儀式|n|||儀:ぎ:o/式:しき:o||
 福祉|n|||福:ふく:o/祉:し:o||
 法廷|n|||法:ほう:o/廷:てい:o||
+遭う|v5u vi|||遭:あ:k/う||
+改める|v1 vt|||改:あらた:k/め/る||
+欧州連合|n|||欧:おう:o/州:しゅう:o/連:れん:o/合:ごう:o||
+外交政策|n|||外:がい:o/交:こう:o/政:せい:o/策:さく:o||
+外務省|n|||外:がい:o/務:む:o/省:しょう:o||
+外務大臣|n|||外:がい:o/務:む:o/大:だい:o/臣:じん:o||
+がけ崩れ|n|||が/け/崩:くず:k/れ||
+河川|n|||河:か:o/川:せん:o||
+貴族|n adj-no|||貴:き:o/族:ぞく:o||
+救済|n vs vt|||救:きゅう:o/済:さい:o||
+強化|n vs vt|||強:きょう:o/化:か:o||
+憲法|n|||憲:けん:o/法:ぽう:op||
+交通事故|n|||交:こう:o/通:つう:o/事:じ:o/故:こ:o||
+強盗事件|n|||強:ごう:o/盗:とう:o/事:じ:o/件:けん:o||
+国際連合|n|||国:こく:o/際:さい:o/連:れん:o/合:ごう:o||
+国連|n|||国:こく:o/連:れん:o||
+財政的|adj-na|||財:ざい:o/政:せい:o/的:てき:o||
+再発防止|n|||再:さい:o/発:はつ:o/防:ぼう:o/止:し:o||
+裁判|n vs vt adj-no|||裁:さい:o/判:ばん:o||
+財務省|n|||財:ざい:o/務:む:o/省:しょう:o||
+差し押さえる|v1 vt|||差:さ:o/し/押:お:k/さ/え/る||
+定める|v1 vt|||定:さだ:k/め/る||
+殺人事件|n|||殺:さつ:o/人:じん:o/事:じ:o/件:けん:o||
+次年度|n|||次:じ:o/年:ねん:o/度:ど:o||
+死亡事故|n|||死:し:o/亡:ぼう:o/事:じ:o/故:こ:o||
+首脳|n|||首:しゅ:o/脳:のう:o||
+庶民|n|||庶:しょ:o/民:みん:o||
+選挙活動|n|||選:せん:o/挙:きょ:o/活:かつ:o/動:どう:o||
+捜査|n vs vt adj-no|||捜:そう:o/査:さ:o||
+地方公共団体|n|||地:ち:o/方:ほう:o/公:こう:o/共:きょう:o/団:だん:o/体:たい:o||
+駐車違反|n|||駐:ちゅう:o/車:しゃ:o/違:い:o/反:はん:o||
+天皇|n|||?||
+統一|n vs vt|||統:とう:o/一:いつ:o||
+土砂崩れ|n|||土:ど:o/砂:しゃ:o/崩:くず:k/れ||
+取り押さえる|v1 vt|||取:と:k/り/押:お:k/さ/え/る||
+取り組み|n|||取:と:k/り/組:く:k/み||
+取り締まる|v5r vt|||取:と:k/り/締:し:k/ま/る||
+内閣総理大臣|n|||内:ない:o/閣:かく:o/総:そう:o/理:り:o/大:だい:o/臣:じん:o||
+ねらう|v5u vt|||||
+はんらん|n vs vi|||||
+被災者|n|||被:ひ:o/災:さい:o/者:しゃ:o||
+被災地|n|||被:ひ:o/災:さい:o/地:ち:o||
+非常に|adv|||非:ひ:o/常:じょう:o/に||
+一人暮らし|n vs|||一:ひと:k/人:り:k/暮:ぐ:kr/ら/し||
+避難|n vs vi|||避:ひ:o/難:なん:o||
+武士|n|||武:ぶ:o/士:し:o||
+復旧|n vs vt vi|||復:ふっ:os/旧:きゅう:o||
+保険金|n|||保:ほ:o/険:けん:o/金:きん:o||
+滅びる|v1 vi|||滅:ほろ:k/び/る||
+野党|n|||野:や:o/党:とう:o||
+行方|n|||?||
+予算案|n|||予:よ:o/算:さん:o/案:あん:o||
+与党|n|||与:よ:o/党:とう:o||
+確保|n vs vt|||確:かく:o/保:ほ:o||
+スピード違反|n|||ス/ピ/ー/ド/違:い:o/反:はん:o||
 環境|n|||環:かん:o/境:きょう:o||
 地震|n|||地:じ:o/震:しん:o||
 洪水|n|||洪:こう:o/水:ずい:or||
@@ -2705,6 +3210,72 @@ const TAHLIL_RAW = `
 天|n|||天:てん:o||
 岸|n|||岸:きし:k||
 獲物|n|||獲:え:k/物:もの:k||
+明ける|v1 vt vi|||明:あ:k/け/る||
+稲|n|||稲:いね:k||
+植える|v1 vt|||植:う:k/え/る||
+薄暗い|adj-i|||薄:うす:k/暗:ぐら:kr/い||
+えさ|n|||||
+沖|n|||沖:おき:k||
+雄|n adj-no|uk||雄:おす:k||
+及ぼす|v5s vt|||及:およ:k/ぼ/す||
+開花|n vs vi|||開:かい:o/花:か:o||
+回収|n vs vt|||回:かい:o/収:しゅう:o||
+花粉|n|||花:か:o/粉:ふん:o||
+環境破壊|n|||環:かん:o/境:きょう:o/破:は:o/壊:かい:o||
+環境保護|n adj-no|||環:かん:o/境:きょう:o/保:ほ:o/護:ご:o||
+危害|n|||危:き:o/害:がい:o||
+気候変動|n|||気:き:o/候:こう:o/変:へん:o/動:どう:o||
+茎|n|||茎:くき:k||
+クマ|n|||||
+暮れる|v1 vi|||暮:く:k/れ/る||
+下水道|n|||下:げ:o/水:すい:o/道:どう:o||
+公害|n|||公:こう:o/害:がい:o||
+高気圧|n|||高:こう:o/気:き:o/圧:あつ:o||
+凍える|v1 vi|||凍:こご:k/え/る||
+砂漠化|n vs vi|||砂:さ:o/漠:ばく:o/化:か:o||
+自然環境|n|||自:し:o/然:ぜん:o/環:かん:o/境:きょう:o||
+自然保護|n|||自:し:o/然:ぜん:o/保:ほ:o/護:ご:o||
+自然破壊|n|||自:し:o/然:ぜん:o/破:は:o/壊:かい:o||
+地盤|n|||地:じ:o/盤:ばん:o||
+深刻化|n vs vi|||深:しん:o/刻:こく:o/化:か:o||
+森林|n adj-no|||森:しん:o/林:りん:o||
+砂|n|||砂:すな:k||
+整備|n vs vt|||整:せい:o/備:び:o||
+大気汚染|n|||大:たい:o/気:き:o/汚:お:o/染:せん:o||
+滝|n|||滝:たき:k||
+地下水|n|||地:ち:o/下:か:o/水:すい:o||
+地球温暖化|n|||地:ち:o/球:きゅう:o/温:おん:o/暖:だん:o/化:か:o||
+つぼみ|n|||||
+なだらか|adj-na|||||
+二酸化炭素|n|||二:に:o/酸:さん:o/化:か:o/炭:たん:o/素:そ:o||
+日本列島|n|||?||
+鶏|n|||鶏:にわとり:k||
+排出量|n|||排:はい:o/出:しゅつ:o/量:りょう:o||
+発芽|n vs vi|||発:はつ:o/芽:が:o||
+初霜|n|||初:はつ:k/霜:しも:k||
+初雪|n|||初:はつ:k/雪:ゆき:k||
+繁殖|n vs vi|||繁:はん:o/殖:しょく:o||
+半島|n|||半:はん:o/島:とう:o||
+ヒヨコ|n|uk||||
+品種|n|||品:ひん:o/種:しゅ:o||
+ふもと|n|||||
+古新聞|n|||古:ふる:k/新:しん:o/聞:ぶん:o||
+ペットボトル|n|uk||||
+変動|n vs vi|||変:へん:o/動:どう:o||
+盆地|n|||盆:ぼん:o/地:ち:o||
+見誤る|v5r vt|||見:み:k/誤:あやま:k/る||
+見下ろす|v5s vt|||見:み:k/下:お:k/ろ/す||
+岬|n|||岬:みさき:k||
+湖|n|||湖:みずうみ:k||
+見分ける|v1 vt|||見:み:k/分:わ:k/け/る||
+雌|n adj-no|uk||雌:めす:k||
+有害|adj-na n|||有:ゆう:o/害:がい:o|無害|
+リサイクル|n vs vt|||||
+わく|n n-suf|||||
+飼育|n vs vt|||飼:し:o/育:いく:o||
+シーズン|n||sports|||
+杉|n|||杉:すぎ:k||
+まぶしい|adj-i|||||
 渋滞|n vs vi|||渋:じゅう:o/滞:たい:o||
 往復|n vs vi|||往:おう:o/復:ふく:o||
 乗り換える|v1 vt|||乗:の:k/り/換:か:k/え/る||
@@ -2776,6 +3347,37 @@ const TAHLIL_RAW = `
 着陸|n vs vi|||着:ちゃく:o/陸:りく:o||
 宿泊|n vs vi|||宿:しゅく:o/泊:はく:o||
 発車|n vs vi|||発:はっ:os/車:しゃ:o|停車|
+大通り|n|||大:おお:k/通:どお:k/り||
+回数券|n|||回:かい:o/数:すう:o/券:けん:o||
+下車|n vs vi|||下:げ:o/車:しゃ:o|乗車|
+航空券|n|||航:こう:o/空:くう:o/券:けん:o||
+高速バス|n|||高:こう:o/速:そく:o/バ/ス||
+交通機関|n|||交:こう:o/通:つう:o/機:き:o/関:かん:o||
+指定|n vs vt|||指:し:o/定:てい:o||
+乗車|n vs vi|||乗:じょう:o/車:しゃ:o|下車,降車|
+税関|n|||税:ぜい:o/関:かん:o||
+発つ|v5t vi|||発:た:k/つ||
+団体競技|n|||団:だん:o/体:たい:o/競:きょう:o/技:ぎ:o||
+団体旅行|n|||団:だん:o/体:たい:o/旅:りょ:o/行:こう:o||
+定員|n|||定:てい:o/員:いん:o||
+停車|n vs vi|||停:てい:o/車:しゃ:o|発車|
+出迎える|v1 vt|||出:で:k/迎:むか:k/え/る||
+都心|n|||都:と:o/心:しん:o||
+日程|n|||日:にっ:os/程:てい:o||
+売店|n|||売:ばい:o/店:てん:o||
+パスポート|n|||||
+広場|n|||広:ひろ:k/場:ば:k||
+踏切|n|||踏:ふみ:k/切:きり:k||
+プラン|n|||||
+別荘|n|||別:べっ:os/荘:そう:o||
+ホーム|n|||||
+待ち合わせる|v1 vt vi|||待:ま:k/ち/合:あ:k/わ/せ/る||
+回る|v5r vi|||回:まわ:k/る||
+名所|n|||名:めい:o/所:しょ:o||
+巡る|v5r vi vt|||巡:めぐ:k/る||
+免税店|n|||免:めん:o/税:ぜい:o/店:てん:o||
+モノレール|n|||||
+ラッシュアワー|n|||||
 家賃|n|||家:や:k/賃:ちん:o||
 引っ越す|v5s vi|||引:ひ:k/っ/越:こ:k/す||
 片付ける|v1 vt|||片:かた:k/付:づ:k/け/る||
@@ -2843,6 +3445,41 @@ const TAHLIL_RAW = `
 ぶらぶら|adv adv-to vs adj-na|on-mim||||
 処分|n vs vt|||処:しょ:o/分:ぶん:o||
 余暇|n adj-no|||余:よ:o/暇:か:o||
+暴れる|v1 vi|||暴:あば:k/れ/る||
+編む|v5m vt|||編:あ:k/む||
+おんぶ|n vs vt vi|uk||||
+加熱|n vs vt|||加:か:o/熱:ねつ:o||
+かび|n adj-na|||||
+構う|v5u vi vt|||構:かま:k/う||
+柄|n n-suf|||柄:がら:k||
+着せる|v1 vt|||着:き:k/せ/る||
+毛糸|n adj-no|||毛:け:k/糸:いと:k||
+焦がす|v5s vt|||焦:こ:k/が/す||
+こぼす|v5s vt|uk||||
+こぼれる|v1 vi|uk||||
+献立|n|||献:こん:o/立:だて:k||
+しま模様|n adj-no|||し/ま/模:も:o/様:よう:o||
+しわ|n|uk||||
+炊事|n vs vi|||炊:すい:o/事:じ:o||
+栓|n|||栓:せん:o||
+ぞうきん|n|||||
+倉庫|n|||倉:そう:o/庫:こ:o||
+炊く|v5k vt vi|||炊:た:k/く||
+だっこ|n vs vt|||||
+縮む|v5m vi|||縮:ちぢ:k/む||
+つるす|v5s vt|||||
+溶かす|v5s vt|||溶:と:k/か/す||
+どける|v1 vt|||||
+なでる|v1 vt|||||
+熱する|vs-s vt vi|||熱:ねっ:os/す/る||
+ふきん|n n-suf|||||
+ふく|n n-suf|||||
+ほうき|n vs vt|||||
+水玉模様|n adj-no|||水:みず:k/玉:たま:k/模:も:o/様:よう:o||
+蒸す|v5s vt vi|||蒸:む:k/す||
+ゆでる|v1 vt|||||
+仕上がる|v5r vi|||仕:し:o/上:あ:k/が/る||
+模様|n|||模:も:o/様:よう:o||
 比べる|v1 vt|||比:くら:k/べ/る||
 続ける|v1 vt|||続:つづ:k/け/る||
 避ける|v1 vt vi|||避:さ:k/け/る||
@@ -3081,6 +3718,108 @@ const TAHLIL_RAW = `
 塞ぐ|v5g vt vi|||塞:ふさ:k/ぐ||
 見上げる|v1 vt|||見:み:k/上:あ:k/げ/る||
 揃える|v1 vt|||揃:そろ:k/え/る||
+遊び回る|v5r vi|||遊:あそ:k/び/回:まわ:k/る||
+温め直す|v5s vt|||温:あたた:k/め/直:なお:k/す||
+あてはめる|v1 vt|||||
+歩き出す|v5s vi|||歩:ある:k/き/出:だ:k/す||
+歩き回る|v5r vi|||歩:ある:k/き/回:まわ:k/る||
+言い合う|v5u vt vi|||言:い:k/い/合:あ:k/う||
+言い出す|v5s vt|||言:い:k/い/出:だ:k/す||
+痛み出す|v5s vi|||痛:いた:k/み/出:だ:k/す||
+色違い|n adj-no|||色:いろ:k/違:ちが:k/い||
+色遣い|n|||色:いろ:k/遣:づか:k/い||
+受け持つ|v5t vt|||受:う:k/け/持:も:k/つ||
+歌い出す|v5s vi vt|||歌:うた:k/い/出:だ:k/す||
+打ち合わせる|v1 vt|||打:う:k/ち/合:あ:k/わ/せ/る||
+訴えかける|v1 vt|||訴:うった:k/え/か/け/る||
+追い越す|v5s vt|||追:お:k/い/越:こ:k/す||
+追い出す|v5s vt|||追:お:k/い/出:だ:k/す||
+追い付く|v5k vi|||追:お:k/い/付:つ:k/く||
+怒り出す|v5s|||怒:おこ:k/り/出:だ:k/す||
+抑える|v1 vt|||抑:おさ:k/え/る||
+解決済み|n adj-no|||解:かい:o/決:けつ:o/済:ず:k/み||
+顔つき|n|||顔:かお:k/つ/き||
+書き直す|v5s vt|||書:か:k/き/直:なお:k/す||
+駆け込む|v5m vi|||駆:か:k/け/込:こ:k/む||
+貸し出す|v5s vt|||貸:か:k/し/出:だ:k/す||
+家族連れ|n|||家:か:o/族:ぞく:o/連:づ:k/れ||
+傾く|v5k vi|||傾:かたむ:k/く||
+金遣い|n|||金:かね:k/遣:づか:k/い||
+体つき|n|||体:からだ:k/つ/き||
+川沿い|adj-no|||川:かわ:k/沿:ぞ:k/い||
+考え直す|v5s vt|||考:かんが:k/え/直:なお:k/す||
+崩す|v5s vt|||崩:くず:k/す||
+組み合わせる|v1 vt|||組:く:k/み/合:あ:k/わ/せ/る||
+暮らしぶり|n|||暮:く:k/ら/し/ぶ/り||
+計算違い|n|||計:けい:o/算:さん:o/違:ちが:k/い||
+言葉遣い|n|||言:こと:k/葉:ば:kr/遣:づか:k/い||
+子供連れ|n|||子:こ:k/供:ども:k/連:づ:k/れ||
+殺し合う|v5u|||殺:ころ:k/し/合:あ:k/う||
+探し回る|v5r vt|||探:さが:k/し/回:まわ:k/る||
+差し引く|v5k vt vi|||差:さ:o/し/引:ひ:k/く||
+縛る|v5r vt|||縛:しば:k/る||
+染み込む|v5m vi|||染:し:k/み/込:こ:k/む||
+染みる|v1 vi|uk||染:し:k/み/る||
+使用済み|adj-no n|||使:し:o/用:よう:o/済:ず:k/み||
+信じ込む|v5m vt|||信:しん:o/じ/込:こ:k/む||
+炊き上がる|v5r vi|||炊:た:k/き/上:あ:k/が/る||
+助け合う|v5u vi|||助:たす:k/け/合:あ:k/う||
+建て直す|v5s vt|||建:た:k/て/直:なお:k/す||
+黙り込む|v5m vi|||黙:だま:k/り/込:こ:k/む||
+つぶす|v5s vt|||||
+詰め込む|v5m vt|||詰:つ:k/め/込:こ:k/む||
+連れ出す|v5s vt|||連:つ:k/れ/出:だ:k/す||
+出来上がる|v5r vi|||出:で:k/来:き:k/上:あ:k/が/る||
+出来立て|adj-no|uk||出:で:k/来:き:k/立:た:k/て||
+問いかける|v1 vt|||問:と:k/い/か/け/る||
+登録済み|adj-no|||登:とう:o/録:ろく:o/済:ず:k/み||
+通りかかる|v5r vt vi|||通:とお:k/り/か/か/る||
+溶く|v5k vt|||溶:と:k/く||
+飛び回る|v5r vi|||飛:と:k/び/回:まわ:k/る||
+捕らえる|v1 vt|||捕:と:k/ら/え/る||
+とらえる|v1 vt|||||
+取り入れる|v1 vt|||取:と:k/り/入:い:k/れ/る||
+取り替える|v1 vt|||取:と:k/り/替:か:k/え/る||
+とれたて|adj-no|||||
+泣き出す|v5s vi|||泣:な:k/き/出:だ:k/す||
+逃げ回る|v5r vi|||逃:に:k/げ/回:まわ:k/る||
+にらむ|v5m vt|uk||||
+抜き出す|v5s vt|||抜:ぬ:k/き/出:だ:k/す||
+眠り込む|v5m vi|||眠:ねむ:k/り/込:こ:k/む||
+走り回る|v5r vi|||走:はし:k/り/回:まわ:k/る||
+話しかける|v1 vt|||話:はな:k/し/か/け/る||
+話し込む|v5m vt|||話:はな:k/し/込:こ:k/む||
+話し出す|v5s|||話:はな:k/し/出:だ:k/す||
+話しぶり|n|||話:はな:k/し/ぶ/り||
+跳ねる|v1 vi|||跳:は:k/ね/る||
+はねる|v1 vi|||||
+はまる|v5r vi|uk||||
+引き受ける|v1 vt|||引:ひ:k/き/受:う:k/け/る||
+引き止める|v1 vt|||引:ひ:k/き/止:と:k/め/る||
+引き取る|v5r vt|||引:ひ:k/き/取:と:k/る||
+引っかかる|v5r vi|||引:ひ:k/っ/か/か/る||
+引っかける|v1 vt|||引:ひ:k/っ/か/け/る||
+人違い|n vs vt|||人:ひと:k/違:ちが:k/い||
+膨らむ|v5m vi|||膨:ふく:k/ら/む||
+ふさがる|v5r vi|uk||||
+混ぜ込む|v5m vt|||混:ま:k/ぜ/込:こ:k/む||
+見かける|v1 vt|||見:み:k/か/け/る||
+見つめる|v1 vt|||見:み:k/つ/め/る||
+見つめ合う|v5u vi|||見:み:k/つ/め/合:あ:k/う||
+見直す|v5s vt vi|||見:み:k/直:なお:k/す||
+見習う|v5u vt|||見:み:k/習:なら:k/う||
+見慣れる|v1 vi|||見:み:k/慣:な:k/れ/る||
+見回る|v5r vi|||見:み:k/回:まわ:k/る||
+持ち込む|v5m vt|||持:も:k/ち/込:こ:k/む||
+持ち出す|v5s vt|||持:も:k/ち/出:だ:k/す||
+焼き立て|adj-no|||焼:や:k/き/立:た:k/て||
+焼き上がる|v5r vi|||焼:や:k/き/上:あ:k/が/る||
+休み明け|exp|||休:やす:k/み/明:あ:k/け||
+読み直す|v5s vt|||読:よ:k/み/直:なお:k/す||
+笑いかける|v1 vi|||笑:わら:k/い/か/け/る||
+乗り遅れる|v1 vi|||乗:の:k/り/遅:おく:k/れ/る||
+乗り越える|v1 vi|||乗:の:k/り/越:こ:k/え/る||
+乗り越す|v5s vt|||乗:の:k/り/越:こ:k/す||
 必ず|adv|||必:かなら:k/ず||
 なるべく|adv|uk||||
 せっかく|adv n|uk||||
@@ -3187,6 +3926,113 @@ const TAHLIL_RAW = `
 のんびり|adv adv-to vs vi|on-mim||||
 うっかり|adv adv-to vs|on-mim||||
 どっと|adv|on-mim||||
+相次いで|adv|||相:あい:k/次:つ:k/い/で||
+あいにく|adj-na adv n adj-no|uk||||
+あいまい|adj-na n|||||
+あくまで|adv|uk||||
+あたかも|adv|uk||||
+厚かましい|adj-i|||厚:あつ:k/か/ま/し/い||
+危うい|adj-i|||危:あや:k/う/い||
+改めて|adv|||改:あらた:k/め/て||
+あらゆる|adj-pn|uk||||
+あれこれ|adv pn|uk||||
+安易|adj-na n|||安:あん:o/易:い:o||
+案外|adv adv-to|||案:あん:o/外:がい:o||
+案の定|adv|||案:あん:o/の/定:じょう:o||
+いきなり|adv adj-no|uk||||
+いくら|n adv|uk||||
+いくらか|adv n adj-no|uk||||
+いずれ|pn|uk||||
+依然|adv-to adv|||依:い:o/然:ぜん:o||
+一応|n adj-no adv|||一:いち:o/応:おう:o||
+一段と|adv|||一:いち:o/段:だん:o/と||
+いつの間に|exp adv|||い/つ/の/間:ま:k/に||
+今に|adv|||今:いま:k/に||
+いよいよ|adv|uk||||
+内気|adj-na n|||内:うち:k/気:き:o||
+うんと|adv|on-mim||||
+大げさ|adj-na|||大:おお:k/げ/さ||
+オーバー|n vs vt vi|||||
+お互いに|adv|pol||お/互:たが:k/い/に||
+思いがけない|adj-i|||思:おも:k/い/が/け/な/い||
+思い切って|adv|||思:おも:k/い/切:き:k/っ/て||
+思い切り|adv|||思:おも:k/い/切:き:k/り||
+思いのほか|adv adj-no|||思:おも:k/い/の/ほ/か||
+およそ|adv|uk||||
+かえって|adv|uk||||
+活発|adj-na n|||活:かっ:os/発:ぱつ:op||
+決まって|adv|||決:き:k/ま/っ/て||
+結構|adj-na|||結:けっ:os/構:こう:o||
+強引|adj-na n|||強:ごう:o/引:いん:o||
+再三|adv adj-no|||再:さい:o/三:さん:o||
+差し支えない|adj-i|||差:さ:o/し/支:つか:k/え/な/い||
+早速|adv|||早:さっ:o/速:そく:o||
+至急|adj-no n|||至:し:o/急:きゅう:o||
+しきりに|adv|uk||||
+次第に|adv|||次:し:o/第:だい:o/に||
+しばしば|adv|uk on-mim||||
+シャイ|adj-na|||||
+若干|adj-no|||若:じゃっ:os/干:かん:o||
+終始|n vs|||終:しゅう:o/始:し:o||
+従来|n adv|||従:じゅう:o/来:らい:o||
+ずうずうしい|adj-i|||||
+スムーズ|adj-na|||||
+せいぜい|adv|uk||||
+相互に|adv|||相:そう:o/互:ご:o/に||
+続々|adv adv-to|||続:ぞく:o/々:ぞく:o||
+そのうち|exp adv|uk||||
+ただの|adj-f|||||
+たちまち|adv|uk||||
+たった|adj-f adv|||||
+たとえ|n|||||
+たびたび|adv|uk||||
+近く|n adj-no adv|||近:ちか:k/く||
+近々|adv|||近:ちか:k/々:ぢか:kr||
+ちっとも|adv|uk||||
+ちょうど|n|||||
+とうとう|suf|||||
+当分|adv n|||当:とう:o/分:ぶん:o||
+どうも|int|||||
+とっくに|adv|uk||||
+とても|adv|uk||||
+とりあえず|adv|uk||||
+なお|adv|uk||||
+なおさら|adv|uk||||
+中でも|exp adv|||中:なか:k/で/も||
+なかなか|adv adj-na|uk||||
+長年|n adv|||長:なが:k/年:ねん:o||
+何より|exp adv|||何:なに:k/よ/り||
+にわかに|adv|uk||||
+恥ずかしがり|n adj-na|||恥:は:k/ず/か/し/が/り||
+はるか|adj-na adv|uk||||
+ひとまず|adv|uk||||
+ひょっとしたら|exp|||||
+ひょっとすると|adv|on-mim||||
+ふと|adv|uk||||
+ほうぼう|adv n|||||
+ほんの|adj-pn|uk||||
+まさか|int|uk||||
+まさに|adv|uk||||
+まして|exp adv|uk||||
+万が一|adv|||万:まん:o/が/一:いち:o||
+みっともない|adj-i|uk||||
+めっきり|adv adv-to|||||
+めったに|adv|||||
+もしかしたら|exp adv|uk||||
+もしかすると|adv|uk||||
+もはや|adv|uk||||
+厄介|adj-na n|||厄:やっ:os/介:かい:o||
+やむをえず|exp adv|||||
+やむをえない|exp adj-i|||||
+やや|adv adj-f|uk||||
+予想通り|adv adj-no|||予:よ:o/想:そう:o/通:どお:k/り||
+よっぽど|adv adj-no adj-na|uk||||
+よほど|adv adj-no adj-na|uk||||
+わざわざ|adv|uk||||
+割合|n|||割:わり:k/合:あい:k||
+ぐっと|adv|on-mim||||
+まったく|adv adj-no|||||
+まるで|adv|uk||||
 情報|n|||情:じょう:o/報:ほう:o||
 検索|n vs vt|||検:けん:o/索:さく:o||
 登録|n vs vt|||登:とう:o/録:ろく:o||
@@ -3245,6 +4091,68 @@ const TAHLIL_RAW = `
 行|n|||行:ぎょう:o||
 印刷|n vs vt|||印:いん:o/刷:さつ:o||
 通知|n vs vt|||通:つう:o/知:ち:o||
+意義深い|adj-i|||意:い:o/義:ぎ:o/深:ぶか:k/い||
+インストール|n vs vt||comp|||
+インタビュー|n vs vt vi|||||
+ウェブサイト|n|||||
+映像|n|||映:えい:o/像:ぞう:o||
+大まか|adj-na|||大:おお:k/ま/か||
+主|adj-na n|||主:おも:k||
+音声|n|||音:おん:o/声:せい:o||
+オンラインショップ|n|||||
+起動|n vs vt vi|||起:き:o/動:どう:o||
+興味深い|adj-i|||興:きょう:o/味:み:o/深:ぶか:k/い||
+くだらない|adj-i|uk||||
+グラフ|n|||||
+広告費|n|||広:こう:o/告:こく:o/費:ひ:o||
+コピー|n vs vt|||||
+コマーシャル|n|||||
+再インストール|n vs||comp|再:さい:o/イ/ン/ス/ト/ー/ル||
+再起動|n vs vt||comp|再:さい:o/起:き:o/動:どう:o||
+再放送|n vs vt|||再:さい:o/放:ほう:o/送:そう:o||
+撮影|n vs vt|||撮:さつ:o/影:えい:o||
+ジャーナリスト|n|||||
+縮小|n vs vt vi|||縮:しゅく:o/小:しょう:o||
+取材|n vs vt vi|||取:しゅ:o/材:ざい:o||
+受信|n vs vt|||受:じゅ:o/信:しん:o||
+消去|n vs vt|||消:しょう:o/去:きょ:o||
+衝撃的|adj-na|||衝:しょう:o/撃:げき:o/的:てき:o||
+ショッキング|adj-na|||||
+図|n n-suf|||図:ず:o||
+制作|n vs vt|||制:せい:o/作:さく:o||
+送受信|n vs vt|||送:そう:o/受:じゅ:o/信:しん:o||
+送信|n vs vt|||送:そう:o/信:しん:o||
+挿入|n vs vt|||挿:そう:o/入:にゅう:o||
+そのまま|adv adj-no n|uk||||
+ソフト|adj-na adj-no||||ハード|
+タイトル|n|||||
+ダウンロード|n vs vt||comp|||
+立ち上げる|v1 vt|||立:た:k/ち/上:あ:k/げ/る||
+旅番組|n|||旅:たび:k/番:ばん:o/組:ぐみ:k||
+朝刊|n|||朝:ちょう:o/刊:かん:o||
+著名人|n|||著:ちょ:o/名:めい:o/人:じん:o||
+通信速度|n|||通:つう:o/信:しん:o/速:そく:o/度:ど:o||
+データ|n|||||
+添付|n vs vt|||添:てん:o/付:ぷ:op||
+ドラマ|n|||||
+入手|n vs vt|||入:にゅう:o/手:しゅ:o||
+表|n n-suf|||表:ひょう:o||
+ファイル|n vs vt|||||
+フォント|n|||||
+不適切|adj-na n|||不:ふ:o/適:てき:o/切:せつ:o||
+不適当|adj-na n|||不:ふ:o/適:てき:o/当:とう:o||
+プリントアウト|n vs vt|||||
+プログラム|n vs vt|||||
+ホームページ|n|||||
+本格的|adj-na|||本:ほん:o/格:かく:o/的:てき:o||
+マスコミ|n|||||
+見出し|n|||見:み:k/出:だ:k/し||
+魅力的|adj-na|||魅:み:o/力:りょく:o/的:てき:o||
+メール|n vs vi|||||
+メディア|n|||||
+モニター|n vs vt|||||
+夕刊|n|||夕:ゆう:k/刊:かん:o||
+有名人|n|||有:ゆう:o/名:めい:o/人:じん:o||
 全て|n adj-no|uk||全:すべ:k/て||
 以前|n-suf|||以:い:o/前:ぜん:o||
 数|n|||数:かず:k||
@@ -3375,6 +4283,74 @@ const TAHLIL_RAW = `
 余分|adj-na n|||余:よ:o/分:ぶん:o||
 予め|adv|uk||予:あらかじ:k/め||
 長期|adj-no n|||長:ちょう:o/期:き:o|短期|
+一斉に|adv|||一:いっ:os/斉:せい:o/に||
+一定|vs vt vi|||一:いっ:os/定:てい:o||
+いつでも|adv|uk||||
+いつまでも|adv|uk||||
+円|n|||円:えん:o||
+大幅|adj-na n|||大:おお:k/幅:はば:k|小幅|
+補う|v5u vt|||補:おぎな:k/う||
+掛け算|n||math|掛:か:k/け/算:ざん:or||
+掛ける|v1 vt|uk||掛:か:k/け/る||
+風邪気味|n|||?||
+かつて|adv adj-no|uk||||
+間隔|n|||間:かん:o/隔:かく:o||
+期間中|n adv|||期:き:o/間:かん:o/中:ちゅう:o||
+規模|n|||規:き:o/模:ぼ:o||
+距離|n|||距:きょ:o/離:り:o||
+経過|n vs vt vi|||経:けい:o/過:か:o||
+下旬|n|||下:げ:o/旬:じゅん:o||
+月末|n adv|||月:げつ:o/末:まつ:o||
+最高気温|n|||最:さい:o/高:こう:o/気:き:o/温:おん:o||
+最低気温|n|||最:さい:o/低:てい:o/気:き:o/温:おん:o||
+最大|n adj-no|||最:さい:o/大:だい:o|最小|
+事前|adj-no|||事:じ:o/前:ぜん:o||
+周期|n|||周:しゅう:o/期:き:o||
+周辺|n n-suf|||周:しゅう:o/辺:へん:o||
+従来通り|adv adj-no|||従:じゅう:o/来:らい:o/通:どお:k/り||
+上旬|n|||上:じょう:o/旬:じゅん:o||
+初旬|adv n|||初:しょ:o/旬:じゅん:o||
+図形|n|||図:ず:o/形:けい:o||
+ずらりと|adv|||||
+前後|n vs vt vi|||前:ぜん:o/後:ご:o||
+早朝|n adv|||早:そう:o/朝:ちょう:o||
+大規模|adj-na n|||大:だい:o/規:き:o/模:ぼ:o||
+体積|n|||体:たい:o/積:せき:o||
+大多数|n adj-no|||大:だい:o/多:た:o/数:すう:o||
+タイミング|n|||||
+大量|adj-na adj-no n|||大:たい:o/量:りょう:o||
+足し算|n||math|足:た:k/し/算:ざん:or||
+足す|v5s vt|||足:た:k/す||
+たつ|v5t vt|||||
+中旬|n|||中:ちゅう:o/旬:じゅん:o||
+長方形|n adj-no|||長:ちょう:o/方:ほう:o/形:けい:o||
+疲れ気味|adj-na n|||疲:つか:k/れ/気:ぎ:or/味:み:o||
+月日|n|||月:つき:k/日:ひ:k||
+テクニック|n|||||eng:technic
+所々|adv n|uk||所:ところ:k/々:どころ:k||
+乏しい|adj-i|||乏:とぼ:k/し/い||
+トン|n|uk||||
+並ぶ|v5b vi|||並:なら:k/ぶ||
+日中|n adv|||日:にっ:os/中:ちゅう:o||
+配置|n vs vt|||配:はい:o/置:ち:o||
+引き算|n vs vt||math|引:ひ:k/き/算:ざん:or||
+引く|v5k vt vi|||引:ひ:k/く||
+日ごろ|adj-no adv n|||日:ひ:k/ご/ろ||
+ビタミン|n|||||ger:
+微量|n adj-na adj-no|||微:び:o/量:りょう:o||
+ぶかぶか|adj-no adj-na adv adv-to vs|on-mim||||
+不足分|n|||不:ふ:o/足:そく:o/分:ぶん:o||
+向かう|v5u vi|||向:む:k/か/う||
+メンバー|n|||||
+元|n|||元:もと:k||
+役立つ|v5t vi|||役:やく:o/立:だ:k/つ||
+夕暮れ時|n|||夕:ゆう:k/暮:ぐ:kr/れ/時:どき:k||
+予定通り|adv adj-no n|||予:よ:o/定:てい:o/通:どお:k/り||
+立体|n adj-no|||立:りっ:os/体:たい:o||
+立方体|n|||立:りっ:os/方:ぽう:op/体:たい:o||
+割り勘|n|||割:わ:k/り/勘:かん:o||
+割り算|n vs vt||math|割:わ:k/り/算:ざん:or||
+スペース|n|||||
 少年|n|||少:しょう:o/年:ねん:o||
 人間|n|||人:にん:o/間:げん:or||
 少女|n|||少:しょう:o/女:じょ:o||
@@ -3452,6 +4428,24 @@ const TAHLIL_RAW = `
 集団|n|||集:しゅう:o/団:だん:o||
 人種|n adj-no|||人:じん:o/種:しゅ:o||
 自己|n adj-no|||自:じ:o/己:こ:o||
+集まり|n|||集:あつ:k/ま/り||
+お母様|n|hon||?||
+お父様|n|hon||?||
+奥様|n|pol||奥:おく:k/様:さま:k||
+坊ちゃん|n|hon||坊:ぼっ:o/ち/ゃ/ん||
+親孝行|n vs vi adj-na|||親:おや:k/孝:こう:o/行:こう:o|親不孝|
+気遣い|n|||気:き:o/遣:づか:k/い||
+後輩|n|||後:こう:o/輩:はい:o||
+コミュニケーション|n|||||
+子孫|n|||子:し:o/孫:そん:o||
+実家|n|||実:じっ:os/家:か:o||
+先輩|n suf|||先:せん:o/輩:ぱい:op||
+祖父母|n|||祖:そ:o/父:ふ:o/母:ぼ:o||
+知人|n|||知:ち:o/人:じん:o||
+年上|n adj-no|||年:とし:k/上:うえ:k||
+年下|n adj-no|||年:とし:k/下:した:k||
+一人っ子|n|||一:ひと:k/人:り:k/っ/子:こ:k||
+目下|n|||目:め:k/下:した:k||
 考え|n|||考:かんが:k/え||
 事実|n|||事:じ:o/実:じつ:o||
 人生|n|||人:じん:o/生:せい:o||
@@ -3665,6 +4659,89 @@ const TAHLIL_RAW = `
 現象|n|||現:げん:o/象:しょう:o||
 祈り|n|||祈:いの:k/り||
 見通し|n|||見:み:k/通:とお:k/し||
+アイデア|n|||||
+あがる|v5r vi vt||||下がる|
+温かみ|n|||温:あたた:k/か/み||
+頭に来る|exp|||頭:あたま:k/に/来:く:k/る||
+頭を冷やす|exp v5s|||頭:あたま:k/を/冷:ひ:k/や/す||
+厚み|n|||厚:あつ:k/み||
+甘み|n|||甘:あま:k/み||
+怪しむ|v5m vt|||怪:あや:k/し/む||
+ありがたさ|n|uk||||
+言い張る|v5r vt|||言:い:k/い/張:は:k/る||
+痛む|v5m vi|||痛:いた:k/む||
+薄まる|v5r vi|||薄:うす:k/ま/る||
+薄める|v1 vt|||薄:うす:k/め/る||
+打ち合わせ|n vs vt|||打:う:k/ち/合:あ:k/わ/せ||
+打ち消す|v5s vt|||打:う:k/ち/消:け:k/す||
+うらやむ|v5m vt|||||
+惜しむ|v5m vt|||惜:お:k/し/む||
+落ち込む|v5m vi|||落:お:k/ち/込:こ:k/む||
+各々|n adv|||?||
+面白み|n|||面:おも:k/白:しろ:k/み||
+重み|n|||重:おも:k/み||
+お詫び|n vs vi|||お/詫:わ:k/び||
+悲しみ|n|||悲:かな:k/し/み||
+かゆみ|n|uk||||
+辛み|n|||辛:から:k/み||
+きっかけ|n|uk||||
+苦情|n|||苦:く:o/情:じょう:o||
+くたびれる|v1 vi|uk||||
+くつろぐ|v5g vi|uk||||
+苦しみ|n|||苦:くる:k/し/み||
+くるむ|v5m vt|uk||||
+クレーム|n|||||
+コントロール|n vs vt|||||
+寂しさ|n|||寂:さび:k/し/さ||
+サポート|n vs vt|||||
+サンプル|n|||||
+試供品|n|||試:し:o/供:きょう:o/品:ひん:o||
+静める|v1 vt|||静:しず:k/め/る||
+親しみ|n|||親:した:k/し/み||
+親しむ|v5m vi|||親:した:k/し/む||
+ジャンル|n|||||fre:
+スケジュール|n|||||
+正確さ|n|||正:せい:o/確:かく:o/さ||
+背負う|v5u vt vi|||背:せ:k/負:お:k/う||
+それぞれ|adv n adj-no|uk||||
+高める|v1 vt|||高:たか:k/め/る||
+楽しみ|n adj-na|||楽:たの:k/し/み||
+使い道|n|||使:つか:k/い/道:みち:k||
+強まる|v5r vi|||強:つよ:k/ま/る||
+強み|n|||強:つよ:k/み|弱み|
+強める|v1 vt|||強:つよ:k/め/る||
+でたらめ|n adj-na|uk||||
+転居|n vs vi|||転:てん:o/居:きょ:o||
+トレーニング|n vs vi|||||
+苦み|n adj-no|||苦:にが:k/み||
+早まる|v5r vi|||早:はや:k/ま/る||
+早める|v1 vt|||早:はや:k/め/る||
+速まる|v5r vi|||速:はや:k/ま/る||
+速める|v1 vt|||速:はや:k/め/る||
+腹が立つ|exp v5t|||腹:はら:k/が/立:た:k/つ||
+引き返す|v5s vi|||引:ひ:k/き/返:かえ:k/す||
+広める|v1 vt|||広:ひろ:k/め/る||
+深まる|v5r vi|||深:ふか:k/ま/る||
+深み|n|||深:ふか:k/み||
+深める|v1 vt|||深:ふか:k/め/る||
+へこむ|v5m vi|||||
+報じる|v1 vt vi|||報:ほう:o/じ/る||
+参る|v5r vi vt|hum||参:まい:k/る||
+負かす|v5s vt|||負:ま:k/か/す||
+丸める|v1 vt|||丸:まる:k/め/る||
+ミーティング|n|||||
+メッセージ|n|||||
+持ち直す|v5s vi vt|||持:も:k/ち/直:なお:k/す||
+用途|n|||用:よう:o/途:と:o||
+弱まる|v5r vi|||弱:よわ:k/ま/る||
+弱み|n|||弱:よわ:k/み|強み|
+弱める|v1 vt|||弱:よわ:k/め/る||
+リラックス|n vs vi|||||
+レジャー|n|||||
+涼む|v5m vi|||涼:すず:k/む||
+マナー|n|||||
+丸まる|v5r vi|||丸:まる:k/ま/る||
+丸み|n|||丸:まる:k/み||
 重要|adj-na|||重:じゅう:o/要:よう:o||
 激しい|adj-i|||激:はげ:k/し/い||
 偉大|adj-na|||偉:い:o/大:だい:o||
@@ -3748,6 +4825,36 @@ const TAHLIL_RAW = `
 簡潔|adj-na|||簡:かん:o/潔:けつ:o||
 醜い|adj-i|||醜:みにく:k/い||
 極端|n adj-na|||極:きょく:o/端:たん:o||
+あきらめる|v1 vt|||||
+あきれる|v1 vi|||||
+あこがれる|v1 vi|||||
+荒い|adj-i|||荒:あら:k/い||
+粗い|adj-i|||粗:あら:k/い||
+慌ただしい|adj-i|||慌:あわ:k/た/だ/し/い||
+未だに|adv|||未:いま:k/だ/に||
+今や|adv|||今:いま:k/や||
+裏|n|||裏:うら:k|表|
+改築|n vs vt|||改:かい:o/築:ちく:o||
+改良|n vs vt|||改:かい:o/良:りょう:o||
+形|n|||形:かたち:k||
+勝手|n adj-na|||勝:かっ:ks/手:て:k||
+気軽|adj-na|||気:き:o/軽:がる:kr||
+気まぐれ|n|||気:き:o/ま/ぐ/れ||
+気まずい|adj-i|||気:き:o/ま/ず/い||
+休業|n vs vi|||休:きゅう:o/業:ぎょう:o||
+気楽|adj-na n|||気:き:o/楽:らく:o||
+くどい|adj-i|uk||||
+険しい|adj-i|||険:けわ:k/し/い||
+純粋|adj-na adj-no n|||純:じゅん:o/粋:すい:o||
+たくましい|adj-i|uk||||
+頼もしい|adj-i|||頼:たの:k/も/し/い||
+適当|adj-na n|||適:てき:o/当:とう:o||
+何しろ|adv|||何:なに:k/し/ろ||
+何となく|adv|uk||何:なん:k/と/な/く||
+鈍い|adj-i|||鈍:にぶ:k/い||
+評論|n vs vt|||評:ひょう:o/論:ろん:o||
+やかましい|adj-i|uk||||
+有力|adj-na n|||有:ゆう:o/力:りょく:o||
 休暇|n|||休:きゅう:o/暇:か:o||
 読書|n vs vi|||読:どく:o/書:しょ:o||
 詩|n|||詩:し:o||
@@ -3824,6 +4931,36 @@ const TAHLIL_RAW = `
 場面|n|||場:ば:k/面:めん:o||
 演技|n vs vi|||演:えん:o/技:ぎ:o||
 台詞|n|uk||?||
+編み物|n adj-no|||編:あ:k/み/物:もの:k||
+粗筋|n|uk||粗:あら:k/筋:すじ:k||
+印象的|adj-na|||印:いん:o/象:しょう:o/的:てき:o||
+演劇|n adj-no|||演:えん:o/劇:げき:o||
+解説|n vs vt|||解:かい:o/説:せつ:o||
+活躍|n vs vi|||活:かつ:o/躍:やく:o||
+客席|n|||客:きゃく:o/席:せき:o||
+曲|n n-suf|||曲:きょく:o||
+現代語|n|||現:げん:o/代:だい:o/語:ご:o||
+コーチ|n vs vt|||||
+古典|n|||古:こ:o/典:てん:o||
+古典的|adj-na|||古:こ:o/典:てん:o/的:てき:o||
+裁縫|n vs vi|||裁:さい:o/縫:ほう:o||
+索引|n|||索:さく:o/引:いん:o||
+出場|n vs vi|||出:しゅつ:o/場:じょう:o||
+賞金|n|||賞:しょう:o/金:きん:o||
+勝敗|n|||勝:しょう:o/敗:はい:o||
+賞品|n|||賞:しょう:o/品:ひん:o||
+勝負|n vs vi|||勝:しょう:o/負:ぶ:or||
+随筆|n|||随:ずい:o/筆:ひつ:o||
+ステージ|n|||||
+攻める|v1 vt vi|||攻:せ:k/め/る||
+筆者|n|||筆:ひっ:os/者:しゃ:o||
+文芸作品|n|||文:ぶん:o/芸:げい:o/作:さく:o/品:ひん:o||
+ベテラン|n adj-no|||||
+彫る|v5r vt|||彫:ほ:k/る||
+満員|n adj-no|||満:まん:o/員:いん:o||
+目次|n|||目:もく:o/次:じ:o||
+敗れる|v1 vi|||敗:やぶ:k/れ/る||
+綿|n|uk||綿:わた:k||
 ドレス|n|||||
 昼食|n|||昼:ちゅう:o/食:しょく:o||
 酒|n|||酒:さけ:k||
@@ -3891,6 +5028,47 @@ const TAHLIL_RAW = `
 食糧|n|||食:しょく:o/糧:りょう:o||
 鍋|n|||鍋:なべ:k||
 身なり|n|||身:み:k/な/り||
+味付け|n vs vt vi||food|味:あじ:k/付:つ:k/け||
+宴会|n|||宴:えん:o/会:かい:o||
+お盆|n|||お/盆:ぼん:o||
+帰す|v5s vt|||帰:かえ:k/す||
+かぐ|n|||||
+かじる|v5r vt|uk||||
+歓迎会|n|||歓:かん:o/迎:げい:o/会:かい:o||
+行列|n vs|||行:ぎょう:o/列:れつ:o||
+原産|n adj-no|||原:げん:o/産:さん:o||
+こしょう|n vs vi vt|||||
+刺身|n|||刺:さし:k/身:み:k||
+さめる|v1 vi|||||
+塩辛い|adj-i|||塩:しお:k/辛:から:k/い||
+しつこい|adj-i|uk||||
+しゃぶる|v5r vt|||||
+消化|n vs vt vi|||消:しょう:o/化:か:o||
+しょう油|n|||し/ょ/う/油:ゆ:o||
+しょっぱい|adj-i|uk||||
+新年会|n|||新:しん:o/年:ねん:o/会:かい:o||
+酢|n|||酢:す:k||
+ぜいたく|n adj-na vs|||||
+送別会|n|||送:そう:o/別:べつ:o/会:かい:o||
+調味料|n|||調:ちょう:o/味:み:o/料:りょう:o||
+追加|n vs vt adj-no|||追:つい:o/加:か:o||
+つまむ|v5m vt|uk||||
+天然|n adj-no|||天:てん:o/然:ねん:o|人工|
+日本産|n adj-no|||?||
+保存料|n|||保:ほ:o/存:ぞん:o/料:りょう:o||
+飯|n|||飯:めし:k||
+めまい|n|uk||||
+もたれる|v1 vi|uk||||
+湯飲み|n|||湯:ゆ:k/飲:の:k/み||
+酔い|n|||酔:よ:k/い||
+洋食|n|||洋:よう:o/食:しょく:o||
+洋風|n adj-no adj-na|||洋:よう:o/風:ふう:o||
+和風|n adj-no|||和:わ:o/風:ふう:o||
+酔っ払い|n|||酔:よ:k/っ/払:ぱら:kp/い||
+和食|n|||和:わ:o/食:しょく:o||
+さます|v5s vt|||||
+好き嫌い|n|||好:す:k/き/嫌:きら:k/い||
+酸っぱい|adj-i|||酸:す:k/っ/ぱ/い||
 都市|n adj-no|||都:と:o/市:し:o||
 地域|n|||地:ち:o/域:いき:o||
 街|n|||街:まち:k||
@@ -3963,4 +5141,270 @@ const TAHLIL_RAW = `
 紐|n|uk||紐:ひも:k||
 場|n|||場:ば:k||
 端|n|||端:はし:k||
+足を運ぶ|exp v5b|id||足:あし:k/を/運:はこ:k/ぶ||
+足を引っ張る|exp v5r|id||足:あし:k/を/引:ひ:k/っ/張:ぱ:kp/る||
+足を延ばす|exp v5s|||足:あし:k/を/延:の:k/ば/す||
+頭が上がらない|exp adj-i|id||頭:あたま:k/が/上:あ:k/が/ら/な/い||
+頭が痛い|exp adj-i|||頭:あたま:k/が/痛:いた:k/い||
+頭が固い|exp adj-i|||頭:あたま:k/が/固:かた:k/い||
+頭を下げる|exp v1|||頭:あたま:k/を/下:さ:k/げ/る||
+息が合う|exp v5u|id||息:いき:k/が/合:あ:k/う||
+息が切れる|exp v1|||息:いき:k/が/切:き:k/れ/る||
+息が長い|exp adj-i|||息:いき:k/が/長:なが:k/い||
+腕が上がる|exp v5r|||腕:うで:k/が/上:あ:k/が/る||
+腕がいい|exp|||腕:うで:k/が/い/い|腕が悪い|
+腕を上げる|exp v1|||腕:うで:k/を/上:あ:k/げ/る||
+顔が広い|exp|id||顔:かお:k/が/広:ひろ:k/い||
+肩を落とす|exp v5s|||肩:かた:k/を/落:お:k/と/す||
+気が合う|exp v5u|||気:き:o/が/合:あ:k/う||
+気が多い|exp adj-i|||気:き:o/が/多:おお:k/い||
+気が重い|exp adj-i|||気:き:o/が/重:おも:k/い||
+気が利く|exp v5k|||気:き:o/が/利:き:k/く||
+気が進まない|exp adj-i|||気:き:o/が/進:すす:k/ま/な/い||
+気が済む|exp v5m|||気:き:o/が/済:す:k/む||
+気が小さい|exp adj-i|||気:き:o/が/小:ちい:k/さ/い||
+気が散る|exp v5r|id||気:き:o/が/散:ち:k/る||
+気が早い|exp adj-i|||気:き:o/が/早:はや:k/い||
+気が短い|exp adj-i|||気:き:o/が/短:みじか:k/い||
+気が向く|exp v5k|||気:き:o/が/向:む:k/く||
+気に掛かる|exp v5r|||気:き:o/に/掛:か:k/か/る||
+気に食わない|exp adj-i|||気:き:o/に/食:く:k/わ/な/い||
+気にする|exp vs-i|||気:き:o/に/す/る||
+気を落とす|exp v5s|||気:き:o/を/落:お:k/と/す||
+気を遣う|exp v5u|||気:き:o/を/遣:つか:k/う||
+気を取られる|exp v1|||気:き:o/を/取:と:k/ら/れ/る||
+口がうまい|exp adj-i|||口:くち:k/が/う/ま/い||
+口が重い|exp adj-i|||口:くち:k/が/重:おも:k/い||
+口に出す|exp v5s|||口:くち:k/に/出:だ:k/す||
+口を出す|exp v5s|||口:くち:k/を/出:だ:k/す||
+首にする|exp vs-i|uk||首:くび:k/に/す/る||
+首になる|exp v5r|uk||首:くび:k/に/な/る||
+心が狭い|exp adj-i|||心:こころ:k/が/狭:せま:k/い||
+心が広い|exp adj-i|||心:こころ:k/が/広:ひろ:k/い||
+心を痛める|exp v1|id||心:こころ:k/を/痛:いた:k/め/る||
+心を込める|exp v1|||心:こころ:k/を/込:こ:k/め/る||
+力を入れる|exp v1|||力:ちから:k/を/入:い:k/れ/る||
+手が空く|exp v5k|id||手:て:k/が/空:あ:k/く|手が塞がる|
+手が掛かる|exp v5r|id||手:て:k/が/掛:か:k/か/る||
+手が足りない|exp adj-i|||手:て:k/が/足:た:k/り/な/い||
+手が出ない|exp adj-i|id||手:て:k/が/出:で:k/な/い||
+手が離せない|exp adj-i|id||手:て:k/が/離:はな:k/せ/な/い||
+手につかない|exp adj-i|id||手:て:k/に/つ/か/な/い||
+手を貸す|exp v5s|id||手:て:k/を/貸:か:k/す||
+手を借りる|exp v1|id||手:て:k/を/借:か:k/り/る||
+手を組む|exp v5m|||手:て:k/を/組:く:k/む||
+手を出す|exp v5s|||手:て:k/を/出:だ:k/す||
+手をつける|exp v1|||手:て:k/を/つ/け/る||
+鼻が高い|exp adj-i|||鼻:はな:k/が/高:たか:k/い||
+鼻で笑う|exp v5u|||鼻:はな:k/で/笑:わら:k/う||
+腹が決まる|exp v5r|||腹:はら:k/が/決:き:k/ま/る||
+腹を決める|exp v1|||腹:はら:k/を/決:き:k/め/る||
+腹を立てる|exp v1|||腹:はら:k/を/立:た:k/て/る||
+骨が折れる|exp v1|id||骨:ほね:k/が/折:お:k/れ/る||
+身が入る|exp v5r|id||身:み:k/が/入:はい:k/る||
+身につける|exp v1|||身:み:k/に/つ/け/る||
+耳が痛い|exp adj-i|id||耳:みみ:k/が/痛:いた:k/い||
+耳が早い|exp|||耳:みみ:k/が/早:はや:k/い||
+耳にする|exp vs-i|||耳:みみ:k/に/す/る||
+耳を貸す|exp v5s|||耳:みみ:k/を/貸:か:k/す||
+虫の居所が悪い|exp adj-i|||虫:むし:k/の/居:い:k/所:どころ:k/が/悪:わる:k/い||
+胸が一杯になる|exp v5r|||胸:むね:k/が/一:いっ:os/杯:ぱい:op/に/な/る||
+胸を打つ|exp v5t|id||胸:むね:k/を/打:う:k/つ||
+胸を張る|exp v5r|||胸:むね:k/を/張:は:k/る||
+胸に納める|exp v1|||胸:むね:k/に/納:おさ:k/め/る||
+目がない|exp adj-i|||目:め:k/が/な/い||
+目に浮かぶ|exp v5b|||目:め:k/に/浮:う:k/か/ぶ||
+目に付く|v5k|||目:め:k/に/付:つ:k/く||
+目を付ける|exp v1|id||目:め:k/を/付:つ:k/け/る||
+目を通す|exp v5s|||目:め:k/を/通:とお:k/す||
+顔を貸す|exp v5s|||顔:かお:k/を/貸:か:k/す||
+顔を出す|exp v5s|||顔:かお:k/を/出:だ:k/す||
+口が堅い|exp adj-i|||口:くち:k/が/堅:かた:k/い|口が軽い|
+口が軽い|exp adj-i|||口:くち:k/が/軽:かる:k/い|口が堅い|
+口が滑る|exp v5r|id||口:くち:k/が/滑:すべ:k/る||
+口に合う|exp v5u|||口:くち:k/に/合:あ:k/う||
+口にする|exp vs-i vt|||口:くち:k/に/す/る||
+アドレス帳|n|||ア/ド/レ/ス/帳:ちょう:o||
+安全性|n|||安:あん:o/全:ぜん:o/性:せい:o||
+異業種|n|||異:い:o/業:ぎょう:o/種:しゅ:o||
+異民族|n|||異:い:o/民:みん:o/族:ぞく:o||
+医療用|n|||医:い:o/療:りょう:o/用:よう:o||
+宇宙飛行士|n|||宇:う:o/宙:ちゅう:o/飛:ひ:o/行:こう:o/士:し:o||
+温暖化|n vs vi|||温:おん:o/暖:だん:o/化:か:o||
+会員証|n|||会:かい:o/員:いん:o/証:しょう:o||
+会計士|n|||会:かい:o/計:けい:o/士:し:o||
+外交官|n|||外:がい:o/交:こう:o/官:かん:o||
+海水浴場|n|||海:かい:o/水:すい:o/浴:よく:o/場:じょう:o||
+改訂版|n|||改:かい:o/訂:てい:o/版:ばん:or||
+科学者|n|||科:か:o/学:がく:o/者:しゃ:o||
+看護師|n|||看:かん:o/護:ご:o/師:し:o||
+危機感|n|||危:き:o/機:き:o/感:かん:o||
+危険性|n|||危:き:o/険:けん:o/性:せい:o||
+寄付金|n|||寄:き:o/付:ふ:o/金:きん:o||
+急上昇|n vs vi|||急:きゅう:o/上:じょう:o/昇:しょう:o||
+旧姓|n|||旧:きゅう:o/姓:せい:o||
+急ブレーキ|n|||急:きゅう:o/ブ/レ/ー/キ||
+競技場|n|||競:きょう:o/技:ぎ:o/場:じょう:o||
+競争率|n|||競:きょう:o/争:そう:o/率:りつ:o||
+許可証|n|||許:きょ:o/可:か:o/証:しょう:o||
+金属製|adj-no n|||金:きん:o/属:ぞく:o/製:せい:o||
+緊張感|n|||緊:きん:o/張:ちょう:o/感:かん:o||
+具体性|n|||具:ぐ:o/体:たい:o/性:せい:o||
+具体的|adj-na|||具:ぐ:o/体:たい:o/的:てき:o|抽象的|
+警備員|n|||警:けい:o/備:び:o/員:いん:o||
+血圧計|n|||血:けつ:o/圧:あつ:o/計:けい:o||
+現時点|n|||現:げん:o/時:じ:o/点:てん:o||
+建設業|n|||建:けん:o/設:せつ:o/業:ぎょう:o||
+建築家|n|||建:けん:o/築:ちく:o/家:か:o||
+建築士|n|||建:けん:o/築:ちく:o/士:し:o||
+限定版|n|||限:げん:o/定:てい:o/版:ばん:or||
+好印象|n|||好:こう:o/印:いん:o/象:しょう:o||
+高学歴|n adj-no adj-na|||高:こう:o/学:がく:o/歴:れき:o||
+好奇心|n|||好:こう:o/奇:き:o/心:しん:o||
+高機能|adj-no adj-na|||高:こう:o/機:き:o/能:のう:o||
+高血圧|n||med|高:こう:o/血:けつ:o/圧:あつ:o||
+降水量|n|||降:こう:o/水:すい:o/量:りょう:o||
+高性能|n adj-no adj-na|||高:こう:o/性:せい:o/能:のう:o||
+光熱費|n|||光:こう:o/熱:ねつ:o/費:ひ:o||
+高齢化|n vs vi|||高:こう:o/齢:れい:o/化:か:o||
+今世紀|n|||今:こん:o/世:せい:o/紀:き:o||
+今年度|n adv|||今:こん:o/年:ねん:o/度:ど:o||
+最前列|n|||最:さい:o/前:ぜん:o/列:れつ:o||
+裁判官|n|||裁:さい:o/判:ばん:o/官:かん:o||
+裁判所|n|||裁:さい:o/判:ばん:o/所:しょ:o||
+最優先|n vs vt|||最:さい:o/優:ゆう:o/先:せん:o||
+撮影所|n|||撮:さつ:o/影:えい:o/所:じょ:or||
+失業率|n|||失:しつ:o/業:ぎょう:o/率:りつ:o||
+実用化|n vs|||実:じつ:o/用:よう:o/化:か:o||
+収穫量|n|||収:しゅう:o/穫:かく:o/量:りょう:o||
+住宅街|n|||住:じゅう:o/宅:たく:o/街:がい:o||
+充電器|n|||充:じゅう:o/電:でん:o/器:き:o||
+重労働|n|||重:じゅう:o/労:ろう:o/働:どう:o||
+宿泊料|n|||宿:しゅく:o/泊:はく:o/料:りょう:o||
+主原料|exp|||主:しゅ:o/原:げん:o/料:りょう:o||
+主産地|n|||主:しゅ:o/産:さん:o/地:ち:o||
+主成分|n|||主:しゅ:o/成:せい:o/分:ぶん:o||
+消火器|n|||消:しょう:o/火:か:o/器:き:o||
+商店街|n|||商:しょう:o/店:てん:o/街:がい:o||
+消防士|n|||消:しょう:o/防:ぼう:o/士:し:o||
+消防署|n|||消:しょう:o/防:ぼう:o/署:しょ:o||
+少量|n adj-no adj-na|||少:しょう:o/量:りょう:o|多量|
+諸事情|n|||諸:しょ:o/事:じ:o/情:じょう:o||
+進学率|n|||進:しん:o/学:がく:o/率:りつ:o||
+新学期|n|||新:しん:o/学:がっ:os/期:き:o||
+新商品|n|||新:しん:o/商:しょう:o/品:ひん:o||
+新製品|n|||新:しん:o/製:せい:o/品:ひん:o||
+新年度|n|||新:しん:o/年:ねん:o/度:ど:o||
+信用度|n|||信:しん:o/用:よう:o/度:ど:o||
+生産量|n|||生:せい:o/産:さん:o/量:りょう:o||
+製造業|n|||製:せい:o/造:ぞう:o/業:ぎょう:o||
+正比例|n vs vi|||正:せい:o/比:ひ:o/例:れい:o||
+税務署|n|||税:ぜい:o/務:む:o/署:しょ:o||
+生命力|n|||生:せい:o/命:めい:o/力:りょく:o||
+宣伝費|n|||宣:せん:o/伝:でん:o/費:ひ:o||
+洗面器|n|||洗:せん:o/面:めん:o/器:き:o||
+洗面所|n|||洗:せん:o/面:めん:o/所:じょ:or||
+専門家|n|||専:せん:o/門:もん:o/家:か:o||
+退職届|n|||退:たい:o/職:しょく:o/届:とどけ:k||
+多国籍|adj-no adj-na n|||多:た:o/国:こく:o/籍:せき:o||
+多方面|adj-na n|||多:た:o/方:ほう:o/面:めん:o||
+多用途|adj-no|||多:た:o/用:よう:o/途:と:o||
+多量|n adj-no adj-na|||多:た:o/量:りょう:o|少量|
+中華風|n adj-no|||中:ちゅう:o/華:か:o/風:ふう:o||
+注射器|n|||注:ちゅう:o/射:しゃ:o/器:き:o||
+超一流|adj-no n|||超:ちょう:o/一:いち:o/流:りゅう:o||
+超高層ビル|n|||超:ちょう:o/高:こう:o/層:そう:o/ビ/ル||
+挑戦状|n|||挑:ちょう:o/戦:せん:o/状:じょう:o||
+釣り具|n|||釣:つ:k/り/具:ぐ:o||
+低カロリー|n adj-no|||低:てい:o/カ/ロ/リ/ー||
+手品師|n|||手:て:k/品:じな:kr/師:し:o||
+手数料|n|||手:て:k/数:すう:o/料:りょう:o||
+天皇制|n|||?||
+同業者|n|||同:どう:o/業:ぎょう:o/者:しゃ:o||
+同世代|n|||同:どう:o/世:せ:o/代:だい:o||
+同程度|n|||同:どう:o/程:てい:o/度:ど:o||
+独立心|n|||独:どく:o/立:りつ:o/心:しん:o||
+生演奏|n|||生:なま:k/演:えん:o/奏:そう:o||
+年賀状|n|||年:ねん:o/賀:が:o/状:じょう:o||
+初公開|n|||初:はつ:k/公:こう:o/開:かい:o||
+初出場|n vs vi|||初:はつ:k/出:しゅつ:o/場:じょう:o||
+発電所|n|||発:はつ:o/電:でん:o/所:しょ:o||
+初舞台|n|||初:はつ:k/舞:ぶ:o/台:たい:o||
+半永久的|adj-na|||半:はん:o/永:えい:o/久:きゅう:o/的:てき:o||
+半世紀|n|||半:はん:o/世:せい:o/紀:き:o||
+半そで|n adj-no|||半:はん:o/そ/で||
+半透明|adj-na adj-no n|||半:はん:o/透:とう:o/明:めい:o||
+反比例|n vs vi||math|反:はん:o/比:ぴ:op/例:れい:o||
+非公式|adj-no adj-na n|||非:ひ:o/公:こう:o/式:しき:o||
+非公開|adj-no n|||非:ひ:o/公:こう:o/開:かい:o||
+筆記具|n|||筆:ひっ:os/記:き:o/具:ぐ:o||
+美容師|n|||美:び:o/容:よう:o/師:し:o||
+表面化|n vs vi|||表:ひょう:o/面:めん:o/化:か:o||
+評論家|n|||評:ひょう:o/論:ろん:o/家:か:o||
+不可能|adj-na n|||不:ふ:o/可:か:o/能:のう:o||
+不気味|adj-na|||不:ぶ:o/気:き:o/味:み:o||
+普及率|n|||普:ふ:o/及:きゅう:o/率:りつ:o||
+不器用|adj-na n|||不:ぶ:o/器:き:o/用:よう:o||
+副作用|n||med|副:ふく:o/作:さ:o/用:よう:o||
+不作法|adj-na n|||不:ぶ:o/作:さ:o/法:ほう:o||
+変更届|n|||変:へん:o/更:こう:o/届:とどけ:k||
+弁護士|n|||弁:べん:o/護:ご:o/士:し:o||
+編集者|n|||編:へん:o/集:しゅう:o/者:しゃ:o||
+保育所|n|||保:ほ:o/育:いく:o/所:しょ:o||
+保健所|n|||保:ほ:o/健:けん:o/所:じょ:or||
+保証金|n|||保:ほ:o/証:しょう:o/金:きん:o||
+未完成|adj-no adj-na n|||未:み:o/完:かん:o/成:せい:o||
+未発表|adj-no|||未:み:o/発:はっ:os/表:ぴょう:op||
+身分証|n|||身:み:k/分:ぶん:o/証:しょう:o||
+無気力|n adj-na|||無:む:o/気:き:o/力:りょく:o||
+無許可|adj-no|||無:む:o/許:きょ:o/可:か:o||
+無反応|adj-na|||無:む:o/反:はん:o/応:のう:o||
+名曲|n|||名:めい:o/曲:きょく:o||
+名場面|n|||名:めい:o/場:ば:k/面:めん:o||
+名勝負|n|||名:めい:o/勝:しょう:o/負:ぶ:or||
+免許証|n|||免:めん:o/許:きょ:o/証:しょう:o||
+優先度|n|||優:ゆう:o/先:せん:o/度:ど:o||
+湯沸かし器|n|||湯:ゆ:k/沸:わ:k/か/し/器:き:o||
+予防法|n|||予:よ:o/防:ぼう:o/法:ほう:o||
+学生証|n|||学:がく:o/生:せい:o/証:しょう:o||
+各分野|n|||各:かく:o/分:ぶん:o/野:や:o||
+小遣い帳|n|||小:こ:k/遣:づか:k/い/帳:ちょう:o||
+自営業|n|||自:じ:o/営:えい:o/業:ぎょう:o||
+年代別|n adj-no|||年:ねん:o/代:だい:o/別:べつ:o||
+真向かい|n adj-no|||真:ま:k/向:む:k/か/い||
+いらいら|vs n adv adv-to|uk on-mim||||
+おっとり|adv-to adv vs|on-mim||||
+きびきび|adv adv-to vs|on-mim||||
+くたくた|adj-na adv adv-to|on-mim||||
+ぐちゃぐちゃ|adv adj-na adv-to vs|on-mim||||
+くよくよ|vs|on-mim||||
+こつこつ|adv-to adv|on-mim||||
+しっとり|adv adv-to vs|on-mim||||
+しみじみ|adv adv-to|on-mim uk||||
+じめじめ|adv adv-to vs|on-mim||||
+すんなり|adv-to adv vs|on-mim||||
+そわそわ|adv adv-to vs|on-mim||||
+つくづく|adv adv-to|uk on-mim||||
+てきぱき|adv adv-to vs|on-mim||||
+どっさり|adv adv-to adj-no|on-mim||||
+にやにや|adv adv-to vs|on-mim||||
+のびのび|adv adv-to vs|uk||||
+のろのろ|adv adv-to vs|on-mim||||
+はきはき|adv-to adv vs|on-mim||||
+びっしょり|adj-na adv|on-mim||||
+びっしり|adv adv-to|on-mim||||
+ひっそり|adv-to adv vs|on-mim||||
+ひやひや|vs vi adv adv-to|uk||||
+ひんやり|adv adv-to vs|on-mim uk||||
+へとへと|adj-na adj-no|on-mim||||
+ぽかぽか|adj-no adv-to adv vs|on-mim||||
+ほやほや|adj-no adj-na|on-mim||||
+ぼろぼろ|adj-no adj-na vs|on-mim||||
+むかむか|adv-to adv vs|on-mim||||
+めちゃくちゃ|adj-na n|uk||||
+くっきり|adv adv-to vs|on-mim||||
+ぐったり|adv adv-to vs|on-mim||||
+ずっしり|adv adv-to vs|on-mim||||
+ずばり|adv adv-to|on-mim||||
+すれすれ|adj-no adj-na n|uk||||
 `;

@@ -8,10 +8,12 @@ Manbalar:
 - So'z tahlili (`tahlil.js`): JMdict, [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) (CC BY-SA 4.0) va [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) `dictionary.txt` ([LGPL](https://www.gnu.org/licenses/lgpl-3.0.html), Unihan va CJKlib asosida). `make_tahlil.py` yig'adi, ieroglif ma'nolari `kanji-uz.txt` da qo'lda yozilgan, matnlarni `izoh.js` tuzadi.
 - Misol gaplarning ko'pi: [Tatoeba](https://tatoeba.org), [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
 
-Test: `node test.js`
+- Kitoblar (`kitob.js`): 新完全マスター N2 語彙 darslari va 漢字 回 lari tartibi. Kitoblardan faqat so'z va ieroglif ro'yxati olingan; tarjima va misollar o'zimizniki. `QISQA`: faqat qisqa ma'nosi bor so'zlar.
+
+Test: `node test.js & node test-lugat.js & node grammatika/test.js & wait`
 
 Eslatmalar: `eslatma.ics` ni `node make_ics.js` yasaydi (90 kun, 2026-12-23 dan). iPhone Taqvimi unga obuna bo'ladi.
 
 ## Grammatika
 
-`grammatika/`: `qolip1.txt`–`qolip4.txt` matnlari: `@id|daraja|qolip|uz|ru|qo'shilishi|turi|W yoki T|nega|farqi`, misol `>Tatoeba raqami|belgilanadigan qism|uz|ru (Tatoeba'da bo'lmasa)`, o'zimiz tuzgan gap `>-|gap [belgi] bilan|uz|ru`. W: kelib chiqishi Wiktionary bilan solishtirilgan, T: so'z tarkibidan chiqarilgan izoh. `make_qolip.py` ulardan `qoliplar.js` yasaydi. Sinov: `node grammatika/test.js`. O'zgarishdan keyin `grammatika/sw.js` dagi raqamni oshiring.
+`grammatika/`: `qolip1.txt`–`qolip5.txt` matnlari: `@id|daraja|qolip|uz|ru|qo'shilishi|turi|W yoki T|nega|farqi`, misol `>Tatoeba raqami|belgilanadigan qism|uz|ru (Tatoeba'da bo'lmasa)`, o'zimiz tuzgan gap `>-|gap [belgi] bilan|uz|ru`. W: kelib chiqishi Wiktionary bilan solishtirilgan, T: so'z tarkibidan chiqarilgan izoh. `make_qolip.py` ulardan `qoliplar.js` yasaydi. `kitob.js`: スピードマスター N3 va N2 darslari qaysi qoliplardan iboratligi. Sinov: `node grammatika/test.js`. O'zgarishdan keyin `grammatika/sw.js` dagi raqamni oshiring.

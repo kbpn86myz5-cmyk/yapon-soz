@@ -1,14 +1,14 @@
 // node grammatika/test.js
 const fs = require('fs'), assert = require('assert'), D = __dirname + '/', rd = f => fs.readFileSync(D + f, 'utf8');
 const stub = `const el=()=>({classList:{add(){}},style:{},set innerHTML(v){this.h=v},get innerHTML(){return this.h}});const A=el();const document={getElementById:i=>i==='app'?A:el()},localStorage={getItem:()=>null,setItem(){}},navigator={},scrollTo=()=>{};`;
-const G = new Function(stub + rd('../srs.js') + rd('qoliplar.js') + rd('app.js') + ';return{QOLIP,BOLIM,FORM,find,cores,related,question,near,page,cat,forms,about,learn,quiz,home,A}')();
+const G = new Function(stub + rd('../srs.js') + rd('qoliplar.js') + rd('kitob.js') + rd('app.js') + ';return{KITOB,unit,books,lesson,QOLIP,BOLIM,FORM,find,cores,related,question,near,page,cat,forms,about,learn,quiz,home,A}')();
 const { QOLIP: Q, BOLIM } = G, cyr = /[Ѐ-ӿ]/;
 assert.equal(new Set(Q.map(x => x.w)).size, Q.length); assert.equal(new Set(Q.map(x => x.q)).size, Q.length);
 for (const x of Q) {
   for (const k of ['q', 'uz', 'ru', 'ul', 'tur', 'nega', 'farq']) assert(x[k] && !/[^.]\.$|undefined| {2}/.test(x[k]), `${x.w}: ${k}`);
   assert(BOLIM[x.cat] && [1, 2, 3, 4, 5].includes(x.lv) && 'WT'.includes(x.m) && x.ex.length, x.w);
   assert(!cyr.test(x.uz + x.ul + x.tur + x.nega + x.farq) && cyr.test(x.ru), `${x.w}: til aralashgan`);
-  for (const [id, j, uz, ru] of x.ex) assert((/^\d+$/.test(id) || x.lv === 1 && id === '') && (j.match(/\[.+?\]/g) || []).length === 1 && uz && !cyr.test(uz) && cyr.test(ru), `${x.w} ${id}`);
+  for (const [id, j, uz, ru] of x.ex) assert(/^\d*$/.test(id) && (j.match(/\[.+?\]/g) || []).length === 1 && uz && !cyr.test(uz) && cyr.test(ru), `${x.w} ${id}`);
   G.page(x.w, () => {}); assert(!/undefined|null|NaN/.test(G.A.innerHTML), x.w);
   for (const kind of ['gap', 'mano']) for (let i = 0; i < 5; i++) {
     const { opt } = G.question(x, kind); assert.equal(opt.length, 4); assert(opt.includes(x));
@@ -17,6 +17,8 @@ for (const x of Q) {
 }
 for (const k in BOLIM) G.cat(k);
 for (const f of ['forms', 'about', 'learn', 'quiz', 'home']) { G[f](); assert(!/undefined|NaN/.test(G.A.innerHTML), f); }
+G.books(); assert(!/undefined|NaN/.test(G.A.innerHTML));
+G.KITOB.forEach(([, , l], b) => l.forEach((u, i) => { const x = G.unit(u); assert(x.every(Boolean) && new Set(x).size === x.length, u[0]); G.lesson(b + '.' + i, () => {}); assert(!/undefined|NaN/.test(G.A.innerHTML)); G.learn(x, () => {}); G.quiz(x, () => {}); }));
 assert(G.FORM.every(r => r.length === G.FORM[0].length));
 for (const [t, w] of [['ても', 'temo'], ['〜ながら', 'nagara'], ['のに', 'noni'], ['afsus', 'bayokatta'], ['причин', null], ['わけではない', 'wakedewanai'], ['食べている', 'teiru'], ['ozi', null]])
   assert(w ? G.find(t).slice(0, 6).some(x => x.w === w) : true, `${t}: ${G.find(t).slice(0, 6).map(x => x.w)}`);

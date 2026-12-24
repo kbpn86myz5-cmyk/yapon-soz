@@ -76,6 +76,8 @@ def qism(k):
         if 2<=len(ps)<=3 and all(uz(c) for c in ps): return 'i'+''.join(ps)
     if e.get('type')=='pictographic': return 'p'
     return ''
+# JMdict'da alohida maqolasi yo'q yasama so'zlar: turkumi qo'lda
+YASAMA={'足を延ばす':'exp v5s','温め直す':'v5s vt','痛み出す':'v5s vi','一段と':'adv','収穫量':'n','新年度':'n','ずらりと':'adv','正確さ':'n','選挙活動':'n','相互に':'adv','ただの':'adj-f','旅番組':'n','中華風':'n adj-no','疲れ気味':'adj-na n','日本産':'n adj-no','恥ずかしがり':'n adj-na','各分野':'n','年代別':'n adj-no'}
 X=gzip.open(D+'/jm.gz','rt').read(); want={w[0]:w[1] for w in W}; E={}
 for e in re.findall(r'<entry>(.*?)</entry>',X,re.S):
     rb=re.findall(r'<reb>(.*?)</reb>',e)
@@ -86,7 +88,7 @@ MISC={'uk','hum','hon','pol','col','form','on-mim','id','proverb','yoji','arch',
 FLD={'comp','law','econ','finc','bus','med','physics','chem','math','biol','ling','sports','Buddh','Shinto','music','mil','archit','baseb','food','engr','elec','geol','astron','bot','zool','gramm'}
 out=[]; kj=''
 for w in W:
-    es=E[w[0]]; e=max(es,key=lambda e:(len(re.findall('<(?:ke|re)_pri>',e)), -es.index(e)))
+    es=E.get(w[0]) or ['<sense>'+''.join(f'<pos>&{q};</pos>' for q in YASAMA[w[0]].split())+'</sense>']; e=max(es,key=lambda e:(len(re.findall('<(?:ke|re)_pri>',e)), -es.index(e)))
     sn=re.findall(r'<sense>(.*?)</sense>',e,re.S); f=lambda t,s:re.findall(rf'<{t}>&(.*?);',s)
     p=f('pos',sn[0]); a=[q for q in f('pos',e) if q in('vs','vt','vi')]
     code=[q for q in dict.fromkeys(p+a) if q in KEEP or q.startswith('v5') or q.startswith('vs-')]
@@ -102,6 +104,7 @@ for w in W:
     if '&ateji;' in kb: m.append('ateji')
     seg='/'.join(f'{c}:{r}:{t}' if t else c for c,r,t in s) if s else ('?' if h else '')
     out.append('|'.join([w[0],' '.join(code),' '.join(m),' '.join(fl),seg,','.join(ant),src])); kj+=w[0]
+kj+=''.join(re.findall(r'^\["[\d–]+", "\d+", "(.+?)"\]',open(H+'kitob.js').read(),re.M)) # kanji kitobidagi hamma ieroglif
 ks=list(dict.fromkeys(c for c in kj if han(c)))
 assert not [k for k in ks if k not in U],'kanji-uz.txt da yoq'
 kl=['|'.join([k,U[k],' '.join(K[k]['on'][:3]),' '.join(K[k]['kun'][:4]),K[k]['st'],qism(k)]) for k in ks]

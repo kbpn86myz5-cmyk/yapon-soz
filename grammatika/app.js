@@ -34,8 +34,8 @@ function home() {
   <div class="row lv" role="group" aria-label="Daraja">${[0, 5, 4, 3, 2, 1].map(n => `<button data-a="lv" data-v="${n}" class="${st.lv === n ? 'on' : ''}" aria-pressed="${st.lv === n}">${n ? LV(n) : 'Hammasi'}</button>`).join('')}</div>
   <p class="dim">${level().length} ta qolipdan ${known} tasi boshlangan</p>
   <div class="list">${Object.entries(BOLIM).map(([k, n]) => [k, n, level().filter(x => x.cat === k)]).filter(x => x[2].length).map(([k, n, l]) => `<button data-a="cat" data-v="${k}"><span>${n}</span><span class="dim">${l.length}</span></button>`).join('')}</div>
-  <div class="list"><button data-a="forms"><span>Fe'l shakllari jadvali</span><span class="dim">い-bosqich, た-shakl</span></button><button data-a="set"><span>Kuniga yangi qolip</span><span class="dim">${st.n} ta</span></button><button data-a="about"><span>Manbalar</span><span></span></button></div></div>`,
-  { learn: () => learn(), quiz: () => quiz(), cat, forms: () => forms(), about, open: id => page(id, home),
+  <div class="list"><button data-a="books"><span>Kitoblar bo'yicha</span><span class="dim">N3, N2 スピードマスター</span></button><button data-a="forms"><span>Fe'l shakllari jadvali</span><span class="dim">い-bosqich, た-shakl</span></button><button data-a="set"><span>Kuniga yangi qolip</span><span class="dim">${st.n} ta</span></button><button data-a="about"><span>Manbalar</span><span></span></button></div></div>`,
+  { learn: () => learn(), quiz: () => quiz(), cat, books: () => books(), forms: () => forms(), about, open: id => page(id, home),
     lv: v => { st.lv = +v; save(); home(); }, set: () => { st.n = PER_DAY[(PER_DAY.indexOf(st.n) + 1) % 3]; save(); home(); } });
   document.getElementById('find').oninput = e => {
     const r = find(e.target.value), on = !!e.target.value.trim(), box = document.getElementById('res');
@@ -63,6 +63,18 @@ function cat(k) {
     { back: home, open: id => page(id, () => cat(k)) });
 }
 
+// Kitoblar: darslar ro'yxati va dars qoliplari (kitob.js)
+const unit = u => u[4].split(' ').map(byId);
+function books() {
+  show(back('') + `<h1>Kitoblar</h1><p class="dim">Kitobdagi dars tartibida. Izoh va misollar bizniki, kitobdan ko'chirilmagan.</p>${KITOB.map(([n, , l], b) => `<h2 lang="ja">${n}</h2><div class="list">${l.map((u, i) => `<button data-a="unit" data-v="${b}.${i}"><span><span lang="ja">${u[0]} ${u[1]}</span>${u[2] ? `<br><span class="dim">${esc(u[2])}, ${u[3]}-bet</span>` : ''}</span><span class="dim">${unit(u).filter(x => st.s[x.w]).length} / ${unit(u).length}</span></button>`).join('')}</div>`).join('')}`,
+    { back: home, unit: v => { const y = scrollY; lesson(v, () => { books(); scrollTo(0, y); }); } });
+}
+function lesson(v, exit) {
+  const [b, i] = v.split('.'), u = KITOB[b][2][i], l = unit(u), here = () => lesson(v, exit);
+  show(back(`${l.length} ta qolip`) + `<h1 lang="ja">${u[0]} ${u[1]}</h1><div class="row"><button class="main" data-a="learn">Yodlash</button><button data-a="quiz">Test</button></div><div class="list">${l.map(x => item(x, true)).join('')}</div>`,
+    { back: exit, learn: () => learn(l, here), quiz: () => quiz(l, here), open: id => page(id, here) });
+}
+
 // "Farqi" matnida tilga olingan boshqa qoliplar
 function related(x) {
   const runs = new Set((x.farq.match(/[ぁ-ヿ一-龯〜]+/g) || []).flatMap(r => [r, r.replace(/〜/g, '')]));
@@ -76,22 +88,22 @@ function page(id, exit) {
   <h2>Nega shunday?</h2><div class="list"><div class="b">${mix(x.nega)}.<p class="dim">${x.m === 'W' ? "Kelib chiqishi Wiktionary bilan solishtirilgan" : "So'zlarning lug'aviy ma'nosidan chiqarilgan izoh"}</p></div></div>
   <h2>Farqi</h2><div class="list"><div class="b">${mix(x.farq)}.</div>${rel.map(item).join('')}</div>
   <h2>Misollar</h2><div class="list">${exs(x)}</div>
-  <p class="dim">${x.ex.map(e => e[0] ? `Gap manbasi: Tatoeba <a href="https://tatoeba.org/sentences/show/${e[0]}">${e[0]}</a>${e[4] ? " (ruschasi bizniki)" : ''}` : "Gapni o'zimiz tuzganmiz: Tatoeba'da topilmadi").join('<br>')}</p>`,
+  <p class="dim">${x.ex.map(e => e[0] ? `Gap manbasi: Tatoeba <a href="https://tatoeba.org/sentences/show/${e[0]}">${e[0]}</a>${e[4] ? " (ruschasi bizniki)" : ''}` : "Gapni o'zimiz tuzganmiz").join('<br>')}</p>`,
   { back: exit, open: v => page(v, () => page(id, exit)), say: i => say(x.ex[i][1]) });
 }
 
-function learn() {
+function learn(only, exit = home) { // only: kitob darsi qoliplari, kunlik chegarasiz
   const t = dayOf(), used = Object.values(st.s).filter(c => c.a === t).length;
   const due = QOLIP.filter(x => isDue(st.s[x.w], t)), l = [...spread(due), ...queue(level().filter(x => !st.s[x.w]), st.s, t, st.n - used)];
-  let left = l;
+  let left = only ? [...only] : l;
   const next = () => {
-    if (!left.length) return show(back('') + `<div class="card"><div class="tr">Bugungi qoliplar tugadi</div></div><button class="main" data-a="quiz">Test ishlash</button>`, { back: home, quiz: () => quiz() });
+    if (!left.length) return show(back('') + `<div class="card"><div class="tr">Qoliplar tugadi</div></div><button class="main" data-a="quiz">Test ishlash</button>`, { back: exit, quiz: () => quiz(only, exit) });
     const x = left[0], [, j] = x.ex[0];
     show(back(`${left.length} ta qoldi`) + `<div class="card"><div lang="ja" class="big">${mix(x.q)}</div><div lang="ja" class="ja">${mark(j)}</div></div><button class="main" data-a="flip">Javobni ko'rish</button>`,
-      { back: home, flip: () => {
+      { back: exit, flip: () => {
         show(back(`${LV(x.lv)} · ${BOLIM[x.cat]}`) + `<div><h1 lang="ja">${mix(x.q)}</h1><p class="tr">${mix(x.uz)}</p><p class="dim" lang="ru">${esc(x.ru)}</p></div><div class="list">${exs(x)}<div class="b"><span class="dim">Qo'shilishi</span><br>${mix(x.ul)}</div><div class="b"><span class="dim">Nega shunday?</span><br>${mix(x.nega)}.</div><div class="b"><span class="dim">Farqi</span><br>${mix(x.farq)}.</div></div>
         <div class="row"><button data-a="g" data-v="again">Bilmadim</button><button data-a="g" data-v="hard">Qiyin</button><button class="main" data-a="g" data-v="good">Bildim</button></div>`,
-        { back: home, say: i => say(x.ex[i][1]), g: v => { st.s[x.w] = grade(st.s[x.w], v, t); save(); left = v === 'again' ? [...left.slice(1), x] : left.slice(1); next(); } });
+        { back: exit, say: i => say(x.ex[i][1]), g: v => { st.s[x.w] = grade(st.s[x.w], v, t); save(); left = v === 'again' ? [...left.slice(1), x] : left.slice(1); next(); } });
       } });
   };
   next();
@@ -107,15 +119,15 @@ function question(x, kind, pool = QOLIP) {
   if (kind === 'gap') return { x, opt, e, head: 'Bo\'sh joyga qaysi qolip mos?', body: `<div lang="ja" class="ja">${mark(e[1], true)}</div><div>${esc(e[2])}</div><div class="dim" lang="ru">${esc(e[3])}</div>`, label: o => `<span lang="ja">${mix(o.q)}</span>` };
   return { x, opt, e, head: "Belgilangan qolipning ma'nosi qaysi?", body: `<div lang="ja" class="big">${mix(x.q)}</div><div lang="ja" class="ja">${mark(e[1])}</div>`, label: o => mix(o.uz) };
 }
-function quiz() {
-  const started = level().filter(x => st.s[x.w]), pool = started.length >= 10 ? started : level();
+function quiz(only, exit = home) {
+  const started = level().filter(x => st.s[x.w]), pool = only || (started.length >= 10 ? started : level());
   const qs = shuffle(pool).slice(0, 10).map((x, i) => question(x, i % 2 ? 'mano' : 'gap', level()));
   let n = 0, right = 0;
   const next = () => {
-    if (n === qs.length) return show(back('') + `<div class="card"><div class="big">${right} / ${qs.length}</div></div><button class="main" data-a="again">Yana 10 ta</button>`, { back: home, again: quiz });
+    if (n === qs.length) return show(back('') + `<div class="card"><div class="big">${right} / ${qs.length}</div></div><button class="main" data-a="again">Yana 10 ta</button>`, { back: exit, again: () => quiz(only, exit) });
     const { x, opt, e, head, body, label } = qs[n];
     show(back(`${n + 1} / ${qs.length}`) + `<p class="dim">${head}</p><div class="card">${body}</div>${opt.map((o, i) => `<button data-a="pick" data-v="${i}">${label(o)}</button>`).join('')}<div id="after" hidden><div class="list"><div class="b"><div lang="ja" class="ja">${mark(e[1])}</div><div>${esc(e[2])}</div><p>${mix(x.nega)}.</p></div></div><div class="row" style="margin-top:16px"><button data-a="more">Batafsil</button><button class="main" data-a="next">Keyingisi</button></div></div>`,
-    { back: home, next: () => { n++; next(); }, more: () => page(x.w, () => { n++; next(); }),
+    { back: exit, next: () => { n++; next(); }, more: () => page(x.w, () => { n++; next(); }),
       pick: (v, b) => { if (!document.getElementById('after').hidden) return; const ok = opt[v] === x; right += ok; app.querySelectorAll('[data-a=pick]')[opt.indexOf(x)].classList.add('ok'); if (!ok) b.classList.add('no'); const a = document.getElementById('after'); a.hidden = false; a.scrollIntoView({ block: 'end' }); } });
   };
   next();
@@ -140,9 +152,10 @@ function forms() {
 }
 function about() {
   show(back('') + `<h1>Manbalar</h1><div class="list">
-  <div class="b"><b>Yaponcha gaplar</b><br>Tatoeba loyihasidan, <a href="https://tatoeba.org">tatoeba.org</a> (CC BY 2.0 FR). Har gapning raqami sahifasida turibdi. ${QOLIP.filter(x => x.ex.some(e => !e[0])).length} ta N1 qolipiga u yerda gap topilmadi, ularni o'zimiz tuzdik va sahifasida belgiladik. O'zbekcha tarjimalar bizniki, ruschalari Tatoeba'dan yoki belgilangan joyda bizniki.</div>
+  <div class="b"><b>Yaponcha gaplar</b><br>Tatoeba loyihasidan, <a href="https://tatoeba.org">tatoeba.org</a> (CC BY 2.0 FR). Har gapning raqami sahifasida turibdi. ${QOLIP.filter(x => x.ex.some(e => !e[0])).length} ta qolipning gapini o'zimiz tuzdik, sahifasida belgiladik. O'zbekcha tarjimalar bizniki, ruschalari Tatoeba'dan yoki belgilangan joyda bizniki.</div>
   <div class="b"><b>Ma'nolar</b><br>JMdict lug'ati bilan solishtirilgan: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">EDRDG</a> (CC BY-SA 4.0).</div>
   <div class="b"><b>So'zlarning kelib chiqishi</b><br><a href="https://en.wiktionary.org/wiki/Category:Japanese_particles">Wiktionary</a> (CC BY-SA 4.0). Solishtirilganlari sahifasida aytilgan. Qolgan «Nega shunday?» izohlari so'z tarkibidan chiqarilgan: eslab qolishga yordam beradi, lekin ilmiy etimologiya emas.</div>
+  <div class="b"><b>Kitoblar</b><br>Darslar tartibi «スピードマスター» N3 va N2 grammatika kitoblaridan. Kitobdan faqat qoliplar ro'yxati olingan.</div>
   <div class="b"><b>Darajalar</b><br>JLPT 2010-yildan beri rasmiy grammatika ro'yxatini chiqarmaydi, shuning uchun N5–N1 belgilari taxminiy.</div></div>`, { back: home });
 }
 home();
