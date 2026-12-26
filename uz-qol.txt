@@ -2061,3 +2061,30 @@ CM|シー・エム|reklama roligi
 脈絡|みゃくらく|mantiqiy bog'lanish
 妙案|みょうあん|ajoyib fikr
 むやみに|むやみに|o'ylamasdan
+腿節|たいせつ|son bo'g'imi (hasharot oyog'ida)
+腿|もも|son (oyoqning tizzadan yuqori qismi)
+大腿骨|だいたいこつ|son suyagi
+丸骨|げんこつ|son suyagi (asosan cho'chqaniki)
+大腿部|だいたいぶ|son sohasi
+大腿骨骨幹部骨折|だいたいこつこっかんぶこっせつ|son suyagi tanasining sinishi
+総大腿動脈|そうだいたいどうみゃく|umumiy son arteriyasi
+股動脈|こどうみゃく|son arteriyasi
+大腿動脈|だいたいどうみゃく|son arteriyasi
+大腿筋|だいたいきん|son mushagi
+回し|まわし|sumochilar belbog'i
+下帯|したおび|ichki belbog', lungi
+腰巻き|こしまき|ayollar lungisi (kimono ostidan)
+腰布|こしぬの|lungi, belga o'raladigan mato
+湯文字|ゆもじ|ayollar lungisi (kimono ostidan)
+越中褌|えっちゅうふんどし|bog'ichli fundosi (erkaklar lungisi)
+締め込み|しめこみ|sumochilar belbog'i
+二幅|ふたの|ayollar lungisi; ikki en mato
+六尺褌|ろくしゃくふんどし|uzun matoli fundosi (erkaklar lungisi)
+タイ|タイ|galstuk; durang
+引き分け|ひきわけ|durang
+分け|わけ|taqsimlash; durang
+持碁|じご|durang (go o'yinida)
+あいこ|あいこ|durang (o'yinda), teng kelish
+相引き|あいびき|durang; xakamaning yon choki
+煮込み|にこみ|dimlama
+遊び相手|あそびあいて|o'yin sherigi, o'rtoq

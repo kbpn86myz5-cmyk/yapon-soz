@@ -351,7 +351,7 @@ if ('serviceWorker' in navigator) (async () => {
   try {
     navigator.serviceWorker.register('sw.js').catch(() => {});
     await navigator.serviceWorker.ready;
-    const c = await caches.open('yapon-soz-dict-2');
+    const c = await caches.open('yapon-soz-dict-3');
     if (!await c.match('dict.txt')) {
       offline("Kartochkalar internetsiz ishlaydi. Lug'at yuklanmoqda, ilovani yopmang...");
       navigator.storage?.persist?.();

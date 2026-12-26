@@ -2363,7 +2363,7 @@ JAS	ジャス		en	Japanese Agricultural Standard; JAS	Yaponiya qishloq xo'jaligi
 ターミナル	ターミナル		ru	((англ.) terminal); конечная станция; (см.) ターミナル・ビル; (эл.) клемма	terminal, yakuniy stansiya	a
 タール	タール		ru	((англ.) tar) дёготь, вар	cho'k	a
 ターン	ターン		ru	((англ.) turn) поворот; делать поворот; разворачиваться (о машине)	burilish	a
-タイ	タイ		ru	((сокр. англ.) necktie) галстук; ((англ.) tie) ничья; Таиланд	kravat, hech kim	a
+タイ	タイ		ru	((сокр. англ.) necktie) галстук; ((англ.) tie) ничья; Таиланд	galstuk; durang	q
 タイアップ	タイアップ		ru	((англ.) tie-up) сотрудничество; сотрудничать (с кем-л.)	hamkorlik, hamkorlik qilish	a
 タイゲーム	タイゲーム	タイ・ゲーム	ru	(спорт.) игра вничью, ничья	hech narsa bilan o'yin	a
 タイツ	タイツ		en	tights; pantyhose	sherti, chesnok	a
@@ -5423,7 +5423,7 @@ ROM	ロム		en	read-only memory; ROM; lurker (in an online community)	faqat o'qi
 引き抜き	ひきぬき	引抜き	ru	вырывание, выдирание; быстрое переодевание (в театре или в яп. танцах); переманивание (напр. артистов из одного театра в другой)	yirtib olish, tezda o'zgartirish	a
 引き抜く	ひきぬく	引抜く 引きぬく	ru	вырывать [с корнем]; вытаскивать; отбирать; переманивать	sug'urib olmoq	q
 引き払う	ひきはらう	引きはらう 引払う	ru	покидать (место); уходить (откуда-либо); освобождать (помещение); очищать (местность)	ketish	a
-引き分け	ひきわけ	引分け	ru	(спорт.) ничья; кончиться в ничью	hech kim, hech narsa bo'lmay qolish	a
+引き分け	ひきわけ	引分け	ru	(спорт.) ничья; кончиться в ничью	durang	q
 引き分ける	ひきわける	引分ける 引きわける	ru	разнимать	durang o'ynamoq; ajratmoq	q
 引き返す	ひきかえす	引返す 引きかえす	ru	поворачивать обратно, возвращаться	orqaga burish	a
 引き戻す	ひきもどす	引戻す 引きもどす	ru	возвращать обратно (домой); приводить в прежний вид; (см.) ひきかえす	qaytarish, eski ko'rinishga keltirish	a
@@ -6487,7 +6487,7 @@ ROM	ロム		en	read-only memory; ROM; lurker (in an online community)	faqat o'qi
 解明	かいめい		ru	разъяснение; разъяснять, проливать свет	oydinlashtirish, ochib berish	q
 解約	かいやく		ru	аннулирование (расторжение) контракта; расторжение договора; аннулировать (расторгать) контракт; расторгать договор	kontraktni bekor qilish, shartnoma bekor qilinishi	a
 回	かい		ru	(в сочет. с числ.); раз; (спорт.) игра, тайм, раунд, забег, заплыв, заезд	marta	q
-回し	まわし	廻し	ru	набедренная повязка (у борцов сумо); (см.) まわしカッパ; очередь (чья-л.); (жарг.) вертушка (о проститутке, переходящей в одну ночь от гостя к гостю)	yelka bog'lamasi, navbat	a
+回し	まわし	廻し	ru	набедренная повязка (у борцов сумо); (см.) まわしカッパ; очередь (чья-л.); (жарг.) вертушка (о проститутке, переходящей в одну ночь от гостя к гостю)	sumochilar belbog'i	q
 回す	まわす	廻す	ru	вертеть, кружить, вращать, крутить; поворачивать, ворочать; двигать по кругу (по спирали); рассылать (напр. циркуляр)	aylantirish, burish	a
 回り道	まわりみち	まわり道 廻り道 回り路 廻り路	ru	окольный (кружной, непрямой) путь; [дорога в] объезд; делать крюк (объезд)	aylanma yo'l, yo'lning aylanishi	a
 回忌	かいき		ru	годовщина смерти	o'lim yilligi	a
@@ -12008,7 +12008,7 @@ ROM	ロム		en	read-only memory; ROM; lurker (in an online community)	faqat o'qi
 煮る	にる	烹る	ru	варить	qaynatish	a
 煮干	にぼし	煮干し	ru	сушка после отваривания; сушёный [японский] анчоус	qaynatilgandan keyin quritish, quritilgan yapon anchous	a
 煮詰まる	につまる	煮詰る	ru	выкипать, вывариваться	qaynatish	a
-煮込み	にこみ		ru	никоми (мясо, тушённое с овощами)	hech kim bilan	a
+煮込み	にこみ		ru	никоми (мясо, тушённое с овощами)	dimlama	q
 煮込む	にこむ	煮こむ	ru	хорошо отварить (протушить); отваривать (тушить) мясо с овощами (и т. п.)	yaxshi qaynatish, go'shtni sabzavotlar bilan qaynatish	a
 煮物	にもの	煮もの	ru	варка, приготовление (пищи); варёное	pishirish, tayyorlash, pishirilgan	a
 煮立つ	にたつ		ru	закипеть; свариться, провариться	qaynatish	a
@@ -19896,7 +19896,7 @@ ROM	ロム		en	read-only memory; ROM; lurker (in an online community)	faqat o'qi
 分からず屋	わからずや	わからず屋 分からずや 分らず屋	ru	бестолковый человек, тупица	aqlsiz, ahmoq	a
 分かり	わかり	解り 判り 分り	ru	понимание	tushunish	a
 分かれ目	わかれめ	分れ目 別れ目	ru	поворотный пункт; распутье; (ж.-д.) стык дорог; узловой пункт	burilish punkti, yo'lsizlik	a
-分け	わけ	別け	ru	распределение; ничья; окончиться вничью	taqsimlash, hech kim	a
+分け	わけ	別け	ru	распределение; ничья; окончиться вничью	taqsimlash; durang	q
 分ける	わける	別ける 頒ける	ru	((тж.) 別ける) делить; разделять, разъединять; разделять (между кем-л.); делиться (с кем-л.)	bo'lish	a
 分け合う	わけあう	分けあう わけ合う	ru	делиться (с кем-л.)	bo'lish	a
 分け入る	わけいる		ru	пробираться (напр. через заросли)	o'tish	a
@@ -21535,7 +21535,7 @@ ROM	ロム		en	read-only memory; ROM; lurker (in an online community)	faqat o'qi
 誘惑	ゆうわく		ru	искушение, соблазн; соблазнять	vasvasa, vasvasaga solish	a
 遊び	あそび		ru	игра (детская, спортивная, карточная); развлечение, гулянье, приятное времяпрепровождение; прогулка, пикник, экскурсия [на лоно природы]; кутёж, попойка	o'yin	q
 遊び場	あそびば		ru	площадка для игр; спортплощадка; место развлечений; район увеселительных заведений	o'yin maydonchasi, sport maydonchasi	a
-遊び相手	あそびあいて	あそび相手	ru	партнёр; не с кем поиграть (сыграть); товарищ по развлечениям	sherik, o'ynash uchun hech kim yo'q	a
+遊び相手	あそびあいて	あそび相手	ru	партнёр; не с кем поиграть (сыграть); товарищ по развлечениям	o'yin sherigi, o'rtoq	q
 遊ぶ	あそぶ	あすぶ	ru	играть (тж. и в какую-л. игру); развлекаться, забавляться; гулять; вести весёлую (беспутную) жизнь, кутить	o'ynamoq, dam olmoq	q
 遊園地	ゆうえんち		ru	парк; площадка для игр (для гулянья)	bog', o'yin maydonchasi	a
 遊郭	ゆうかく	遊廓	ru	квартал публичных домов	jamoat uylarining kvartali	a
@@ -24338,7 +24338,7 @@ ROM	ロム		en	read-only memory; ROM; lurker (in an online community)	faqat o'qi
 基づく	もとづく	基く 基ずく 基付く	ru	основываться; опираться	asoslanish	a
 もともと	もともと	元々 元元 本本 本々	ru	сначала; с самого начала; искони; от природы	dastlab	a
 物干し	ものほし	物干	ru	рамы (вешалки) для сушки белья (носильных вещей)	kiyimni quritish uchun ramkalar	a
-腿	もも	股	ru	бедро, ляжка; бедренный	qovoq, qo'lqop	a
+腿	もも	股	ru	бедро, ляжка; бедренный	son (oyoqning tizzadan yuqori qismi)	q
 漏らす	もらす	洩らす	ru	дать просочиться, дать вытечь (жидкости); дать выход (пару, газу и т. п.); проявить, выразить; дать выход (чувствам)	o'tkazib yuborish	a
 漏れる	もれる	洩れる	ru	просачиваться; проникать (через что-л.); выявляться, выходить наружу; становиться известным	ko'zdan kechirish	a
 諸々	もろもろ	諸諸 諸	ru	всевозможные, всяческие; все	har xil	a
@@ -40831,7 +40831,7 @@ WASP	ワスプ		en	WASP (White Anglo-Saxon Protestant); Wasp	VASP	a
 下駄箱	げたばこ	げた箱 ゲタ箱	ru	ящик для гэта	bu uchun quti	a
 下駄番	げたばん		en	toe guards on clogs; footwear doorman	to'plamda qo'riqchilar	a
 下駄履き	げたばき	下駄ばき げた履き	ru	в гэта	bunda	a
-下帯	したおび		ru	нижнее оби; набедренная повязка; плавки	pastki ob	a
+下帯	したおび		ru	нижнее оби; набедренная повязка; плавки	ichki belbog', lungi	q
 下台所	しもだいどころ		en	servants' kitchen	xizmatkorlar oshxonasi	a
 下達	かたつ	げたつ	en	commanding a subordinate	bo'ysunuvchining qo'mondonligi	a
 下端	かたん		ru	(кн.) нижний край	pastki cheti	a
@@ -46213,14 +46213,14 @@ WASP	ワスプ		en	WASP (White Anglo-Saxon Protestant); Wasp	VASP	a
 獄吏	ごくり		ru	тюремщик	qamoqxona	a
 漉す	こす	濾す	ru	процеживать, фильтровать	filtrlash	a
 腰を下ろす	こしをおろす	腰をおろす 腰を降ろす 腰を下す	en	to sit down	o'tirish	a
-腰巻き	こしまき	腰巻	ru	набедренная повязка (женская)	yelka bog'lamasi	a
+腰巻き	こしまき	腰巻	ru	набедренная повязка (женская)	ayollar lungisi (kimono ostidan)	q
 腰元	こしもと		ru	(уст.) камеристка	kamerist	a
 腰骨	こしぼね		ru	тазовые кости	beyni suyaklari	a
 腰折れ	こしおれ	腰折	ru	согбенный старец; сгорбленная старуха; (см.) こしおれうた и こしおれふみ; (см.) こしくだけ	qariya	a
 腰帯	こしおび		ru	узкий пояс (носится под широким оби)	tor makon	a
 腰湯	こしゆ		ru	поясная ванна	belbog' vanna	a
 腰抜け	こしぬけ		ru	трусость; трус	qo'rqoqlik	a
-腰布	こしぬの		ru	набедренная повязка (у рыбачек, искательниц жемчуга и т. п.)	yelka bog'lamasi	a
+腰布	こしぬの		ru	набедренная повязка (у рыбачек, искательниц жемчуга и т. п.)	lungi, belga o'raladigan mato	q
 ほれぼれ	ほれぼれ	惚れ惚れ 惚れぼれ ほれほれ	en	fondly; admiringly; with fascination; with adoration	mehr bilan	a
 惚れ込む	ほれこむ	ほれ込む	ru	влюбляться	muhabbatga uchrash	a
 のろける	のろける	惚気る ノロケる ノロける	ru	(прост.); рассказывать о своих романах; влюблённо говорить о своей жене	o'z romanlari haqida gapirish	a
@@ -47680,7 +47680,7 @@ WASP	ワスプ		en	WASP (White Anglo-Saxon Protestant); Wasp	VASP	a
 持ち歩く	もちあるく	持歩く	ru	носить с собой (при себе) (что-л.); идти (с чем-л.), нести	olib yurish	a
 持ち崩す	もちくずす	持崩す	ru	(связ.:) ...に身を持ち崩す подорвать (расстроить) своё здоровье (чем-л.)		
 もてはやす	もてはやす	持てはやす 持て囃す もて囃す 持て栄す もて栄やす もて映やす	ru	восхвалять, превозносить, носиться (с кем-л.) как со знаменитостью; высоко ценить (что-л.); дорожить (чем-л.)	maqtash, mashhurlik bilan kiyingan kabi yurish	a
-持碁	じご	芇 ジゴ	ru	ничья (в игре в го)	hech kim	a
+持碁	じご	芇 ジゴ	ru	ничья (в игре в го)	durang (go o'yinida)	q
 持続力	じぞくりょく		ru	(см.) じぞくせい	chidamlilik, barqarorlik	a
 時の帝	ときのみかど		en	emperor of the time	zamon imperatorlari	a
 時下	じか		ru	(кн.) теперь, в настоящее время, в данный момент; в это время [года]	hozir	a
@@ -63514,7 +63514,7 @@ WASP	ワスプ		en	WASP (White Anglo-Saxon Protestant); Wasp	VASP	a
 第五	だいご	第5	ru	пятый; в-пятых	beshinchi	a
 大尽	だいじん		ru	богач, магнат; кутила	boy, magnat	a
 大音声	だいおんじょう		ru	(кн.) громкий (громовой) голос	baland ovoz	a
-大腿骨	だいたいこつ		en	thighbone; femur	tikka suyak	a
+大腿骨	だいたいこつ		en	thighbone; femur	son suyagi	q
 脱肛	だっこう		en	anal prolapse	anal prolaps	a
 諾々	だくだく	諾諾	ru	да, да; согласен	ha	a
 だまし討ち	だましうち	騙し討ち 騙し打ち だまし打ち	ru	неожиданное нападение; напасть врасплох	kutilmagan hujum	a
@@ -63941,7 +63941,7 @@ WASP	ワスプ		en	WASP (White Anglo-Saxon Protestant); Wasp	VASP	a
 文旦	ぶんたん	文橙 ぼんたん ブンタン ボンタン	en	pomelo (Citrus maxima); shaddock	pomelo	a
 神月	こうづき		en	tenth lunar month	o'ninchi oy	a
 玉座	ぎょくざ		ru	(кн.) трон [императора]	imperator taxtini	a
-あいこ	あいこ	相子 相こ	ru	ничья (в игре); свести вничью, сквитаться; окончиться вничью (об игре); сравняться [по силам] (о противниках)	hech kim	a
+あいこ	あいこ	相子 相こ	ru	ничья (в игре); свести вничью, сквитаться; окончиться вничью (об игре); сравняться [по силам] (о противниках)	durang (o'yinda), teng kelish	q
 喘ぎ	あえぎ		ru	тяжёлое (затруднённое) дыхание, конвульсивные вздохи	og'ir nafas olish, shovqinli nafas olish	a
 あえない	あえない	敢え無い 敢えない 敢ない	ru	печальный; трагический; прискорбный; хилый, слабый	qayg'uli	a
 あおみどろ	あおみどろ	水綿 青みどろ 青味泥 青緑 アオミドロ	ru	зелёная водоросль Spirogyra	spirogyra yashil suvo't	a
@@ -74865,7 +74865,7 @@ HP	エイチ・ピー	hp エイチピー エッチピー	en	home page; web page;
 湯口	ゆぐち		ru	отверстие, из которого бьёт горячий источник; вход в ванную комнату; (тех.) лётка	issiq manba otadigan teshik	a
 湯女	ゆな		ru	женщина, обслуживающая посетителей на горячих источниках; (ист.) проститутка из публичного дома при горячем источнике	issiq manbalarda mehmonlarga xizmat ko'rsatuvchi ayol	a
 湯あたり	ゆあたり	湯当たり 湯中り	en	dizziness caused by prolonged hot bath	uzoq vaqt issiq hammomda bo'lgan chalg'ish	a
-湯文字	ゆもじ	いもじ	ru	(разг.); женская набедренная повязка; женское юката	ayollarning qiyalik bog'lamasi	a
+湯文字	ゆもじ	いもじ	ru	(разг.); женская набедренная повязка; женское юката	ayollar lungisi (kimono ostidan)	q
 湯加減	ゆかげん	湯かげん	ru	температура воды [для ванны]	suvning harorati van uchun	a
 湯玉	ゆだま		ru	пузырьки в кипящей воде	qaynoq suvdagi pufakchalar	a
 湯冷まし	ゆざまし	湯ざまし 湯冷し	ru	[холодная] кипячёная вода; прибор для охлаждения воды	qizil suv	a
@@ -77400,7 +77400,7 @@ HP	エイチ・ピー	hp エイチピー エッチピー	en	home page; web page;
 歳晩	さいばん		ru	(кн. см.) さいまつ【歳末】	yil oxiri	a
 歳歳	さいさい	歳々	ru	(кн. см.) ねんねん	yildan yilga, har yili	a
 刮目	かつもく	活目 かつ目	ru	(кн.) особое внимание; внимательно (пристально) наблюдать; наблюдать с интересом	alohida e'tibor	a
-越中褌	えっちゅうふんどし	越中ふんどし	ru	набедренная повязка с тесёмками (со шнурками)	peshonasiga iplar bilan bog'langan	a
+越中褌	えっちゅうふんどし	越中ふんどし	ru	набедренная повязка с тесёмками (со шнурками)	bog'ichli fundosi (erkaklar lungisi)	q
 越冬資金	えっとうしきん		en	winter bonus	qishki bonus	a
 越年生植物	えつねんせいしょくぶつ		en	winter annual; biennial; biennial plant	qishki yillik	a
 越権行為	えっけんこうい		en	exceeding one's authority; abusing one's legal authority; ultra vires activities	o'z huquqidan ortiq	a
@@ -87485,7 +87485,7 @@ Gジャン	ジージャン		en	jean jacket; denim jacket	jip	a
 大型車	おおがたしゃ		en	large-sized car	katta mashina	a
 大衆車	たいしゅうしゃ		en	low-cost car designed for the mass market; economy car; popular car	ommaviy bozor uchun mo'ljallangan arzon avtomobil	a
 大衆食堂	たいしゅうしょくどう		en	cheap restaurant; eating place (house)	arzon restoran	a
-大腿部	だいたいぶ		en	femoral region; thigh area	qovoq osti	a
+大腿部	だいたいぶ		en	femoral region; thigh area	son sohasi	q
 大道芸人	だいどうげいにん		en	street performer	ko'cha ijrochisi	a
 大道商人	だいどうしょうにん		en	street vendor; peddler; hawker	ko'cha savdosi	a
 大病人	だいびょうにん		en	patient in a serious condition; serious case	og'ir ahvolda bo'lgan bemor	a
@@ -94341,7 +94341,7 @@ VTR	ブイ・ティー・アール	ブイ・ティ・アール ブイティー�
 三賞	さんしょう		en	three special awards for wrestlers at the end of a tournament	turnir yakunida kurashchilarga 3 ta maxsus sovrin	a
 差違え	さしちがえ		en	overruling referee's decision of bout outcome	bahs natijalari to'g'risidagi hakamning qarorini bekor qilish	a
 仕切り線	しきりせん		en	starting lines in the ring	halqadagi boshlang'ich chiziqlar	a
-締め込み	しめこみ	締込み 締込	ru	набедренная повязка (борца)	yelka bog'lamasi	a
+締め込み	しめこみ	締込み 締込	ru	набедренная повязка (борца)	sumochilar belbog'i	q
 新弟子	しんでし		en	new disciple; new student; new apprentice; newly accepted professional wrestlers	yangi shogird	a
 新弟子検査	しんでしけんさ		en	medical examination of entrants into professional wrestling	professional kurashga kiruvchilarni tibbiy ko'rikdan o'tkazish	a
 新序出世披露	しんじょしゅっせひろう		en	presenting of new wrestlers to audience	yangi kurashchilarni tomoshabinlarga taqdim etish	a
@@ -131430,7 +131430,7 @@ TEU	ティー・イー・ユー	ティーイーユー	en	twenty foot equivalent 
 しおあめんぼ	しおあめんぼ	塩水黽 シオアメンボ	en	Asclepios shiranui (species of pond skater)	Asklepos shiranui	a
 粒状斑	りゅうじょうはん		ru	(астр.) гранулы	granulalar	a
 前胸背板	ぜんきょうはいばん		en	pronotum	o'zboshimcha	a
-腿節	たいせつ		en	femur (in entomology)	bil	a
+腿節	たいせつ		en	femur (in entomology)	son bo'g'imi (hasharot oyog'ida)	q
 跳ね起き	はねおき		en	kip-up (acrobatics)	kip-up	a
 前転跳び	ぜんてんとび		en	forward handspring (gymnastics)	oldingi qo'l	a
 後転跳び	こうてんとび		en	back handspring (gymnastics)	orqa qo'l	a
@@ -145638,7 +145638,7 @@ FTA	エフ・ティー・エー	エフティーエー	en	Free Trade Agreement; f
 湯具	ゆぐ		en	accessories used for bathing; garment used while bathing	yuvinish uchun foydalaniladigan aksessuarlar	a
 木枠	きわく		en	wooden frame; wooden crate; wooden pallet	yog'och ramka	a
 筈緒	はずお		en	hemp rope fastened from the bow of a Japanese ship to the tip of the mast	yaponiya kemasining bo'g'idan mast uchigacha bog'langan konop ipi	a
-二幅	ふたの	二布	ru	женская набедренная повязка; двойная ширина (ткани); (мор.) тали	ayollarning qiyalik bog'lamasi	a
+二幅	ふたの	二布	ru	женская набедренная повязка; двойная ширина (ткани); (мор.) тали	ayollar lungisi; ikki en mato	q
 垂れ布	たれぬの		en	hanging curtain used in place of a wall (Heian period)	devor o'rniga qo'llaniladigan panjara	a
 脚布	きゃふ		en	cloth wrapped around the hips (esp. women)	iplar bilan o'ralgan mato	a
 毛切り石	けきりいし	毛切石	en	stone for cutting one's pubic hair (in public baths)(Edo period)	o'z puf sochlarini kesish uchun tosh	a
@@ -149486,7 +149486,7 @@ HII領域	エイチツーりょういき	エッチツーりょういき	en	H II 
 入職率	にゅうしょくりつ		en	hiring rate; accession rate	ishga qabul qilish darajasi	a
 離れ去る	はなれさる		en	to break loose; to quit	bo'shash	a
 雑種強勢	ざっしゅきょうせい		en	heterosis; hybrid vigor; hybrid vigour	geteroz	a
-六尺褌	ろくしゃくふんどし	六尺ふんどし	ru	набедренная повязка	yelka bog'lamasi	a
+六尺褌	ろくしゃくふんどし	六尺ふんどし	ru	набедренная повязка	uzun matoli fundosi (erkaklar lungisi)	q
 辛亥革命	しんがいかくめい		en	Xinhai Revolution (of China; 1911)	Xinxay inqilobi	a
 中焦	ちゅうしょう		en	middle jiao (in traditional Chinese medicine); middle burner	o'rta jiao	a
 代替機	だいたいき		en	substitute device; replacement aircraft	o'rnini bosuvchi qurilma	a
@@ -153753,7 +153753,7 @@ Pトロ	ピートロ	Pとろ ピーとろ	en	fatty pork (from cheek, neck or sho
 アメリカいちょうがに	アメリカいちょうがに	アメリカ銀杏蟹 アメリカイチョウガニ	en	Dungeness crab (Metacarcinus magister)	Yumronlik krabi	a
 行って来い	いってこい	往って来い	en	going back and forth; changing scenery (theatre); fluctuation (e.g. in a market)	oldinga-qayta	a
 玉敷き	たましき		en	beautiful (as if adorned with jewels)	go'zal	a
-大腿骨骨幹部骨折	だいたいこつこっかんぶこっせつ		en	femoral diaphyseal fracture	qovoq diafizasi sindirili	a
+大腿骨骨幹部骨折	だいたいこつこっかんぶこっせつ		en	femoral diaphyseal fracture	son suyagi tanasining sinishi	q
 出力細胞	しゅつりょくさいぼう		en	efferent neuron; efferent nerve; output cell; output neuron	efferent neyron	a
 たましきごかい	たましきごかい	玉敷沙蚕 タマシキゴカイ	en	Arenicola brasiliensis (species of lugworm)	Arenicola brasiliensis	a
 通常葉書	つうじょうはがき		en	regular postcard; ordinary postcard	oddiy pochta	a
@@ -155019,7 +155019,7 @@ DNA修復酵素	ディーエヌエーしゅうふくこうそ		en	DNA repair enz
 間日	まび	あいび	en	day off (between working days); 50th, 53rd, 55th or 59th day of the sexagenary cycle; non-fever day (when running an intermittent fever, e.g. malaria)	ta'til kuni	a
 合い火	あいび	合火	en	cooking over the fire of an unclean home or a home in mourning; food prepared over the fire of an unclean home or a home in mourning	nopok uy yoki qayg'uga botgan uyning yonishida pishirish	a
 敵味方	てきみかた		ru	враги и друзья; [обе] враждующие стороны; сражаться друг против друга, стать врагами	dushmanlar va do'stlar	a
-相引き	あいびき	相引 合い引き 合引き	ru	(спорт.) ничья; окончиться вничью; сыграть вничью; ((тж.) 合引) боковой шов (на хакама)	hech kim	a
+相引き	あいびき	相引 合い引き 合引き	ru	(спорт.) ничья; окончиться вничью; сыграть вничью; ((тж.) 合引) боковой шов (на хакама)	durang; xakamaning yon choki	q
 合い符	あいふ	合符	en	baggage claim tag (at hotels, stations, etc.)	bagaj talabnomasi	a
 曖昧アクセント	あいまいアクセント		en	Aimai accent, used in parts of Kanto	Kanto hududlarida ishlatiladigan Aimai aksan	a
 曖昧宿	あいまいやど		en	brothel fronting as a tea house, inn, restaurant, etc.	bordelning frontingini choyxonasida, mehmonxona, restoran va hokazolar sifatida ko'rsatish	a
@@ -157906,7 +157906,7 @@ APG植物分類体系	エーピージーしょくぶつぶんるいたいけい	
 未使用品	みしようひん		en	unused item; never-used item	foydalanilmagan buyum	a
 新古品	しんこひん		en	new old stock; NOS; unused goods of old manufacture	yangi eski to'plam	a
 泳力	えいりょく		en	swimming ability; swimming ability certification	suzish qobiliyati	a
-総大腿動脈	そうだいたいどうみゃく		en	common femoral artery	umumiy femoral arteriya	a
+総大腿動脈	そうだいたいどうみゃく		en	common femoral artery	umumiy son arteriyasi	q
 クロネッカー積	クロネッカーせき		en	Kronecker product	Kronecker mahsuloti	a
 本みりん	ほんみりん	本味醂	en	(true) mirin; mirin containing alcohol	mirin	a
 煮切り	にきり	煮きり	en	boiling sake or mirin (to reduce the alcohol content); boiled-down sake; boiled-down mirin	qaynoq sake yoki mirin	a
@@ -157926,9 +157926,9 @@ APG植物分類体系	エーピージーしょくぶつぶんるいたいけい	
 稀覯	きこう	希覯	ru	(кн.) редкость, уникальность	kamyoblik	a
 っきゃ	っきゃ		en	nothing but; except; no more than	hech narsa	a
 だけしか	だけしか		en	nothing but; except; no more than	hech narsa	a
-股動脈	こどうみゃく		en	femoral artery	o'yin tomir arteriyasi	a
-大腿動脈	だいたいどうみゃく		en	femoral artery	o'yin tomir arteriyasi	a
-大腿筋	だいたいきん		en	femoral muscle; thigh muscle	o'yin-kulk mushaklari	a
+股動脈	こどうみゃく		en	femoral artery	son arteriyasi	q
+大腿動脈	だいたいどうみゃく		en	femoral artery	son arteriyasi	q
+大腿筋	だいたいきん		en	femoral muscle; thigh muscle	son mushagi	q
 総叩き	そうたたき		en	thorough bashing; thorough flaming	to'liq urish	a
 ビチビチ	ビチビチ	びちびち	en	sound of the expulsion of soft matter mixed with water; diarrhea, etc. sounds; watery	suv bilan aralashilgan yumshoq moddalar chiqarib yuborilishining tovushi	a
 うp	うぷ	あぷ あっぷ	en	upload	yuklash	a
@@ -193343,7 +193343,7 @@ D難度	ディーなんど		en	D-skill (in gymnastics)	D-mahorat	a
 合同庁舎	ごうどうちょうしゃ		en	government office-building complex	davlat idoralari majmuasi	a
 高タンパク	こうたんぱく	高たんぱく 高蛋白	en	high-protein	oqsilga ega	a
 高蛋白血症	こうたんぱくけっしょう	高タンパク血症 高たんぱく血症	en	hyperproteinemia	giperproteinemiya	a
-丸骨	げんこつ		en	thighbone (esp. in pigs); femur	tikka suyak	a
+丸骨	げんこつ		en	thighbone (esp. in pigs); femur	son suyagi (asosan cho'chqaniki)	q
 木版画家	もくはんがか		en	woodblock artist; woodblock printmaker	yog'och usta	a
 植物性樹脂	しょくぶつせいじゅし		en	vegetable resin; bioplastic	o'simlik o'tkirligi	a
 竹皮	たけかわ		en	bamboo sheath; bamboo peel	bambus qobig'i	a
