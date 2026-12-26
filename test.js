@@ -102,6 +102,18 @@ const cats = {}; WORDS.forEach(x => cats[x.cat] = (cats[x.cat] || 0) + 1); conso
     st.fu = 2; assert(!/<ruby/.test(A.gap(x))); st.fu = 1; assert(!/hid/.test(A.gap(x))); st.fu = 0;
     ok('oz', A.oz); ok('izoh', () => A.izoh('活動', none)); st.s = {}; st.k = {};
   }
+  { // daraja tanlansa, kartochkada faqat o'sha daraja; o'zlashtirish hisobi har darajada alohida
+    const st = A.getSt(), t = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5), of = l => A.WORDS.filter(x => x.lv === l), n5 = of(5), lv = new Map(A.WORDS.map(x => [x.w, x.lv]));
+    st.lv = 5; st.u = [{ w: 'ザザザ', r: 'ザザザ', uz: 'sinov', ru: '' }];
+    st.s = { [of(1)[0].w]: { d: t, i: 1, a: t }, [of(2)[0].w]: { d: t, i: 30, a: t - 60 }, [n5[0].w]: { d: t, i: 25, a: t - 60 }, [n5[1].w]: { d: t, i: 1, a: t - 3 } };
+    ok('home N5', A.home);
+    assert(app.h.includes(`Bugun: 2 ta takrorlash, ${st.n} ta yangi`) && app.h.includes('Boshqa darajalarda 2 ta') && app.h.includes(`1 / ${n5.length}<`) && app.h.includes(`1 / ${of(2).length}<`) && app.h.includes(`0 / ${of(1).length}<`));
+    const bos = (a, v) => app.onclick({ target: { closest: () => ({ dataset: { a, v } }) } });
+    bos('cards');
+    for (let i = 0; i < 2 + st.n; i++) { const w = app.h.match(/class="big">(.*?)<\/div>/)[1].replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n)); assert.equal(lv.get(w), 5, w); bos('flip'); bos('g', 'good'); }
+    assert(app.h.includes('Tugadi')); ok('oz 5', () => A.oz(5)); ok('oz 0', () => A.oz(0));
+    st.s = {}; st.u = []; st.lv = 0; st.k = {};
+  }
   A.KANJI_N2.forEach((x, i) => ok(x[0], () => A.kai(i, none))); ok('home', A.home); ok('books', A.books);
   console.log(`Kitoblar: ${A.GOI.length} dars, ${new Set(A.GOI.flatMap(g => g[4].split('|'))).size} so'z, ${k.length} ieroglif, qisqa: ${A.QISQA.size}`);
 }

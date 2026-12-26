@@ -18,6 +18,8 @@ function bil(v) {
   yukla(); furiYangila(app, bilim.fu, biladi);
 }
 const LV = n => 'N' + n, level = () => QOLIP.filter(x => !st.lv || x.lv === st.lv), byId = id => QOLIP.find(x => x.w === id);
+const bugun = t => level().filter(x => st.s[x.w]?.a === t).length; // tanlangan darajada bugun boshlanganlar
+const hisob = l => { const n = [0, 0, 0, 0]; for (const x of QOLIP) if (x.lv === l) n[daraja(st.s[x.w])]++; return n; };
 // iPhone'dagi Eloquence ovozlari robotga o'xshaydi: ular oxirida. So'z daftarda tanlangan ovoz bu yerda ham ishlaydi
 const ROBOT = /eloquence|^(Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
 const rankVoice = v => ROBOT.test(v.voiceURI) || ROBOT.test(v.name) ? 3 : /premium|enhanced|siri/i.test(v.voiceURI + v.name) ? 0 : 1;
@@ -36,8 +38,8 @@ const mix = t => esc(t).replace(/[〜぀-ヿ一-龯々]+/g, '<span lang="ja">$&<
 const item = (x, tur) => `<button data-a="open" data-v="${x.w}"><span><span lang="ja" class="q">${mix(x.q)}</span><br>${mix(x.uz)}${tur === true ? `<br><span class="dim">Turi: ${mix(x.tur)}</span>` : ''}</span><span class="dim">${LV(x.lv)}</span></button>`;
 
 function home() {
-  const t = dayOf(), due = QOLIP.filter(x => isDue(st.s[x.w], t)).length, known = level().filter(x => st.s[x.w]).length;
-  const left = Math.max(0, Math.min(level().filter(x => !st.s[x.w]).length, st.n - Object.values(st.s).filter(c => c.a === t).length));
+  const t = dayOf(), due = level().filter(x => isDue(st.s[x.w], t)).length, boshqa = QOLIP.filter(x => isDue(st.s[x.w], t)).length - due;
+  const left = Math.max(0, Math.min(level().filter(x => !st.s[x.w]).length, st.n - bugun(t)));
   show(`<div class="top"><h1>Grammatika daftar</h1><a href="../">So'z daftar</a></div>
   <input id="find" type="search" placeholder="Qidirish: 〜ても, shart, причина" aria-label="Qidirish" autocomplete="off">
   <div id="res" class="list" hidden></div>
@@ -45,7 +47,11 @@ function home() {
   <button class="main" data-a="learn">${due + left ? `Bugun: ${due} ta takror, ${left} ta yangi` : 'Bugungi qoliplar tugadi'}</button>
   <button data-a="quiz">Test: 10 ta savol</button>
   <div class="row lv" role="group" aria-label="Daraja">${[0, 5, 4, 3, 2, 1].map(n => `<button data-a="lv" data-v="${n}" class="${st.lv === n ? 'on' : ''}" aria-pressed="${st.lv === n}">${n ? LV(n) : 'Hammasi'}</button>`).join('')}</div>
-  <p class="dim">${level().length} ta qolipdan ${known} tasi boshlangan</p>
+  ${boshqa ? `<p class="dim">Boshqa darajalarda ${boshqa} ta qolip takrorlashni kutyapti</p>` : ''}
+  <h2>O'zlashtirish</h2>
+  <div class="list lvl">${[5, 4, 3, 2, 1].map(l => { const [n0, n1, n2, n3] = hisob(l), n = n0 + n1 + n2 + n3; return `<button data-a="lv" data-v="${l}"><span><span class="top"><strong>${LV(l)}</strong><span class="dim">${n1 + n2 ? `${n1 + n2} ta o'rganilmoqda` : ''}</span></span><progress max="${n}" value="${n3}" aria-label="O'zlashtirildi"></progress></span><span class="dim" style="white-space:nowrap">${n3} / ${n}</span></button>`; }).join('')}</div>
+  <p class="dim">O'zlashtirildi: ketma-ket kamida 4 marta eslangan qolip.</p>
+  <h2>Turkumlar</h2>
   <div class="list">${Object.entries(BOLIM).map(([k, n]) => [k, n, level().filter(x => x.cat === k)]).filter(x => x[2].length).map(([k, n, l]) => `<button data-a="cat" data-v="${k}"><span>${n}</span><span class="dim">${l.length}</span></button>`).join('')}</div>
   <div class="list"><button data-a="books"><span>Kitoblar bo'yicha</span><span class="dim">N3, N2 スピードマスター</span></button><button data-a="forms"><span>Fe'l shakllari jadvali</span><span class="dim">い-bosqich, た-shakl</span></button><button data-a="set"><span>Kuniga yangi qolip</span><span class="dim">${st.n} ta</span></button><button data-a="about"><span>Manbalar</span><span></span></button></div></div>`,
   { learn: () => learn(), quiz: () => quiz(), cat, books: () => books(), forms: () => forms(), about, open: id => page(id, home),
@@ -106,8 +112,8 @@ function page(id, exit) {
 }
 
 function learn(only, exit = home) { // only: kitob darsi qoliplari, kunlik chegarasiz
-  const t = dayOf(), used = Object.values(st.s).filter(c => c.a === t).length;
-  const due = QOLIP.filter(x => isDue(st.s[x.w], t)), l = [...spread(due), ...queue(level().filter(x => !st.s[x.w]), st.s, t, st.n - used)];
+  const t = dayOf(), used = bugun(t);
+  const due = level().filter(x => isDue(st.s[x.w], t)), l = [...spread(due), ...queue(level().filter(x => !st.s[x.w]), st.s, t, st.n - used)];
   let left = only ? [...only] : l;
   const next = () => {
     if (!left.length) return show(back('') + `<div class="card"><div class="tr">Qoliplar tugadi</div></div><button class="main" data-a="quiz">Test ishlash</button>`, { back: exit, quiz: () => quiz(only, exit) });

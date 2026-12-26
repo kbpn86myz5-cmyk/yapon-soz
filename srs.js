@@ -47,15 +47,17 @@ function parseLines(text) {
   return { ok, bad };
 }
 
+// dict.txt qatori -> natija. uz bo'lsa, asl ma'no (ruscha yoki inglizcha) ru da; avto: mashina tarjimasi
+const qator = l => { const [w, r, , lang, tr, uz, f] = l.split('\t'); return { w, r, lang, tr, ...(uz && { uz, ru: tr, avto: f === 'a' }) }; };
 // lines: dict.txt qatorlari, ko'p ishlatiladiganlari oldinda. Aniq moslik, keyin boshidan, keyin ichida.
 function lookup(lines, q, max = 40) {
   q = q.trim().toLowerCase();
   const hits = [[], [], []];
   if (q) for (const l of lines) {
     if (!l.toLowerCase().includes(q)) continue;
-    const [w, r, alt, lang, tr] = l.split('\t'), keys = [w, r, ...alt.split(' '), ...tr.split('; ')].map(k => k.toLowerCase());
+    const [w, r, alt, , tr, uz = ''] = l.split('\t'), keys = [w, r, ...alt.split(' '), ...tr.split('; '), ...uz.split(', ')].map(k => k.toLowerCase());
     const rank = keys.includes(q) ? 0 : keys.some(k => k.startsWith(q)) ? 1 : 2;
-    if (hits[rank].length < max) hits[rank].push({ w, r, lang, tr });
+    if (hits[rank].length < max) hits[rank].push(qator(l));
   }
   return hits.flat().slice(0, max);
 }
@@ -122,20 +124,18 @@ function search(words, lines, text, uz = []) {
   const own = words.map(x => [rank(x), x]).filter(x => x[0] < 4).sort((a, b) => a[0] - b[0]).slice(0, 40).map(x => x[1]);
   const have = new Set(own.map(x => x.w + '\t' + x.r));
   const exact = !bases.size ? [] : lines.flatMap(l => {
-    const [w, r, alt, lang, tr] = l.split('\t');
-    return bases.has(w) || bases.has(r) || alt.split(' ').some(a => bases.has(a)) ? [{ w, r, lang, tr }] : [];
+    const [w, r, alt] = l.split('\t');
+    return bases.has(w) || bases.has(r) || alt.split(' ').some(a => bases.has(a)) ? [qator(l)] : [];
   }).sort((a, b) => bases.has(b.w) - bases.has(a.w)).slice(0, 20);
   const res = lookup(lines, q), top = res.length && res.some(x => x.w === q || x.r === q);
   const hits = jp ? new Map() : uzHits(uz, q), near = [];
   if (hits.size) for (const l of lines) {
-    const [w, r, , lang, tr] = l.split('\t'), n = hits.get(w + '\t' + r);
-    if (n !== undefined) { near.push([n, { w, r, lang, tr }]); hits.delete(w + '\t' + r); }
+    const [w, r] = l.split('\t'), n = hits.get(w + '\t' + r);
+    if (n !== undefined) { near.push([n, qator(l)]); hits.delete(w + '\t' + r); }
   }
   const viaUz = near.sort((a, b) => a[0] - b[0]).slice(0, 40).map(x => x[1]);
-  const shown = new Map(uz.filter(l => l.endsWith('\tx')).map(l => { const [w, r, t] = l.split('\t'); return [w + '\t' + r, t]; }));
   const out = [];
   for (const x of [...viaUz, ...(top ? [...res, ...exact] : [...exact, ...res])]) { const k = x.w + '\t' + x.r; if (!have.has(k)) { have.add(k); out.push(x); } }
-  for (const x of out) { const t = shown.get(x.w + '\t' + x.r); if (t) Object.assign(x, { uz: t, ru: x.tr }); }
   // to'liq mos oddiy so'z (it, suv) qisman mos kartochkalardan oldin
   const sure = own.filter(x => rank(x) < 2), first = out.filter(x => (near.find(n => n[1] === x) || [99])[0] < 10);
   return [...sure, ...first, ...own.filter(x => !sure.includes(x)), ...out.filter(x => !first.includes(x))];
