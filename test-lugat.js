@@ -14,8 +14,10 @@ for (const [q, ...w] of [['chaqmoq', '雷', '稲妻'], ['suv', '水'], ['it', '�
   assert(search(WORDS, D, q, U).slice(0, 4).some(x => w.includes(x.w)), `${q}: ${search(WORDS, D, q, U).slice(0, 5).map(x => x.w)}`);
 // natijalarda o'zbekcha tarjima: qo'lda yozilgani belgisiz, mashinaniki belgili
 const uzli = D.filter(l => l.split('\t')[5]).length; console.log(`O'zbekcha: ${uzli} / ${D.length}`); assert(uzli / D.length > .95);
-for (const q of ['たいせつ', 'きびしい', 'けいざい', 'あめ', 'muhim']) { const r = search(WORDS, D, q, U); assert(r.length && r.filter(x => x.uz).length / r.length > .9, q); assert(r.every(x => !x.avto || x.ru), q); }
+for (const q of ['たいせつ', 'きびしい', 'けいざい', 'あめ', 'muhim']) { const r = search(WORDS, D, q, U); assert(r.length && r.filter(x => x.uz || x.shub).length / r.length > .9, q); assert(r.every(x => !x.avto || x.ru), q); }
 assert.equal(search(WORDS, D, '可能性', U)[0].uz, 'imkoniyat, ehtimol'); assert(!search(WORDS, D, '可能性', U)[0].avto);
+assert(uzli > 200000 && D.slice(0, 24000).filter(l => !/\t[qa]$/.test(l)).length < 500); // ko'p ishlatiladiganlarda shubhali tarjima kam
+{ const x = search(WORDS, D, '大腿骨', U)[0]; assert.equal(x.uz, 'son suyagi'); }
 const readings = new Set(D.map(l => l.split('\t').slice(0, 2).join('\t')));
 console.log("Lug'at bilan mos kelmagan o'qilishlar:", WORDS.filter(x => !readings.has(x.w + '\t' + x.r) && !lookup(D, x.w).some(y => y.r === x.r)).map(x => x.w + ' ' + x.r));
 console.log("Lug'at OK");

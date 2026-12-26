@@ -47,8 +47,8 @@ function parseLines(text) {
   return { ok, bad };
 }
 
-// dict.txt qatori -> natija. uz bo'lsa, asl ma'no (ruscha yoki inglizcha) ru da; avto: mashina tarjimasi
-const qator = l => { const [w, r, , lang, tr, uz, f] = l.split('\t'); return { w, r, lang, tr, ...(uz && { uz, ru: tr, avto: f === 'a' }) }; };
+// dict.txt qatori -> natija. uz bo'lsa, asl ma'no (ruscha yoki inglizcha) ru da; avto: mashina tarjimasi; shub: tekshiruvdan o'tmagan tarjima
+const qator = l => { const [w, r, , lang, tr, uz, f] = l.split('\t'); return { w, r, lang, tr, ...(uz && (f === 's' ? { shub: uz } : { uz, ru: tr, avto: f === 'a' })) }; };
 // lines: dict.txt qatorlari, ko'p ishlatiladiganlari oldinda. Aniq moslik, keyin boshidan, keyin ichida.
 function lookup(lines, q, max = 40) {
   q = q.trim().toLowerCase();

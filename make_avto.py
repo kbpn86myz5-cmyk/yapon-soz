@@ -34,7 +34,7 @@ def manolar(i, R, by):  # (til, izohlar); faqat havola bo'lsa, o'sha so'zniki
         if j is not None and j != i: return R[j][3], izohlar(R[j][4], 2)
     return r[3], g
 
-# Yig'ish: dict.txt ga 6-ustun (o'zbekcha) va 7-ustun (q: qo'lda, a: avtomatik) qo'shiladi. Takror yurgizsa ham bo'ladi
+# Yig'ish: dict.txt ga 6-ustun (o'zbekcha) va 7-ustun (q: qo'lda, a: avtomatik va tekshiruvdan o'tgan, s: shubhali) qo'shiladi. Takror yurgizsa ham bo'ladi
 def tozala(src, u):
     u = re.sub('[‘’ʻʼ`´]', "'", u); u = re.sub(r"\s+'\s*(?=[a-z])", "'", u).strip(' .,;:')
     u = re.sub(r"\b([\w']+)( \1\b)+", r'\1', re.sub(r'[\[\]]', '', u))  # model takrorlab yuborgan so'zlar
@@ -43,17 +43,22 @@ def tozala(src, u):
     if len(w) > 3 and len(set(w)) < .6 * len(w): return ''
     return u if src[:1].isupper() else u[:1].lower() + u[1:]
 def yig():
+    from make_tekshir import baholash
     R = rows(); by = keys(R); qol = {}
     for l in open(here + 'uz.txt', encoding='utf8'):
         p = l.rstrip('\n').split('\t')
         if p[3] == 'x': qol[p[0], p[1], 0] = p[2]
     for l in open(here + 'uz-qol.txt', encoding='utf8'):
         w, r, u, *k = l.rstrip('\n').split('|'); qol[w, r, int(k[0]) if k else 0] = u  # 4-qism: bir xil yozilgan so'zlarning nechanchisi
-    T = dict(l.rstrip('\n').split('\t') for l in open(here + 'uz-avto.txt', encoding='utf8')); n = {'q': 0, 'a': 0, '': 0}; out = []; seen = {}
+    T = dict(l.rstrip('\n').split('\t') for l in open(here + 'uz-avto.txt', encoding='utf8')); n = {'q': 0, 'a': 0, 's': 0, '': 0}; out = []; seen = {}
+    baho = baholash(R, by, T)
     for i, r in enumerate(R):
         k = r[0], r[1]; seen[k] = seen.get(k, -1) + 1; u = qol.pop((*k, seen[k]), ''); f = 'q' if u else ''
         if not u:
-            u = ', '.join(dict.fromkeys(x for g in manolar(i, R, by)[1] if (x := tozala(g, T.get(g, ''))))); f = 'a' if u else ''
+            c = baho(i); ok = [x for x in c if x[2]]
+            if ok:  # har manba tilidan bittadan
+                u = ', '.join(dict.fromkeys(p for t in ('ru', 'en') for x in [y for y in ok if y[1] == t][:1 if i < KOP and r[3] == 'ru' else 2] for p in x[0].split(', '))); f = 'a'
+            elif c: u, f = c[0][0], 's'
         n[f] += 1; out.append('\t'.join([*r[:5], u, f]))
     assert not qol, qol
     open(here + 'dict.txt', 'w', encoding='utf8').write('\n'.join(out)); print(n)

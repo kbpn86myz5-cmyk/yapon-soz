@@ -288,7 +288,7 @@ function dict() {
   show(`${back('')}<h1>Lug'at</h1><label for="q">O'zbekcha, ruscha, yaponcha yoki inglizcha so'z</label>
   <form id="f" class="row"><input id="q" type="search" enterkeyhint="search" autocapitalize="off" autocorrect="off"><button class="main" style="flex:none">Qidirish</button></form>
   <p id="msg" role="status" class="dim"></p><div id="res" class="list words" hidden></div>
-  <p class="dim">Lug'at: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a>, EDRDG, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. O'zbekcha qidiruv: <a href="https://kaikki.org">Wiktionary</a>, CC BY-SA 4.0. Kam uchraydigan so'zlarning o'zbekchasi <a href="https://huggingface.co/tahrirchi/dilmash-til">Dilmash</a> modeli bilan avtomatik qilingan, ostida asl ma'nosi turibdi.</p>`,
+  <p class="dim">Lug'at: <a href="https://www.edrdg.org/jmdict/j_jmdict.html">JMdict</a>, EDRDG, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. O'zbekcha qidiruv: <a href="https://kaikki.org">Wiktionary</a>, CC BY-SA 4.0. Kam uchraydigan so'zlarning o'zbekchasi <a href="https://huggingface.co/tahrirchi/dilmash-til">Dilmash</a> modeli bilan avtomatik qilingan va qayta tekshirilgan, ostida asl ma'nosi turibdi. Tekshiruvdan o'tmaganlari «Taxminiy o'zbekchasi» deb yozilgan.</p>`,
   { back: home, add: i => {
     const x = found[i], uz = prompt(`${x.w}: ${x.tr}\n\nO'zbekcha tarjimasi (bo'sh qoldirsa ham bo'ladi):`, x.uz || '');
     if (uz === null) return;
@@ -299,7 +299,7 @@ function dict() {
   function draw() {
     const have = new Set(all().map(x => x.w));
     res.hidden = !found.length;
-    res.innerHTML = found.map((x, i) => `<div><div><span lang="ja" class="tr">${esc(x.w)}</span> <span class="dim" lang="ja">${x.r === x.w ? '' : esc(x.r)}</span>${x.uz ? both(x.uz, x.ru) + (x.avto ? '<div class="dim">Avtomatik tarjima, xato bo\'lishi mumkin</div>' : '') : `<div lang="${x.lang}">${esc(x.tr)}</div>`}${x.ex ? `<div lang="ja" class="ja">${gap(x)}</div>${exTr(x)}` : ''}</div>${have.has(x.w) ? '<span class="dim">Bor</span>' : `<button data-a="add" data-v="${i}">Qo'shish</button>`}</div>`).join('');
+    res.innerHTML = found.map((x, i) => `<div><div><span lang="ja" class="tr">${esc(x.w)}</span> <span class="dim" lang="ja">${x.r === x.w ? '' : esc(x.r)}</span>${x.uz ? both(x.uz, x.ru) + (x.avto ? '<div class="dim">Avtomatik tarjima, xato bo\'lishi mumkin</div>' : '') : `<div lang="${x.lang}">${esc(x.tr)}</div>${x.shub ? `<div class="dim">Taxminiy o'zbekchasi: ${esc(x.shub)}</div>` : ''}`}${x.ex ? `<div lang="ja" class="ja">${gap(x)}</div>${exTr(x)}` : ''}</div>${have.has(x.w) ? '<span class="dim">Bor</span>' : `<button data-a="add" data-v="${i}">Qo'shish</button>`}</div>`).join('');
   }
   f.onsubmit = async e => {
     e.preventDefault(); q.blur();
@@ -351,7 +351,7 @@ if ('serviceWorker' in navigator) (async () => {
   try {
     navigator.serviceWorker.register('sw.js').catch(() => {});
     await navigator.serviceWorker.ready;
-    const c = await caches.open('yapon-soz-dict-3');
+    const c = await caches.open('yapon-soz-dict-4');
     if (!await c.match('dict.txt')) {
       offline("Kartochkalar internetsiz ishlaydi. Lug'at yuklanmoqda, ilovani yopmang...");
       navigator.storage?.persist?.();
